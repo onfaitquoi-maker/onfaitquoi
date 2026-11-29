@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-26-happy-jogg-run@onfaitquoi.be
-DTSTAMP:20261129T130313Z
+DTSTAMP:20261129T130630Z
 DTSTART:20261226T180000Z
 DTEND:20261226T210000Z
 SUMMARY:Happy Jogg’ Run
 LOCATION:Espace Magnum\, Avenue Docteur Schweitzer 100\, 7340 Colfontaine
-DESCRIPTION:Le traditionnel jogging de fin d’année des Amis Joggeurs : départ de Frameries\, arrivée à l’intérieur de l’Espace Magnum transformé en discothèque géante pour l’occasion. Ambiance de folie\, bar à bulles et food-trucks.\nPrix : Prix à confirmer\nhttps://www.happyjoggrun.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le traditionnel jogging de fin d’année des Amis Joggeurs (Saint-Ghislain) : jogging de 10 km ou marche de 8 km\, de Frameries à l’Espace Magnum de Colfontaine\, avec navettes de bus gratuites vers le départ. À l’arrivée\, l’Espace Magnum devient une discothèque géante : 3 bars (bulles\, cocktails\, bières et softs)\, espace VIP\, food-truck et deux DJ.\nPrix : Jogging 8 € · marche 5 € en ligne jusqu’au 22/12 · sur place (16h30–18h) 10 € / 5 € si dossards disponibles\nhttps://www.happyjoggrun.be/inscription.html\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Happy Jogg’ Run demain
