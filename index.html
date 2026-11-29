@@ -425,7 +425,7 @@ const WANTED = ['Jeux de société','Blind test','Stand-up','Billard','Fléchett
 
 /* ---------- Dates ---------- */
 const DAY = 864e5;
-const today = (()=>{const d=new Date(); d.setHours(0,0,0,0); return d})();
+const today = (()=>{const d=new Date(); if(d.getHours()<6) d.setDate(d.getDate()-1); d.setHours(0,0,0,0); return d})(); // jusqu’à 6h du matin, on est encore dans la soirée de la veille
 const endRange = (()=>{const d=new Date(today); d.setMonth(d.getMonth()+3); return d})();
 const key = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const parse = s => {const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d)};
@@ -926,7 +926,7 @@ function todayState(e){ // 'gone' | 'live' | ''
   const m=(e.time||'').match(/(\d{1,2})\s*[:h]\s*(\d{2})?/); if(!m) return '';
   const now=new Date(), start=new Date(today); start.setHours(+m[1],+(m[2]||0),0,0);
   const rest=e.time.slice(m.index+m[0].length), m2=rest.match(/^\s*[–\-→>]+\s*(\d{1,2})\s*[:h]\s*(\d{2})?/);
-  let end; if(m2){ end=new Date(today); end.setHours(+m2[1],+(m2[2]||0),0,0); if(end<=start) end.setDate(end.getDate()+1); } else end=new Date(start.getTime()+3*3600e3);
+  let end; if(m2){ end=new Date(today); end.setHours(+m2[1],+(m2[2]||0),0,0); if(end<=start) end.setDate(end.getDate()+1); } else if(e.cat==='soiree'){ end=new Date(today); end.setHours(4,0,0,0); if(end<=start) end.setDate(end.getDate()+1); } else end=new Date(start.getTime()+3*3600e3);
   const fixed = SHOWS.includes(e.cat) || (e.cat==='expo');
   if(fixed) return now>start.getTime()+15*60e3 ? 'gone' : '';
   if(now>end) return 'gone';
