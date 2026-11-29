@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-happy-jogg-run@onfaitquoi.be
+DTSTAMP:20261129T130313Z
+DTSTART:20261226T180000Z
+DTEND:20261226T210000Z
+SUMMARY:Happy Jogg’ Run
+LOCATION:Espace Magnum\, Avenue Docteur Schweitzer 100\, 7340 Colfontaine
+DESCRIPTION:Le traditionnel jogging de fin d’année des Amis Joggeurs : départ de Frameries\, arrivée à l’intérieur de l’Espace Magnum transformé en discothèque géante pour l’occasion. Ambiance de folie\, bar à bulles et food-trucks.\nPrix : Prix à confirmer\nhttps://www.happyjoggrun.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Jogg’ Run demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Jogg’ Run dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
