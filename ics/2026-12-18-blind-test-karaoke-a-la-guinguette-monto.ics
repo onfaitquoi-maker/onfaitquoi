@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-blind-test-karaoke-a-la-guinguette-monto@onfaitquoi.be
+DTSTAMP:20261129T115642Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Blind test & karaoké à La Guinguette Montoise
+LOCATION:La Guinguette Montoise\, Avenue d’Hyon 69\, 7000 Mons
+DESCRIPTION:Blind test musical et karaoké à La Guinguette Montoise : à vous de jouer\, avec un jeu vidéo GTA à gagner. Participation : 5 € par personne.\nPrix : Participation : 5 € par personne\nhttps://www.instagram.com/laguinguettemontoise/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Blind test & karaoké à La Guinguette Montoise
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

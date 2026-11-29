@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-de-noel-a-la-guinguette-montoise@onfaitquoi.be
+DTSTAMP:20261129T115642Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Apéro de Noël à La Guinguette Montoise
+LOCATION:La Guinguette Montoise\, Avenue d’Hyon 69\, 7000 Mons
+DESCRIPTION:Le traditionnel apéro de Noël de La Guinguette Montoise : huîtres\, foie gras\, coupes de champagne\, DJ et ambiance festive.\nPrix : Prix à confirmer\nhttps://www.instagram.com/laguinguettemontoise/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël à La Guinguette Montoise
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
