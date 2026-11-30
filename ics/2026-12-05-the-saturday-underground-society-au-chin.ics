@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-the-saturday-underground-society-au-chin@onfaitquoi.be
+DTSTAMP:20261130T103812Z
+DTSTART:20261205T200000Z
+DTEND:20261205T230000Z
+SUMMARY:The Saturday Underground Society au Chinchin
+LOCATION:Le Chinchin\, Rue des Clercs 15\, 7000 Mons
+DESCRIPTION:« High end city clubbing » : soirée club du samedi dans la cave du Chinchin (rue des Clercs 15)\, aux platines de Laurent Delzenne.\nPrix : Entrée gratuite\nhttps://www.instagram.com/chinchin.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Saturday Underground Society au Chinchin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Saturday Underground Society au Chinchin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
