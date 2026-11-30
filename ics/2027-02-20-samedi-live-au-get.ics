@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-samedi-live-au-get@onfaitquoi.be
+DTSTAMP:20261130T144129Z
+DTSTART:20270220T023000Z
+DTEND:20270220T053000Z
+SUMMARY:Samedi live au GET
+LOCATION:Le GET\, Marché aux Herbes 22\, 7000 Mons
+DESCRIPTION:Chaque samedi\, concert live au GET\, le bar pop & rock du Marché aux Herbes. Programme du soir sur leur Instagram.\nPrix : Entrée gratuite\nhttps://www.instagram.com/getmons7000/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samedi live au GET demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samedi live au GET dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
