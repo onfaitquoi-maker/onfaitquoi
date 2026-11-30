@@ -1001,7 +1001,7 @@ const S = {
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-/* Plaza : séances jour par jour (« jeu. 19:30 · ven. 15:00 »). Un film disparaît d'une journée quand il n'y a pas de séance ce jour-là, ou quand la dernière séance du jour a commencé. */
+/* Plaza : séances jour par jour (« jeu. 19:30 · ven. 15:00 »). Un film n'apparaît que les jours où il a une séance, et disparaît 30 minutes après le début de la dernière séance du jour. */
 function daySlots(e){
   if(e.place!=='plaza'||!e.end) return null;
   const JD={dim:0,lun:1,mar:2,mer:3,jeu:4,ven:5,sam:6}, out={}; let found=false;
@@ -1017,7 +1017,7 @@ function occursOn(e,d){
   if(!(d>=s && d<=en)) return false;
   const ds=daySlots(e); if(!ds) return true;
   const t=ds[d.getDay()]; if(!t||!t.length) return false;
-  if(+d===+today){ const n=new Date(); if(n.getDate()!==today.getDate()) return false; return Math.max(...t)>n.getHours()*60+n.getMinutes(); }
+  if(+d===+today){ const n=new Date(); if(n.getDate()!==today.getDate()) return false; return Math.max(...t)+30>n.getHours()*60+n.getMinutes(); }
   return true;
 }
 function eventsOn(d){ return EVENTS.filter(e=>occursOn(e,d) && (!S.commune||e.commune===S.commune) && (!S.free||e.free)).sort((a,b)=>a.time.localeCompare(b.time)); }
@@ -1030,7 +1030,7 @@ function todayState(e){ // 'gone' | 'live' | ''
   const now=new Date(), start=new Date(today); start.setHours(+m[1],+(m[2]||0),0,0);
   const rest=e.time.slice(m.index+m[0].length), m2=rest.match(/^\s*[–\-→>]+\s*(\d{1,2})\s*[:h]\s*(\d{2})?/);
   let end; if(m2){ end=new Date(today); end.setHours(+m2[1],+(m2[2]||0),0,0); if(end<=start) end.setDate(end.getDate()+1); } else if(e.cat==='soiree'){ end=new Date(today); end.setHours(4,0,0,0); if(end<=start) end.setDate(end.getDate()+1); } else end=new Date(start.getTime()+3*3600e3);
-  if(e.cat==='cinema') return now>=start ? 'gone' : '';
+  if(e.cat==='cinema') return now>start.getTime()+30*60e3 ? 'gone' : '';
   const fixed = SHOWS.includes(e.cat) || (e.cat==='expo');
   if(fixed) return now>start.getTime()+15*60e3 ? 'gone' : '';
   if(now>end) return 'gone';
