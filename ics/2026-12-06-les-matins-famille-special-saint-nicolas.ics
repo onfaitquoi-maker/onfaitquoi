@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-06-les-matins-famille-special-saint-nicolas@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART:20261206T083000Z
+DTEND:20261206T110000Z
+SUMMARY:Les Matins Famille — spécial Saint-Nicolas
+LOCATION:Centre culturel de Dour\, Rue du Marché 1\, 7370 Dour
+DESCRIPTION:Matinée en famille pour la Saint-Nicolas (dès 6 ans) : petit-déjeuner de produits locaux\, atelier créatif animé par la bibliothèque\, puis « Adalia »\, spectacle musical de Sylvie Line sur une coccinelle née sans points. Jauge limitée. Grand parking gratuit à proximité (parking Athéna).\nPrix : Adultes 9 € · moins de 12 ans 7 € · réservation indispensable\nhttps://shop.utick.net/?pos=CENTRECULTURELDOUR&module=ACTIVITYSERIEDETAILS&s=6BC01703-0AB6-85C2-BD04-3452411C36CD&d=51B89990-C510-9410-E500-AEB3E835B6AB\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Matins Famille — spécial Saint-Nicolas demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Matins Famille — spécial Saint-Nicolas dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

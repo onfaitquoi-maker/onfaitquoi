@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-8e-marche-de-noel-de-wasmuel@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART:20261205T120000Z
+DTEND:20261205T150000Z
+SUMMARY:8e marché de Noël de Wasmuël
+LOCATION:Place de Wasmuël\, Place de Wasmuël\, 7390 Quaregnon
+DESCRIPTION:8e édition du marché de Noël de Wasmuël\, sur la place\, organisé par Wasmuel en Fête.\nPrix : Entrée : à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:8e marché de Noël de Wasmuël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:8e marché de Noël de Wasmuël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

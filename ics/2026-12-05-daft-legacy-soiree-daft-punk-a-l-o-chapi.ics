@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-daft-legacy-soiree-daft-punk-a-l-o-chapi@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:Daft Legacy — soirée Daft Punk à l’Ô Chapitre
+LOCATION:Ô Chapitre\, Place du Chapitre 2\, 7000 Mons
+DESCRIPTION:Le tribute Daft Legacy prend le contrôle de l’Ô Chapitre pour une soirée dédiée à Daft Punk\, avec les lumières du Beffroi en décor : Around the World\, One More Time\, Da Funk\, Harder Better Faster Stronger…\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daft Legacy — soirée Daft Punk à l’Ô Chapitre demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daft Legacy — soirée Daft Punk à l’Ô Chapitre dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

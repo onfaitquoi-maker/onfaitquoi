@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-marche-des-createur-rice-s-edition-de-no@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART:20261205T090000Z
+DTEND:20261205T170000Z
+SUMMARY:Marché des Créateur·rice·s — édition de Noël au CRC Mons
+LOCATION:CRC Mons — Comptoir des Ressources Créatives\, Rue des Capucins 50\, 7000 Mons
+DESCRIPTION:Marché de Noël 100 % local et fait main du Comptoir des Ressources Créatives (la Pharma\, ateliers Rhiz[H]ome\, Le Faisan et Galerie Fracas) : peinture\, mosaïque\, vitrail\, gravure\, linogravure\, tufting\, textile… L’occasion de découvrir les ateliers et les créateurs montois.\nPrix : Entrée libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché des Créateur·rice·s — édition de Noël au CRC Mons demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché des Créateur·rice·s — édition de Noël au CRC Mons dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

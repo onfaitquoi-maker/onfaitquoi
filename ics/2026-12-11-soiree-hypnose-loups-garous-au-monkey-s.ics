@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-soiree-hypnose-loups-garous-au-monkey-s@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART:20261211T190000Z
+DTEND:20261211T220000Z
+SUMMARY:Soirée Hypnose & Loups-Garous au Monkey’s
+LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
+DESCRIPTION:Hypnose ludique dès 20h (expériences surprenantes\, rires et « mais comment c’est possible ? »)\, puis parties de Loups-Garous en deux sessions au choix. Ouvert à tous. Avec Hypnose de rue Mons.\nPrix : Participation gratuite · places limitées pour les Loups-Garous\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Hypnose & Loups-Garous au Monkey’s demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Hypnose & Loups-Garous au Monkey’s dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

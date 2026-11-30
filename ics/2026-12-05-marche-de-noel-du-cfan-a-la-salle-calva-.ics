@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-marche-de-noel-du-cfan-a-la-salle-calva-@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Marché de Noël du CFAN à la salle Calva de Maisières
+LOCATION:Salle Calva (Maisières)\, Avenue des Espinois 79\, 7020 Maisières (Mons)
+DESCRIPTION:Le marché de Noël du Comité des Fêtes et Animations de Nimy : bar à vin chaud\, restauration sur place\, séance photo avec le Père Noël et concours de dessin pour les enfants (modèle à télécharger sur la page Facebook du CFAN). Infos : 0498 47 23 21.\nPrix : Entrée gratuite · photo avec le Père Noël : tarif fixé par le photographe\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché de Noël du CFAN à la salle Calva de Maisières
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-18-o-chapitre-05-soiree-de-famille@onfaitquoi.be
-DTSTAMP:20261129T130630Z
+DTSTAMP:20261130T075508Z
 DTSTART:20261218T170000Z
 DTEND:20261218T200000Z
 SUMMARY:Ô Chapitre 05 — Soirée de famille
 LOCATION:Ô Chapitre\, Place du Chapitre 2\, 7000 Mons
-DESCRIPTION:Ô Chapitre réunit ses adoptants (Veuves Wuilquot) pour une soirée de retrouvailles et de convivialité \; un petit cadeau attend les adoptants.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Ô Chapitre réunit ses adoptants (Veuves Wuilquot) pour une soirée de retrouvailles et de convivialité \; un petit cadeau attend les adoptants.\nPrix : Entrée gratuite (consommations payantes)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ô Chapitre 05 — Soirée de famille demain

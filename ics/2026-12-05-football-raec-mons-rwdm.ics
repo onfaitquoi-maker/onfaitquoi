@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-football-raec-mons-rwdm@onfaitquoi.be
+DTSTAMP:20261130T075508Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:Football : RAEC Mons – RWDM
+LOCATION:Stade Charles Tondreau\, Avenue du Tir 80\, 7000 Mons
+DESCRIPTION:Match à domicile du RAEC Mons au stade Charles Tondreau\, face au RWDM.\nPrix : Tarifs sur la billetterie du club (à confirmer)\nhttps://www.raecmons44.be/e-ticket/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Football : RAEC Mons – RWDM demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Football : RAEC Mons – RWDM dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
