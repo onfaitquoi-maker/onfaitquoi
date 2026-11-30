@@ -1015,6 +1015,8 @@ function daySlots(e){
 function occursOn(e,d){
   const s=parse(e.date), en=e.end?parse(e.end):s;
   if(!(d>=s && d<=en)) return false;
+  { const n=new Date(), real=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+    if(e.cat!=='soiree' && d<real && en<real) return false; }
   const ds=daySlots(e);
   let t;
   if(ds){ t=ds[d.getDay()]; if(!t||!t.length) return false; }
