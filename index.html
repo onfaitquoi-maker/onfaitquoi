@@ -1029,7 +1029,7 @@ function occursOn(e,d){
   }
   return true;
 }
-function eventsOn(d){ return EVENTS.filter(e=>occursOn(e,d) && (!S.commune||e.commune===S.commune) && (!S.free||e.free)).sort((a,b)=>a.time.localeCompare(b.time)); }
+function eventsOn(d){ return EVENTS.filter(e=>occursOn(e,d) && !(+d===+today && todayState(e)==='gone') && (!S.commune||e.commune===S.commune) && (!S.free||e.free)).sort((a,b)=>a.time.localeCompare(b.time)); }
 
 /* ---------- aujourd'hui : masquer ce qui est fini ou déjà commencé ---------- */
 const SHOWS=['theatre','standup','concert'];
