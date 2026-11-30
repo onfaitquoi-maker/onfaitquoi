@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-04-etudier-les-cadavres-conference-de-damie@onfaitquoi.be
-DTSTAMP:20261130T150649Z
+DTSTAMP:20261130T185620Z
 DTSTART:20261204T190000Z
 DTEND:20261204T203000Z
 SUMMARY:Étudier les cadavres — conférence de Damien Charabidzé (MUMONS)
 LOCATION:UMONS — Auditoire Van Gogh (Plaine de Nimy)\, Avenue du Champ de Mars\, 7000 Mons
-DESCRIPTION:Que devient un corps après la mort ? Conférence du MUMONS sur l’entomologie médico-légale (les insectes qui aident la police scientifique à dater un décès) et les nouvelles pratiques funéraires comme l’aquamation et la terramation. À l’Auditoire Van Gogh\, campus Plaine de Nimy.\nPrix : Réservation sur Billetweb · tarif à confirmer\nhttps://www.billetweb.fr/tudier-les-cadavres-de-la-police-scientifique-aux-nouvelles-pratiques-funeraires\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Que devient un corps après la mort ? Conférence du MUMONS sur l’entomologie médico-légale (les insectes qui aident la police scientifique à dater un décès) et les nouvelles pratiques funéraires comme l’aquamation et la terramation. À l’Auditoire Van Gogh\, campus Plaine de Nimy.\nPrix : Gratuit · réservation sur Billetweb\nhttps://www.billetweb.fr/tudier-les-cadavres-de-la-police-scientifique-aux-nouvelles-pratiques-funeraires\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Étudier les cadavres — conférence de Damien Charabidzé (MUMONS) demain
