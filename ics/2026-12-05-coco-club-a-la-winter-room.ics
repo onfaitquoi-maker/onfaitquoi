@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-coco-club-a-la-winter-room@onfaitquoi.be
-DTSTAMP:20261130T213225Z
+DTSTAMP:20261130T213502Z
 DTSTART:20261205T210000Z
 DTEND:20261206T020000Z
 SUMMARY:Coco Club à la Winter Room
 LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
-DESCRIPTION:Le Coco Club débarque à la Winter Room\, la terrasse d’hiver intérieure de Lotto Mons Expo : French rap\, latino\, hip-hop et house.\nPrix : Prix à confirmer\nhttps://www.instagram.com/winterroom_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le Coco Club débarque à la Winter Room\, la terrasse d’hiver intérieure de Lotto Mons Expo : French rap\, latino\, hip-hop et house.\nPrix : Préventes Paylogic : wave 1 5 € · wave 2 9 € · final wave 15 € · pack 5 entrées 60 € (4 payées\, 1 offerte)\nhttps://www.instagram.com/winterroom_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Coco Club à la Winter Room demain
