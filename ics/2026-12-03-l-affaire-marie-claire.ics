@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-03-l-affaire-marie-claire@onfaitquoi.be
+DTSTAMP:20261130T144057Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261209
+SUMMARY:L’affaire Marie-Claire
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Novembre 1972\, procès de Bobigny : Marie-Claire Chevalier\, 16 ans\, est jugée pour avoir avorté illégalement. Avec Charlotte Gainsbourg (Gisèle Halimi)\, Cécile de France et Grégory Gadebois. 1h43.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/laffaire-marie-claire/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’affaire Marie-Claire
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

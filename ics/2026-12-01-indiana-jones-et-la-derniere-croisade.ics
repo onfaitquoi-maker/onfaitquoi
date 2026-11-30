@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-01-indiana-jones-et-la-derniere-croisade@onfaitquoi.be
+DTSTAMP:20261130T144057Z
+DTSTART:20261201T163000Z
+DTEND:20261201T193000Z
+SUMMARY:Indiana Jones et la Dernière Croisade
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Le classique de Steven Spielberg (1989) sur grand écran : Indiana Jones (Harrison Ford) part à la recherche de son père (Sean Connery) et du Saint Graal.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/indiana-jones-et-la-derniere-croisade/2026-12-01\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indiana Jones et la Dernière Croisade demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indiana Jones et la Dernière Croisade dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

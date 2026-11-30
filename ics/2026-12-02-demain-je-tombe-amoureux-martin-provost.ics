@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-02-demain-je-tombe-amoureux-martin-provost@onfaitquoi.be
+DTSTAMP:20261130T144057Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261209
+SUMMARY:Demain je tombe amoureux — Martin Provost
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Le jour de sa retraite\, un professeur de lettres est quitté par sa femme et doit appliquer ses propres leçons. 1h47.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/demain-je-tombe-amoureux/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain je tombe amoureux — Martin Provost
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

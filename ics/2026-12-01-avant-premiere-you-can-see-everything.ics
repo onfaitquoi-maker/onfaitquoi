@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-01-avant-premiere-you-can-see-everything@onfaitquoi.be
+DTSTAMP:20261130T144057Z
+DTSTART:20261201T183000Z
+DTEND:20261201T213000Z
+SUMMARY:Avant-première : You Can See Everything
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Documentaire de Nathan Fielder et Lance Oppenheim : peu avant son incarcération\, Elizabeth Holmes\, fondatrice de Theranos\, accepte qu’une équipe la filme pendant plusieurs années. 2h54.\nPrix : Tarif affiché sur la billetterie\nhttps://plaza-mons.be/film/avant-premiere-you-can-see-everything/2026-12-01\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Avant-première : You Can See Everything demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Avant-première : You Can See Everything dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

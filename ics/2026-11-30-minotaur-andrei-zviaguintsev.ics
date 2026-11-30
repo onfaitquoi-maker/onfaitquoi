@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-11-30-minotaur-andrei-zviaguintsev@onfaitquoi.be
+DTSTAMP:20261130T144057Z
+DTSTART:20261130T193000Z
+DTEND:20261130T223000Z
+SUMMARY:Minotaur — Andreï Zviaguintsev
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Russie\, 2022 : la vie bien ordonnée de Gleb\, patron d’entreprise\, s’effondre entre pressions\, guerre et infidélité de sa femme. Grand Prix du Festival de Cannes 2026. Thriller\, 2h20.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/minotaur-2/2026-11-30\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Minotaur — Andreï Zviaguintsev demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Minotaur — Andreï Zviaguintsev dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

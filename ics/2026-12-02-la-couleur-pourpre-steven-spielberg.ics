@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-02-la-couleur-pourpre-steven-spielberg@onfaitquoi.be
+DTSTAMP:20261130T144057Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261208
+SUMMARY:La couleur pourpre — Steven Spielberg
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Le film de 1986 : le destin de deux sœurs\, Celie et Nettie\, et de leur famille dans le sud des États-Unis au début du XXe siècle. Avec Whoopi Goldberg et Danny Glover. 2h34.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/la-couleur-pourpre/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La couleur pourpre — Steven Spielberg
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
