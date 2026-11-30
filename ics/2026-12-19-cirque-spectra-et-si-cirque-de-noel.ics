@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-cirque-spectra-et-si-cirque-de-noel@onfaitquoi.be
+DTSTAMP:20261130T212858Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+SUMMARY:Cirque Spectra — « Et Si… »\, cirque de Noël
+LOCATION:Esplanade des Congrès\, Esplanade des Congrès\, 7000 Mons
+DESCRIPTION:Spectacle de cirque de Noël sous chapiteau inspiré du conte « La Petite Fille aux allumettes » : nouvelle adaptation 2026 et nouveaux numéros\, en collaboration avec la Ville de Mons et Mons Cœur en Neige.\nPrix : Tarif affiché sur la billetterie\nhttps://www.lesreveursdenoel.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cirque Spectra — « Et Si… »\, cirque de Noël
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

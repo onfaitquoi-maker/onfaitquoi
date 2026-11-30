@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-coco-club-a-la-winter-room@onfaitquoi.be
+DTSTAMP:20261130T212858Z
+DTSTART:20261205T210000Z
+DTEND:20261206T020000Z
+SUMMARY:Coco Club à la Winter Room
+LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
+DESCRIPTION:Le Coco Club débarque à la Winter Room\, la terrasse d’hiver intérieure de Lotto Mons Expo : French rap\, latino\, hip-hop et house.\nPrix : Prix à confirmer\nhttps://www.instagram.com/winterroom_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coco Club à la Winter Room demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coco Club à la Winter Room dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
