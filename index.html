@@ -1015,9 +1015,16 @@ function daySlots(e){
 function occursOn(e,d){
   const s=parse(e.date), en=e.end?parse(e.end):s;
   if(!(d>=s && d<=en)) return false;
-  const ds=daySlots(e); if(!ds) return true;
-  const t=ds[d.getDay()]; if(!t||!t.length) return false;
-  if(+d===+today){ const n=new Date(); if(n.getDate()!==today.getDate()) return false; return Math.max(...t)+30>n.getHours()*60+n.getMinutes(); }
+  const ds=daySlots(e);
+  let t;
+  if(ds){ t=ds[d.getDay()]; if(!t||!t.length) return false; }
+  else if(e.cat==='cinema'){ t=[...String(e.time).matchAll(/(\d{1,2})[:h](\d{2})/g)].map(x=>(+x[1])*60+(+x[2])); }
+  else return true;
+  if(e.cat==='cinema' || ds){
+    const n=new Date(), real=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+    if(d<real) return false;
+    if(+d===+real && t.length) return Math.max(...t)+30>n.getHours()*60+n.getMinutes();
+  }
   return true;
 }
 function eventsOn(d){ return EVENTS.filter(e=>occursOn(e,d) && (!S.commune||e.commune===S.commune) && (!S.free||e.free)).sort((a,b)=>a.time.localeCompare(b.time)); }
