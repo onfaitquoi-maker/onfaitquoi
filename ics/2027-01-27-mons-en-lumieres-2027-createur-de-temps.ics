@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-27-mons-en-lumieres-2027-createur-de-temps@onfaitquoi.be
-DTSTAMP:20261201T184349Z
+DTSTAMP:20261201T191935Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270201
 SUMMARY:Mons en Lumières 2027 — « Créateur de temps »
 LOCATION:Place Léopold\, Place Léopold\, 7000 Mons
-DESCRIPTION:Le plus grand festival de lumières de Wallonie : 3 km de parcours lumineux dans le centre-ville de Mons\, sur le thème « Créateur de temps ». Départ place Léopold. Infos pratiques dévoilées progressivement par les organisateurs. L’expérience se prolonge les 12 et 13 février 2027 au Château d’Havré.\nPrix : Accès gratuit\nhttps://www.monsenlumieres.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le plus grand festival de lumières de Wallonie : 3 km de parcours lumineux dans le centre-ville de Mons\, sur le thème « Créateur de temps ». Départ place Léopold. Infos pratiques dévoilées progressivement par les organisateurs.\nPrix : Accès gratuit\nhttps://www.monsenlumieres.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Mons en Lumières 2027 — « Créateur de temps »
