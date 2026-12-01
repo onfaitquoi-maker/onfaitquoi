@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-les-soirees-grinta-a-la-winter-room@onfaitquoi.be
+DTSTAMP:20261201T134132Z
+DTSTART:20261211T203000Z
+DTEND:20261212T020000Z
+SUMMARY:Les soirées Grinta à la Winter Room
+LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
+DESCRIPTION:Les soirées Grinta reviennent pour une édition exceptionnelle à la Winter Room\, la terrasse d’hiver intérieure de Lotto Mons Expo. Aux platines : DJ Tam et DJ Fiera. Réservé aux +18 ans.\nPrix : Préventes 10 € (dans la limite des places disponibles) · +18 ans\nhttps://my.weezevent.com/grinta-1\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les soirées Grinta à la Winter Room demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les soirées Grinta à la Winter Room dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
