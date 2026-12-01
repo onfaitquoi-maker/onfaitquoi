@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-all-night-long-saber-au-chinchin@onfaitquoi.be
+DTSTAMP:20261201T134315Z
+DTSTART:20261212T220000Z
+DTEND:20261213T023000Z
+SUMMARY:All Night Long — Saber au Chinchin
+LOCATION:Le Chinchin\, Rue des Clercs 15\, 7000 Mons
+DESCRIPTION:Saber prend les platines du Chinchin toute la nuit\, en all night long\, dans la cave de la rue des Clercs.\nPrix : Entrée gratuite\nhttps://www.instagram.com/chinchin.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:All Night Long — Saber au Chinchin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:All Night Long — Saber au Chinchin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
