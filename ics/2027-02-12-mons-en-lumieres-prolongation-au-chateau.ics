@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-12-mons-en-lumieres-prolongation-au-chateau@onfaitquoi.be
+DTSTAMP:20261201T184349Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270214
+SUMMARY:Mons en Lumières — prolongation au Château d’Havré
+LOCATION:Château d’Havré\, Rue du Château 23\, 7021 Havré
+DESCRIPTION:L’expérience Mons en Lumières 2027 « Créateur de temps » se prolonge au Château d’Havré. Infos pratiques dévoilées progressivement par les organisateurs.\nPrix : Prix à confirmer\nhttps://www.monsenlumieres.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mons en Lumières — prolongation au Château d’Havré
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
