@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-01-gam-bodenhausen-une-autre-echelle-du-tem@onfaitquoi.be
+DTSTAMP:20261201T135720Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270208
+SUMMARY:Gam Bodenhausen — « Une autre échelle du temps »
+LOCATION:Maison Van Gogh\, Rue du Pavillon 3\, 7033 Cuesmes
+DESCRIPTION:Exposition de l’artiste néerlandaise Gam Bodenhausen\, après plusieurs mois en résidence à la Maison Van Gogh. Sur les terrils du Borinage\, elle observe comment les vestiges de l’exploitation minière (roches noires ou rougies\, empreintes fossilisées\, poutres rouillées) se mêlent peu à peu à une nouvelle végétation. En partenariat avec le réseau Van Gogh Europe.\nPrix : Comprise dans le ticket d’entrée de la Maison Van Gogh (dès 4 €) · aussi avec le Pass Van Gogh (8 €)\nhttps://www.visitmons.be/en/sites-and-museums/van-gogh-house-cuesmes-mons-110528\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gam Bodenhausen — « Une autre échelle du temps »
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
