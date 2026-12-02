@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-la-crepe-a-papa-30m-chalet-au-marche-aux@onfaitquoi.be
+DTSTAMP:20261202T030730Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Crêpe à Papa × 30m² — chalet au Marché aux Herbes
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:La Crêpe à Papa et le 30m² font équipe pour réchauffer le marché de Noël : un chalet gourmand et festif sur le Marché aux Herbes\, du 5 décembre au 3 janvier.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/lacrepeapapa.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Crêpe à Papa × 30m² — chalet au Marché aux Herbes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
