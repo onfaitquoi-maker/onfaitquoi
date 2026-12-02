@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-34e-marche-de-noel-au-chateau-des-ducs-d@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:34e marché de Noël au Château des ducs d’Havré
+LOCATION:Château d’Havré\, Rue du Château 23\, 7021 Havré
+DESCRIPTION:Une centaine d’artisans sous chapiteau chauffé\, petite restauration les 3 jours\, au profit de la restauration du château.\nPrix : Entrée 2 €\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:34e marché de Noël au Château des ducs d’Havré
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

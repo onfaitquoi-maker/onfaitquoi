@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-montagne-en-scene-winter-edition@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261210T183000Z
+DTEND:20261210T213000Z
+SUMMARY:Montagne en Scène — Winter Edition
+LOCATION:Auditorium Abel Dubois\, Esplanade Anne-Charlotte de Lorraine\, 7000 Mons
+DESCRIPTION:Trois films de trail\, d’alpinisme et de ski : des parcours de vie hors du commun et des athlètes qui se livrent sans filtre. VOSTFR. Projection du Plaza à l’Auditorium Abel Dubois.\nPrix : Tarif sur la billetterie\nhttps://www.montagne-en-scene.com/billetterie\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Montagne en Scène — Winter Edition demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Montagne en Scène — Winter Edition dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

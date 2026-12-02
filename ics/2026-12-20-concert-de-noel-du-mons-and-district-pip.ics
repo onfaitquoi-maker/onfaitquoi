@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-concert-de-noel-du-mons-and-district-pip@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261220T140000Z
+DTEND:20261220T170000Z
+SUMMARY:Concert de Noël du Mons and District Pipe Band
+LOCATION:Église Saint-Nicolas-en-Havré\, Rue d’Havré 112\, 7000 Mons
+DESCRIPTION:Les cornemuses du Mons and District Pipe Band fêtent Noël\, cette année avec l’organiste Aldo Plateau et quelques nouveautés au répertoire.\nPrix : Prix à confirmer · places limitées\, réservation\nhttps://tally.so/r/e5Mkeq\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concert de Noël du Mons and District Pipe Band demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concert de Noël du Mons and District Pipe Band dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

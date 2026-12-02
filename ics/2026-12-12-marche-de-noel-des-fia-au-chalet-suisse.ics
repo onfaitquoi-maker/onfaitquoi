@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-marche-de-noel-des-fia-au-chalet-suisse@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Marché de Noël des FIA au Chalet Suisse
+LOCATION:Le Chalet Suisse\, Chemin des Étangs 21\, 7000 Mons
+DESCRIPTION:Premier marché de Noël des FIA : plats des chefs Battiste Deiana et Gilles Barigand\, bière de Noël ou chocolat chaud\, cookies de Maurine Géron et artistes-artisans pour les cadeaux.\nPrix : Accès libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché de Noël des FIA au Chalet Suisse demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché de Noël des FIA au Chalet Suisse dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

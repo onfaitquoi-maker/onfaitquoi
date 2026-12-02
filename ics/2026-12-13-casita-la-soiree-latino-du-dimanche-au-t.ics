@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-casita-la-soiree-latino-du-dimanche-au-t@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261213T210000Z
+DTEND:20261214T013000Z
+SUMMARY:Casita — la soirée latino du dimanche au The Play
+LOCATION:The Play\, Place du Marché aux Herbes 24\, 7000 Mons
+DESCRIPTION:Chaque dimanche\, sons latino et ambiance caliente au The Play. Tenue correcte exigée.\nPrix : Gratuit · 1 shot de tequila acheté = 1 offert\nhttps://theplay.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Casita — la soirée latino du dimanche au The Play demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Casita — la soirée latino du dimanche au The Play dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-06-pendule-de-foucault-venez-voir-tourner-l@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Pendule de Foucault : venez voir tourner la Terre !
+LOCATION:Collégiale Sainte-Waudru\, Place du Chapitre\, 7000 Mons
+DESCRIPTION:Le pendule de Foucault du MUMONS dans la Collégiale : une sphère suspendue à 25 m qui rend visible la rotation de la Terre\, expliquée par des guides.\nPrix : Gratuit · inscription\nhttps://mumons.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pendule de Foucault : venez voir tourner la Terre !
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

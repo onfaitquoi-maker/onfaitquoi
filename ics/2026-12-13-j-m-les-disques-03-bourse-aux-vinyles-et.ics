@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-j-m-les-disques-03-bourse-aux-vinyles-et@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261213T090000Z
+DTEND:20261213T170000Z
+SUMMARY:J’M Les Disques #03 — bourse aux vinyles et jam
+LOCATION:Jeunesses Musicales — Hyon\, Chaussée de Maubeuge 430\, 7022 Hyon (Mons)
+DESCRIPTION:Bourse aux vinyles de tous genres avec les Jeunesses Musicales et Uprise : chinez\, échangez avec des vendeurs passionnés et mixez 30 minutes sur les platines mises à disposition (inscription conseillée). Bar à bières sur place.\nPrix : Entrée libre\nhttps://forms.gle/FHju6BTgm5Bj8G147\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:J’M Les Disques #03 — bourse aux vinyles et jam demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:J’M Les Disques #03 — bourse aux vinyles et jam dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

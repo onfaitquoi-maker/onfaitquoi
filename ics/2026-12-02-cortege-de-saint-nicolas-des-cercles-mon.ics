@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-02-cortege-de-saint-nicolas-des-cercles-mon@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261202T130000Z
+DTEND:20261202T160000Z
+SUMMARY:Cortège de Saint-Nicolas des cercles montois
+LOCATION:Place du Parc\, Place du Parc\, 7000 Mons
+DESCRIPTION:La Saint-Nicolas étudiante : les chars des cercles (WAWA\, FPMS\, FMM\, ARCHI\, ISIC\, ISIMs\, CEFUC\, FSM) partent de la place du Parc à 14h\, puis de Sainte-Waudru vers le Marché aux Poissons à 16h30. Pensez à vos écocups et restez à distance des chars.\nPrix : Gratuit pour le public · forfaits chars auprès des cercles\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cortège de Saint-Nicolas des cercles montois demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cortège de Saint-Nicolas des cercles montois dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

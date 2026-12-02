@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-karaoke-de-saint-nicolas-a-la-lorgnette@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261205T193000Z
+DTEND:20261205T223000Z
+SUMMARY:Karaoké de Saint-Nicolas à La Lorgnette
+LOCATION:La Lorgnette\, Rue des Clercs 2\, 7000 Mons
+DESCRIPTION:Karaoké spécial Saint-Nicolas : tubes festifs\, pépites régressives et classiques indémodables\, pas besoin d’avoir été sage.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karaoké de Saint-Nicolas à La Lorgnette demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karaoké de Saint-Nicolas à La Lorgnette dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

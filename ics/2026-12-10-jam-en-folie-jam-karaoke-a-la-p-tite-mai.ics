@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-jam-en-folie-jam-karaoke-a-la-p-tite-mai@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261210T180000Z
+DTEND:20261210T220000Z
+SUMMARY:Jam en Folie — Jam Karaoké à la P’tite Maison Folie
+LOCATION:La P’tite Maison Folie\, Rue des Arbalestriers 8\, 7000 Mons
+DESCRIPTION:Chacun choisit son morceau et prend le micro : pas besoin d’une voix de star\, juste l’envie de chanter. Avec les Jeunesses Musicales.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jam en Folie — Jam Karaoké à la P’tite Maison Folie demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jam en Folie — Jam Karaoké à la P’tite Maison Folie dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

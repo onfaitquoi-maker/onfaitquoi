@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-hiba-tawaji-invite-ibrahim-maalouf-a-la-@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261218T190000Z
+DTEND:20261218T220000Z
+SUMMARY:Hiba Tawaji invite Ibrahim Maalouf — « À la Française »
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:La chanteuse Hiba Tawaji rend hommage à la chanson française avec son époux\, le trompettiste Ibrahim Maalouf\, qui signe des arrangements entre orchestre classique\, jazz\, pop et sonorités orientales.\nPrix : Tarif sur la billetterie\nhttps://www.ticketmaster.be/event/ibrahim-maalouf-et-hiba-tawaji-a-la-francaise-tickets/640858065\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hiba Tawaji invite Ibrahim Maalouf — « À la Française » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hiba Tawaji invite Ibrahim Maalouf — « À la Française » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

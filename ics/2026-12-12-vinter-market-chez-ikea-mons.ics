@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-vinter-market-chez-ikea-mons@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261212T090000Z
+DTEND:20261212T170000Z
+SUMMARY:Vinter Market chez IKEA Mons
+LOCATION:IKEA Mons\, Place des Grands Prés 1A\, 7000 Mons
+DESCRIPTION:20 créateurs de la région sur le parking du magasin\, concert de musique nordique\, rencontre avec Fabler\, couronnes de bougies de la Sainte-Lucie\, stand de produits suédois et boissons chaudes en terrasse.\nPrix : Accès libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vinter Market chez IKEA Mons demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vinter Market chez IKEA Mons dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

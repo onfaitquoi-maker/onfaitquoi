@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-ntoumos-balkan-jazz-quartet@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261204T190000Z
+DTEND:20261204T220000Z
+SUMMARY:Ntoumos Balkan Jazz Quartet
+LOCATION:Le LA du Hautbois (Chez les Filles)\, Rue du Hautbois 13\, 7000 Mons
+DESCRIPTION:Le trompettiste Dominic Ntoumos entre mélodies grecques\, influences balkaniques et improvisation jazz\, avec Yann Dumont (batterie)\, Victor Abel (piano) et Zoli Kekenj (contrebasse).\nPrix : 18 € · réservation par mail\nmailto:info@leladuhautbois.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ntoumos Balkan Jazz Quartet demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ntoumos Balkan Jazz Quartet dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

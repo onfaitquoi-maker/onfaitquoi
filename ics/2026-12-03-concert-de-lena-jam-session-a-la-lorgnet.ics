@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-03-concert-de-lena-jam-session-a-la-lorgnet@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261203T193000Z
+DTEND:20261203T223000Z
+SUMMARY:Concert de Léna + Jam Session à La Lorgnette
+LOCATION:La Lorgnette\, Rue des Clercs 2\, 7000 Mons
+DESCRIPTION:Léna en concert sur la scène de la taverne\, puis jam session ouverte aux musiciens et chanteurs.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concert de Léna + Jam Session à La Lorgnette demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concert de Léna + Jam Session à La Lorgnette dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

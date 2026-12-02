@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-les-20-ans-du-slam-a-mons@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261212T133000Z
+DTEND:20261212T163000Z
+SUMMARY:Les 20 ans du Slam à Mons
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Mars et l’ASBL enV.I.E.S. soufflent les 20 bougies du slam montois : scène ouverte l’après-midi\, soirée avec invités puis after « La fièvre du SLAMedi soir » avec Miss Freak Adèle. Expo photo « 20 ans de Slam » dans le hall.\nPrix : Gratuit\nhttps://surmars.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les 20 ans du Slam à Mons demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les 20 ans du Slam à Mons dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

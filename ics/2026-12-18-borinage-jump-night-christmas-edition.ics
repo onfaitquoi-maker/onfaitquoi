@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-borinage-jump-night-christmas-edition@onfaitquoi.be
+DTSTAMP:20261202T113605Z
+DTSTART:20261218T180000Z
+DTEND:20261218T210000Z
+SUMMARY:Borinage Jump Night — Christmas Edition
+LOCATION:New Jump Mons\, Rue Grande 208\, 7020 Nimy
+DESCRIPTION:Le Boribar s’installe chez New Jump : la Brasserie du Borinage derrière le bar\, des petits plats sur place et des artisans pour les derniers cadeaux. Les enfants (et les grands) peuvent sauter en nocturne.\nPrix : Entrée libre au bar et aux stands · nocturne trampoline 13 €\nhttps://mons.newjump.be/trampoline-parc-mons/formules/evenements/borinage-jump-night\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Borinage Jump Night — Christmas Edition demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Borinage Jump Night — Christmas Edition dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
