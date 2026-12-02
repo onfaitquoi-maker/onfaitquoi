@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-03-avant-premiere-fjord-cristian-mungiu@onfaitquoi.be
-DTSTAMP:20261202T014839Z
-DTSTART:20261203T190000Z
-DTEND:20261203T220000Z
+DTSTAMP:20261202T025335Z
+DTSTART:20261203T193000Z
+DTEND:20261203T223000Z
 SUMMARY:Avant-première : Fjord — Cristian Mungiu
 LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
-DESCRIPTION:Avant-première avec le Love International Film Festival. Accueil dès 19h30 avec une coupe de Ruffus ou un soft offert \; le programme annonce aussi la projection à 20h30. VOSTFR\, 2h26.\nPrix : Tarif affiché sur la billetterie\nhttps://plaza-mons.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Soirée de présentation de la 42e édition du Love International Film Festival. Dès 19h30 : accueil avec une coupe de Ruffus ou un soft offert. 20h10 : premiers éléments du programme du festival. 20h30 : projection de Fjord en avant-première (Palme d’or Cannes 2026). VOSTFR\, 2h26.\nPrix : Tarif affiché sur la billetterie\nhttps://plaza-mons.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Avant-première : Fjord — Cristian Mungiu demain
