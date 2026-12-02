@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-soiree-paix-dieu-dj-set-mehdi-percuss-au@onfaitquoi.be
+DTSTAMP:20261202T202326Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:Soirée Paix Dieu — DJ set × Mehdi Percuss au chalet de La Bibliothèque
+LOCATION:Chalet de La Bibliothèque — marché de Noël\, Grand-Place\, 7330 Saint-Ghislain
+DESCRIPTION:Soirée Paix Dieu au marché de Noël de Saint-Ghislain : DJ set accompagné du percussionniste Mehdi Percuss\, chalet ouvert.\nPrix : Gratuit\nhttps://www.instagram.com/labibliothequebar/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Paix Dieu — DJ set × Mehdi Percuss au chalet de La Bibliothèque demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Paix Dieu — DJ set × Mehdi Percuss au chalet de La Bibliothèque dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

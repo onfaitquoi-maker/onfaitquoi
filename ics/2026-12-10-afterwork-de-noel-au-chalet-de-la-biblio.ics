@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-afterwork-de-noel-au-chalet-de-la-biblio@onfaitquoi.be
+DTSTAMP:20261202T202326Z
+DTSTART:20261210T180000Z
+DTEND:20261210T210000Z
+SUMMARY:Afterwork de Noël au chalet de La Bibliothèque
+LOCATION:Chalet de La Bibliothèque — marché de Noël\, Grand-Place\, 7330 Saint-Ghislain
+DESCRIPTION:La Bibliothèque s’installe au marché de Noël de Saint-Ghislain : afterwork de Noël au chalet\, puis DJ set.\nPrix : Gratuit\nhttps://www.instagram.com/labibliothequebar/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Afterwork de Noël au chalet de La Bibliothèque demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Afterwork de Noël au chalet de La Bibliothèque dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

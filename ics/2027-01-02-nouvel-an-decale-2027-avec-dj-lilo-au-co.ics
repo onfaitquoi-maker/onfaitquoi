@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-nouvel-an-decale-2027-avec-dj-lilo-au-co@onfaitquoi.be
+DTSTAMP:20261202T202326Z
+DTSTART:20270102T200000Z
+DTEND:20270102T230000Z
+SUMMARY:Nouvel An décalé 2027 avec DJ Lilo au Cowor-Coeur
+LOCATION:Coworcoeur\, Rue Ferrer 104 D\, 7080 Frameries
+DESCRIPTION:2027 mérite un double départ : le Cowor-Coeur remet ça avec DJ Lilo\, DJ officiel de Nostalgie. Champagne\, cotillons et ambiance Nouvel An.\nPrix : Entrée libre · réservation souhaitée\nmailto:info@cowor-coeur.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An décalé 2027 avec DJ Lilo au Cowor-Coeur demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An décalé 2027 avec DJ Lilo au Cowor-Coeur dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
