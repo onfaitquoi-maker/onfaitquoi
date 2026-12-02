@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-seven-christmas-run-run-brunch-et-dj@onfaitquoi.be
+DTSTAMP:20261202T031504Z
+DTSTART:20261213T093000Z
+DTEND:20261213T123000Z
+SUMMARY:Seven Christmas Run — run\, brunch et DJ
+LOCATION:La Bibliothèque\, Grand-Place 36\, 7330 Saint-Ghislain
+DESCRIPTION:Édition de Noël du run du dimanche avec le Seven Club : course en groupe au départ de La Bibliothèque\, puis brunch et DJ set.\nPrix : Run gratuit · infos brunch auprès du club\nhttps://www.sevenclub.io/join\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seven Christmas Run — run\, brunch et DJ demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seven Christmas Run — run\, brunch et DJ dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

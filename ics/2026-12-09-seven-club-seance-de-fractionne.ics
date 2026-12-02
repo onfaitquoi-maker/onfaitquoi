@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-seven-club-seance-de-fractionne@onfaitquoi.be
+DTSTAMP:20261202T031504Z
+DTSTART:20261209T180000Z
+DTEND:20261209T210000Z
+SUMMARY:Seven Club — séance de fractionné
+LOCATION:La Bibliothèque\, Grand-Place 36\, 7330 Saint-Ghislain
+DESCRIPTION:Séance de fractionné en groupe avec le Seven Club\, rendez-vous à La Bibliothèque.\nPrix : Gratuit · inscription au groupe via le formulaire du club\nhttps://www.sevenclub.io/join\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seven Club — séance de fractionné demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seven Club — séance de fractionné dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
