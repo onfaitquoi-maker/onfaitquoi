@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-23-la-diva-live-christmas-edition-au-soho@onfaitquoi.be
-DTSTAMP:20261202T031504Z
+DTSTAMP:20261202T031650Z
 DTSTART:20261223T203000Z
 DTEND:20261223T233000Z
 SUMMARY:La Diva Live — Christmas Edition au Soho
 LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
-DESCRIPTION:La Diva revient au Soho en édition de Noël : live drag singer & performer à 21h30\, puis DJ GV aux platines dès 23h.\nPrix : Entrée gratuite · réservation de table en ligne conseillée\nhttps://soho-mons.be/fr/reservation\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Édition de Noël de La Diva Live : à 21h30\, une drag singer et performeuse en live\, exceptionnellement de retour au Soho. Dès 23h\, DJ GV prend le relais.\nPrix : Gratuit\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:La Diva Live — Christmas Edition au Soho demain
