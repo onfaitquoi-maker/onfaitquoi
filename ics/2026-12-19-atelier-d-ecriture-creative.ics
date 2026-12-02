@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-atelier-d-ecriture-creative@onfaitquoi.be
+DTSTAMP:20261202T111915Z
+DTSTART:20261219T130000Z
+DTEND:20261219T150000Z
+SUMMARY:Atelier d’écriture créative
+LOCATION:Colfontaine (adresse communiquée à l’inscription)\, 7340 Colfontaine
+DESCRIPTION:Atelier d’écriture créative animé par Caroline\, en petit groupe (7 personnes maximum)\, pour adultes et ados. Différents exercices pour réveiller la part créative qui sommeille en vous\, avec la possibilité de partager vos textes\, sans obligation. Inscription par message ou par téléphone.\nPrix : 15 € la séance · le paiement valide l’inscription\ntel:+32475204796\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier d’écriture créative demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier d’écriture créative dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
