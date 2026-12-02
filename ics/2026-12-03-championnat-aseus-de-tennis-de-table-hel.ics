@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-03-championnat-aseus-de-tennis-de-table-hel@onfaitquoi.be
+DTSTAMP:20261202T112955Z
+DTSTART:20261203T181500Z
+DTEND:20261203T211500Z
+SUMMARY:Championnat ASEUS de tennis de table — HELHa vs Wolves
+LOCATION:Hall multisports d’Hyon\, Rue du By 10\, 7022 Hyon (Mons)
+DESCRIPTION:Match du championnat étudiant ASEUS de tennis de table par équipe : la HELHa reçoit les Wolves (UCLouvain).\nPrix : Prix à confirmer\nhttps://www.aseus.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Championnat ASEUS de tennis de table — HELHa vs Wolves demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Championnat ASEUS de tennis de table — HELHa vs Wolves dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

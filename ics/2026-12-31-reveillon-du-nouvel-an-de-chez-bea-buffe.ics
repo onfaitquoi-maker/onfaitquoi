@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-reveillon-du-nouvel-an-de-chez-bea-buffe@onfaitquoi.be
+DTSTAMP:20261202T112955Z
+DTSTART:20261231T170000Z
+DTEND:20270101T040000Z
+SUMMARY:Réveillon du Nouvel An de Chez Béa — buffet\, karaoké et DJ
+LOCATION:Salle Calva (Cuesmes)\, Place de Cuesmes 5\, 7033 Cuesmes (Mons)
+DESCRIPTION:Le café Chez Béa organise le réveillon à la salle Calva de Cuesmes : buffet froid terre et mer à volonté\, buffet de fromages\, une bouteille de rosé offerte par table de 4 et un verre de mousseux à minuit. Chansons interprétées par Bébé\, grand karaoké pour le passage à l’an neuf\, puis DJ Aurélien jusqu’au bout de la nuit.\nPrix : 50 € par personne (enfants : renseignements par téléphone) · réservation obligatoire\ntel:+32479254665\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Réveillon du Nouvel An de Chez Béa — buffet\, karaoké et DJ demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Réveillon du Nouvel An de Chez Béa — buffet\, karaoké et DJ dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

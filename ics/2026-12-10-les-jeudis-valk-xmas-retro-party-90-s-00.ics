@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-les-jeudis-valk-xmas-retro-party-90-s-00@onfaitquoi.be
+DTSTAMP:20261202T112955Z
+DTSTART:20261210T190000Z
+DTEND:20261211T010000Z
+SUMMARY:Les Jeudis Valk — Xmas Retro Party 90’s & 00’s
+LOCATION:Palais des Congrès (MICX)\, Avenue Melina Mercouri 9\, 7000 Mons
+DESCRIPTION:Dernier Jeudis Valk de 2026 : les tubes des années 90 et 2000 avec une touche de Noël. Aux platines : Stéphane Baert en special guest et DJ Vince\, résident. Un groupe de 5 filles arrivé entre 20h et 22h = 1 bouteille de bulles offerte \; bouteille offerte aussi pour un anniversaire en décembre. Tables : Maxence au 0471 59 65 31.\nPrix : Entrée gratuite\, sans réservation\nmailto:event@hotelmons.eu\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Jeudis Valk — Xmas Retro Party 90’s & 00’s demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Jeudis Valk — Xmas Retro Party 90’s & 00’s dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
