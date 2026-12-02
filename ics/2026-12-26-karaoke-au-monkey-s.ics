@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-karaoke-au-monkey-s@onfaitquoi.be
+DTSTAMP:20261202T135429Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Karaoké au Monkey’s
+LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
+DESCRIPTION:Soirée karaoké au Monkey’s Café\, pour digérer Noël en chantant.\nPrix : Gratuit\nhttps://monkeyscafe.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karaoké au Monkey’s
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-bingo-drag-au-monkey-s@onfaitquoi.be
+DTSTAMP:20261202T135429Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bingo Drag au Monkey’s
+LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
+DESCRIPTION:Soirée bingo animée en mode drag au Monkey’s Café.\nPrix : Prix à confirmer\nhttps://monkeyscafe.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bingo Drag au Monkey’s
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-catch-impro-au-monkey-s-atelier-public@onfaitquoi.be
+DTSTAMP:20261202T135429Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
+SUMMARY:Catch Impro au Monkey’s — atelier public
+LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
+DESCRIPTION:Dernier rendez-vous impro de l’année au Monkey’s : un catch impro joué par la classe de 2e année de la Caméléon Créations\, en atelier public.\nPrix : Prix à confirmer\nhttps://www.impromons.be/catch-impro/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Catch Impro au Monkey’s — atelier public demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Catch Impro au Monkey’s — atelier public dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
