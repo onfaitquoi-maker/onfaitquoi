@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-14-ento-mons-2027-bourse-aux-insectes@onfaitquoi.be
-DTSTAMP:20261203T140125Z
+DTSTAMP:20261203T140245Z
 DTSTART:20270214T083000Z
 DTEND:20270214T153000Z
 SUMMARY:ENTO-MONS 2027 — bourse aux insectes
 LOCATION:Palais des Congrès (MICX)\, Avenue Melina Mercouri 9\, 7000 Mons
-DESCRIPTION:28e bourse entomologique internationale : plus de 60 exposants d’insectes naturalisés (collection\, étude\, décoration)\, au Palais des Congrès de Mons.\nPrix : Entrée 5 €\nhttps://monsblog.be/information/ento-mons-dimanche-14-fevrier-2027-palais-des-congres-mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:28e bourse entomologique internationale : insectes du monde entier à découvrir\, admirer\, acheter ou échanger\, avec éleveurs\, collectionneurs et spécialistes. Organisée par le Kiwanis Mons en Hainaut au profit des enfants défavorisés. Accès PMR.\nPrix : Entrée 5 €\nhttps://monsblog.be/information/ento-mons-dimanche-14-fevrier-2027-palais-des-congres-mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ENTO-MONS 2027 — bourse aux insectes demain

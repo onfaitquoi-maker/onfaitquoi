@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-p-tit-marche-de-noel-des-createur-rices@onfaitquoi.be
+DTSTAMP:20261203T140245Z
+DTSTART:20261216T130000Z
+DTEND:20261216T200000Z
+SUMMARY:P’tit marché de Noël des créateur·rices
+LOCATION:La P’tite Maison Folie (rue de Nimy 46)\, Rue des Arbalestriers 8\, 7000 Mons
+DESCRIPTION:Marché de Noël local et responsable : une vingtaine d’artisans (illustration\, cosmétique\, bougies\, maroquinerie\, zéro déchet\, bijoux\, céramique\, textile). Chocolat ou vin chaud\, bières du GT Brasserie et petites choses à grignoter du GT Cuisine.\nPrix : Gratuit\nhttps://surmars.be/agenda/2026-12/rendez-vous/ptit-marche-de-noel-3\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:P’tit marché de Noël des créateur·rices demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:P’tit marché de Noël des créateur·rices dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

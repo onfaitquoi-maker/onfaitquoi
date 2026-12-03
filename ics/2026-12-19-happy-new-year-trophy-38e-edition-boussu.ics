@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-happy-new-year-trophy-38e-edition-boussu@onfaitquoi.be
+DTSTAMP:20261203T140245Z
+DTSTART:20261219T130000Z
+DTEND:20261219T160000Z
+SUMMARY:Happy New Year Trophy — 38e édition (Boussu → Quaregnon)
+LOCATION:Salle Edgard Hismans\, Rue de l’Égalité 60\, 7390 Quaregnon
+DESCRIPTION:Course festive de fin d’année : 11 km (10\,98 km) à pied ou en courant\, via le site du Grand-Hornu\, au départ du centre sportif d’Hornu (navettes depuis la salle Edgard Hismans à Quaregnon). Prix aux costumes\, tombola\, médaille offerte aux 1 000 premiers inscrits\, bar\, restauration et ambiance musicale.\nPrix : Préinscription (jusqu’au 17/12) : marche 5 € · course 9 € · sur place : marche 7 € · course 11 €\nhttps://fr.milesrepublic.com/event/happy-new-year-trophy-13135\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy New Year Trophy — 38e édition (Boussu → Quaregnon) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy New Year Trophy — 38e édition (Boussu → Quaregnon) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

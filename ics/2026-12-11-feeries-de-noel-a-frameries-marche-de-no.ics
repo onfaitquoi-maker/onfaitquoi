@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-feeries-de-noel-a-frameries-marche-de-no@onfaitquoi.be
+DTSTAMP:20261203T140245Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Féeries de Noël à Frameries — marché de Noël
+LOCATION:Grand-Place de Frameries (Hôtel communal)\, Rue Archimède 1\, 7080 Frameries
+DESCRIPTION:Marché de Noël de la commune sur la Grand-Place. Vendredi : ouverture à 16h30\, animations musicales\, concert des élèves de l’Académie à 18h (église Sainte-Waudru). Samedi : grimage\, sculpteur de ballons\, jongleurs\, échassiers lumineux\, cougnoles du Père Noël (17h–18h30)\, show laser sur l’Hôtel communal à 18h30\, soirée DJ 19h–22h. Dimanche : village des associations\, gospel\, clôture de la collecte « Une surprise pour tous » et concert de Noël 16h–18h.\nPrix : Accès libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Féeries de Noël à Frameries — marché de Noël
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
