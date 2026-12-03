@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-soiree-de-saint-nicolas-avec-dj-ashlyi-a@onfaitquoi.be
+DTSTAMP:20261203T124203Z
+DTSTART:20261205T190000Z
+DTEND:20261206T030000Z
+SUMMARY:Soirée de Saint-Nicolas avec DJ Ashlyi au Friendly Bar
+LOCATION:The Friendly Bar\, Rue de la Coupe 24\, 7000 Mons
+DESCRIPTION:Keview présente une soirée de Saint-Nicolas au Friendly Bar avec DJ Ashlyi aux platines\, ouverte à tous. Happy hour de 21h à 22h.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lebarfriendly/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée de Saint-Nicolas avec DJ Ashlyi au Friendly Bar demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée de Saint-Nicolas avec DJ Ashlyi au Friendly Bar dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
