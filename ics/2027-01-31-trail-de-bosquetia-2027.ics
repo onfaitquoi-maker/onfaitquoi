@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-trail-de-bosquetia-2027@onfaitquoi.be
+DTSTAMP:20261203T140125Z
+DTSTART:20270131T073000Z
+DTEND:20270131T100000Z
+SUMMARY:Trail de Bosquetia 2027
+LOCATION:Rugby Club Frameries\, Rue des Templiers\, 7080 Frameries
+DESCRIPTION:Trail au profit de l’école des jeunes du Rugby Club de Frameries : 33 km (640 D+\, label Betrail)\, 25 km\, 17 km (aussi en canicross) et 9 km\, plus des marches de 5\, 9 et 17 km. Événement cashless.\nPrix : Pré-inscription : 33 km 17 € · 25 km 15 € · 17 km et canicross 13 € · 9 km 10 € (+3 € sur place) · marches 3 €\nhttps://ultratiming.ledossard.com/inscription/index.php?id=3309\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trail de Bosquetia 2027 demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trail de Bosquetia 2027 dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

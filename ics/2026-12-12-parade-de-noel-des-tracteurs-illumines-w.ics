@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-parade-de-noel-des-tracteurs-illumines-w@onfaitquoi.be
+DTSTAMP:20261203T140125Z
+DTSTART:20261212T163000Z
+DTEND:20261212T193000Z
+SUMMARY:Parade de Noël des tracteurs illuminés — Wihéries\, Dour\, Élouges\, Audregnies
+LOCATION:Ferme Coolsaet (Wihéries)\, Route de Quiévrain 1\, 7370 Wihéries (Dour)
+DESCRIPTION:Des tracteurs décorés de milliers de lumières traversent Wihéries\, Dour\, Élouges et Audregnies. Départ Route de Quiévrain 1 à Wihéries\, arrivée à l’école communale (rue de la Carrière 3) avec rencontre du Père Noël\, spectacle pour petits et grands et repas convivial.\nPrix : Gratuit (repas à l’arrivée : infos à venir)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parade de Noël des tracteurs illuminés — Wihéries\, Dour\, Élouges\, Audregnies demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parade de Noël des tracteurs illuminés — Wihéries\, Dour\, Élouges\, Audregnies dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

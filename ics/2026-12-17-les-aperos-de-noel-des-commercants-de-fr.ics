@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-les-aperos-de-noel-des-commercants-de-fr@onfaitquoi.be
+DTSTAMP:20261203T140125Z
+DTSTART:20261217T160000Z
+DTEND:20261217T210000Z
+SUMMARY:Les apéros de Noël des commerçants de Frameries
+LOCATION:L’Épicentre de Frameries\, Centre de Frameries\, 7080 Frameries
+DESCRIPTION:Les commerçants font vivre le centre de Frameries : musique d’ambiance\, petite restauration et places assises pour un apéro de Noël convivial. Aussi les 3\, 4\, 5\, 10\, 17\, 18 et 19 décembre.\nPrix : Accès libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les apéros de Noël des commerçants de Frameries demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les apéros de Noël des commerçants de Frameries dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
