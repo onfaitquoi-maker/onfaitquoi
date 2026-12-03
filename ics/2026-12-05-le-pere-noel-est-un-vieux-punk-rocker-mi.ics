@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-le-pere-noel-est-un-vieux-punk-rocker-mi@onfaitquoi.be
-DTSTAMP:20261203T140245Z
+DTSTAMP:20261203T140553Z
 DTSTART:20261205T140000Z
 DTEND:20261205T170000Z
 SUMMARY:Le Père Noël est un vieux Punk’Rocker — mini-fest solidaire
-LOCATION:Rue du Moulin de Nimy 220\, Rue du Moulin de Nimy 220\, 7020 Mons
-DESCRIPTION:Mini-fest punk au profit des enfants : 6 groupes (Arkendust\, Gang de Lapins\, Apunkalypse\, Groinck\, Jimmy Punk Shlag\, Tante Adèle et la famille) et DJ Brut de Rythm. Les jouets récoltés sont redistribués dans des centres et foyers pour jeunes.\nPrix : Entrée = un jouet propre en très bon état ou neuf (pas de peluches)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+LOCATION:Ancien hôtel communal de Nimy\, Rue du Moulin de Nimy 220\, 7020 Nimy (Mons)
+DESCRIPTION:Mini-fest punk au profit des enfants : 6 groupes (Arkendust\, Gang de Lapins\, Apunkalypse\, Groinck\, Jimmy Punk Shlag\, Tante Adèle et la famille) et DJ Brut de Rythm. Les jouets récoltés sont redistribués dans des centres et foyers pour jeunes. Organisé par Sanglier déglingué et La Horde.\nPrix : Entrée = un jouet propre en très bon état ou neuf (pas de peluches)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le Père Noël est un vieux Punk’Rocker — mini-fest solidaire demain
