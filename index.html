@@ -1029,7 +1029,7 @@ const RECAT=[
  [/Marche canine/i,'sport'],
 ];
 EVENTS.forEach(e=>{
-  for(const [re,c] of RECAT){ if(re.test(e.title)){ e.cat=c; break; } }
+  if(e.cat!=='soiree') for(const [re,c] of RECAT){ if(re.test(e.title)){ e.cat=c; break; } }
   if(e.cat==='culture') e.cat='concert';
   if(e.cat==='marche') e.cat='festival';
   if(!CATS[e.cat]) e.cat='soiree';
