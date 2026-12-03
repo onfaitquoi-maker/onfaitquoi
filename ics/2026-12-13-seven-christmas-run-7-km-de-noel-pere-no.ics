@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-seven-christmas-run-7-km-de-noel-pere-no@onfaitquoi.be
+DTSTAMP:20261203T222123Z
+DTSTART:20261213T150000Z
+DTEND:20261213T180000Z
+SUMMARY:Seven Christmas Run — 7 km de Noël\, Père Noël et Grinch
+LOCATION:La Bibliothèque\, Grand-Place 36\, 7330 Saint-Ghislain
+DESCRIPTION:Course collective de 7 km à allure tranquille dans l’ambiance de Noël avec le Seven Club : happening avec le Père Noël et le Grinch sur le parcours\, pit stop avec chocolat chaud\, vin chaud et shot de Noël\, puis arrivée au chalet de La Bibliothèque sur la Grand-Place de Saint-Ghislain (à manger\, à boire\, chaufferettes et musique). Concert gospel à 18h juste en face. Bonnet de Noël conseillé \; infos par message au club.\nPrix : Gratuit\, ouvert à tous\nhttps://www.instagram.com/sevenclub.io/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seven Christmas Run — 7 km de Noël\, Père Noël et Grinch demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seven Christmas Run — 7 km de Noël\, Père Noël et Grinch dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
