@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-nyota-les-enfants-lumiere-en-presence-de@onfaitquoi.be
+DTSTAMP:20261204T235213Z
+DTSTART:20261204T170000Z
+DTEND:20261204T200000Z
+SUMMARY:Nyota\, les enfants lumière — en présence des réalisateurs
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Séance spéciale du film belge de Vanessa Kabwela et Idriss Gabel\, en leur présence\, avec le CIEP Hainaut Centre. VO française\, 1h30.\nPrix : 8 €\nhttps://plaza-mons.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nyota\, les enfants lumière — en présence des réalisateurs demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nyota\, les enfants lumière — en présence des réalisateurs dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

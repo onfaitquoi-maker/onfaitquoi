@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-afroland-a-l-arnvk-dj-oreoo-marco-b-day@onfaitquoi.be
+DTSTAMP:20261204T235213Z
+DTSTART:20261204T170000Z
+DTEND:20261204T200000Z
+SUMMARY:Afroland à l’ARNVK — DJ Oreoo (Marco B-Day)
+LOCATION:ARNVK\, Marché aux Herbes 25\, 7000 Mons
+DESCRIPTION:Soirée Afroland à l’ARNVK (Marché aux Herbes 25) avec DJ Oreoo aux platines\, pour fêter l’anniversaire de Marco. Bouteille de vodka à 50 € avant 23h.\nPrix : Entrée gratuite · bouteille de vodka à 50 € avant 23h\nhttps://www.instagram.com/arnvkmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Afroland à l’ARNVK — DJ Oreoo (Marco B-Day) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Afroland à l’ARNVK — DJ Oreoo (Marco B-Day) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
