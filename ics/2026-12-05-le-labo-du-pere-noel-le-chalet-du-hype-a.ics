@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-le-labo-du-pere-noel-le-chalet-du-hype-a@onfaitquoi.be
-DTSTAMP:20261204T190945Z
+DTSTAMP:20261204T202229Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270104
 SUMMARY:Le Labo du Père Noël — le chalet du Hype au marché de Noël
 LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
-DESCRIPTION:Le Hype revient sur la Grand-Place avec son chalet « Le Labo du Père Noël » : vins\, cocktails\, bières\, boissons chaudes et surprises. Et pour prolonger la fête\, une after au Hype le samedi\, à la fermeture du marché.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/lehypemons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le Hype revient sur la Grand-Place avec son chalet « Le Labo du Père Noël » : vins\, cocktails\, bières\, boissons chaudes et surprises. Et pour prolonger la fête\, une after au Hype le samedi 5 décembre\, à la fermeture du marché.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/lehypemons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le Labo du Père Noël — le chalet du Hype au marché de Noël
