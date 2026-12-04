@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-04-ashlyi-s-birthday-show-drag-avec-saoul-a@onfaitquoi.be
-DTSTAMP:20261204T155854Z
+DTSTAMP:20261204T163849Z
 DTSTART:20261204T190000Z
 DTEND:20261205T030000Z
 SUMMARY:Ashlyi’s Birthday — show drag avec Saoul au Friendly Bar
 LOCATION:The Friendly Bar\, Rue de la Coupe 24\, 7000 Mons
-DESCRIPTION:Ashlyi fête son anniversaire au Friendly Bar : show drag avec Saoul et DJ set 80s\, 90s\, 00s\, 10s et 20s.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lebarfriendly/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Ashlyi fête son anniversaire au Friendly Bar : show drag avec Saoul et DJ set 80s\, 90s\, 00s\, 10s et 20s. Saint-Nicolas passera aussi dans la soirée.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lebarfriendly/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ashlyi’s Birthday — show drag avec Saoul au Friendly Bar demain
