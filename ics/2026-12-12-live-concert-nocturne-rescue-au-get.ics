@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-live-concert-nocturne-rescue-au-get@onfaitquoi.be
+DTSTAMP:20261204T223227Z
+DTSTART:20261211T233000Z
+DTEND:20261212T023000Z
+SUMMARY:Live concert nocturne « Rescue » au GET
+LOCATION:Le GET\, Marché aux Herbes 22\, 7000 Mons
+DESCRIPTION:Concert nocturne du groupe Rescue au GET\, dans le cadre de l’agenda des Jack’s. Début à 00h30 (dans la nuit du samedi au dimanche).\nPrix : Entrée gratuite\nhttps://www.instagram.com/getmons7000/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Live concert nocturne « Rescue » au GET demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Live concert nocturne « Rescue » au GET dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-get-locos-christmas-edition@onfaitquoi.be
+DTSTAMP:20261204T223227Z
+DTSTART:20261210T210000Z
+DTEND:20261211T000000Z
+SUMMARY:GET Locos · Christmas Édition
+LOCATION:Le GET\, Marché aux Herbes 22\, 7000 Mons
+DESCRIPTION:Latin party de Noël au GET avec DJ KMR aux platines.\nPrix : Entrée gratuite\nhttps://www.instagram.com/getmons7000/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GET Locos · Christmas Édition demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GET Locos · Christmas Édition dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
