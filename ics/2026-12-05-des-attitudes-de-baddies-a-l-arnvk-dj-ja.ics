@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-des-attitudes-de-baddies-a-l-arnvk-dj-ja@onfaitquoi.be
+DTSTAMP:20261205T150805Z
+DTSTART:20261205T170000Z
+DTEND:20261205T200000Z
+SUMMARY:Des attitudes de Baddies à l’ARNVK — DJ Jake
+LOCATION:ARNVK\, Marché aux Herbes 25\, 7000 Mons
+DESCRIPTION:Soirée « Des attitudes de Baddies » à l’ARNVK (Marché aux Herbes 25) avec DJ Jake aux platines. Shots à 1 € de 20h à 23h.\nPrix : Entrée gratuite · shot à 1 € de 20h à 23h\nhttps://www.instagram.com/arnvkmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Des attitudes de Baddies à l’ARNVK — DJ Jake demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Des attitudes de Baddies à l’ARNVK — DJ Jake dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
