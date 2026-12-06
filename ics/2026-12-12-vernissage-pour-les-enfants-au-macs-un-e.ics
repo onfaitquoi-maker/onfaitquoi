@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-vernissage-pour-les-enfants-au-macs-un-e@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Vernissage pour les enfants au MACS — « Un équilibre temporaire »
+LOCATION:MACS — Grand-Hornu\, Rue Sainte-Louise 82\, 7301 Hornu
+DESCRIPTION:Les enfants inaugurent la nouvelle expo du MACS : visite guidée avec activités créatives dans les salles\, puis goûter. Réservation aussi au 065 61 39 02 ou reservations@grand-hornu.be.\nPrix : Gratuit · 6–12 ans · sur réservation\nhttps://www.billetweb.fr/macs-vernissage-pour-les-enfants\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vernissage pour les enfants au MACS — « Un équilibre temporaire » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vernissage pour les enfants au MACS — « Un équilibre temporaire » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

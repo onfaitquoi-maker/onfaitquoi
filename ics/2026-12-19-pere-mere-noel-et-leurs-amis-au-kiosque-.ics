@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-pere-mere-noel-et-leurs-amis-au-kiosque-@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261219T130000Z
+DTEND:20261219T170000Z
+SUMMARY:Père & Mère Noël et leurs amis au Kiosque Magique
+LOCATION:Kiosque Magique — Grand-Place\, Grand-Place\, 7000 Mons
+DESCRIPTION:Le Père et la Mère Noël et leurs amis accueillent les enfants au Kiosque Magique du marché de Noël Mons Cœur en Neige.\nPrix : Accès libre (à confirmer)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Père & Mère Noël et leurs amis au Kiosque Magique demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Père & Mère Noël et leurs amis au Kiosque Magique dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

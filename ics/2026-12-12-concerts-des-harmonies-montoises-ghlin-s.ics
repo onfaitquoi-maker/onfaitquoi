@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-concerts-des-harmonies-montoises-ghlin-s@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:Concerts des Harmonies montoises — Ghlin & Saint-Georges
+LOCATION:Église Sainte-Élisabeth\, Rue de Nimy 31\, 7000 Mons
+DESCRIPTION:Concerts de Noël des harmonies de la région à l’église Sainte-Élisabeth\, dans le cadre de Mons Cœur en Neige.\nPrix : Prix à confirmer\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concerts des Harmonies montoises — Ghlin & Saint-Georges demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concerts des Harmonies montoises — Ghlin & Saint-Georges dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

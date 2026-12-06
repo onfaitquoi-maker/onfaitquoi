@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-soiree-a-l-ancienne-de-tipik-sur-la-gran@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261218T180000Z
+DTEND:20261218T220000Z
+SUMMARY:Soirée « À l’ancienne » de Tipik sur la Grand-Place
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:Soirée dansante RTBF Tipik « À l’ancienne » : les tubes des années 90 et 2000 en plein air au marché de Noël.\nPrix : Accès libre (à confirmer)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée « À l’ancienne » de Tipik sur la Grand-Place demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée « À l’ancienne » de Tipik sur la Grand-Place dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

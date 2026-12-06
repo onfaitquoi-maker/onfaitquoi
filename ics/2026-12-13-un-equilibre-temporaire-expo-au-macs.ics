@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-un-equilibre-temporaire-expo-au-macs@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270308
+SUMMARY:Un équilibre temporaire — expo au MACS
+LOCATION:MACS — Grand-Hornu\, Rue Sainte-Louise 82\, 7301 Hornu
+DESCRIPTION:Exposition collective organisée avec Le Botanique (commissaire : Jérôme André) : Lara Gasparotto\, Eva L’Hoest\, Pierre Liebaert\, Myrthe van der Mark\, Xavier Mary\, Julien Meert\, Léonard Pongo\, Yoel Pytowski\, Stéphanie Roland\, Maria Saygua André\, Jonathan Sullam\, Emmanuel Van der Auwera et Luca Vanello.\nPrix : Prix à confirmer · visites guidées gratuites mar.–ven. 14h\, dim. 11h et 14h\nhttps://www.mac-s.be/en/exhibitions/un-equilibre-temporaire\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Un équilibre temporaire — expo au MACS
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

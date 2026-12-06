@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-dj-night-sur-la-grand-place-mons-c-ur-en@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261211T180000Z
+DTEND:20261211T220000Z
+SUMMARY:DJ night sur la Grand-Place — Mons Cœur en Neige
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:Soirée DJ en plein air au cœur du marché de Noël\, sur la Grand-Place.\nPrix : Gratuit\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJ night sur la Grand-Place — Mons Cœur en Neige demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJ night sur la Grand-Place — Mons Cœur en Neige dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

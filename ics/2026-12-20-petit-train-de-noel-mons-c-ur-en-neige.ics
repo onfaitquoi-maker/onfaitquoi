@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-petit-train-de-noel-mons-c-ur-en-neige@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261220T130000Z
+DTEND:20261220T190000Z
+SUMMARY:Petit Train de Noël — Mons Cœur en Neige
+LOCATION:Rues commerçantes entre les 3 pôles du marché\, Grand-Place\, 7000 Mons
+DESCRIPTION:Le petit train de Noël relie gratuitement les trois pôles du marché (Grand-Place\, place Léopold\, Marché aux Herbes) par les rues commerçantes. Accessible aux personnes à mobilité réduite.\nPrix : Gratuit\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Petit Train de Noël — Mons Cœur en Neige demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Petit Train de Noël — Mons Cœur en Neige dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

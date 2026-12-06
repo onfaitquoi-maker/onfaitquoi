@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-marche-de-noel-solidaire-du-cpas@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261209T110000Z
+DTEND:20261209T170000Z
+SUMMARY:Marché de Noël solidaire du CPAS
+LOCATION:Pôle d’Accueil du CPAS de Mons\, Rue Lamir 29-31\, 7000 Mons
+DESCRIPTION:Marché de Noël solidaire avec les associations partenaires du CPAS de Mons\, au Pôle d’Accueil\, dans le cadre de Mons Cœur en Neige.\nPrix : Accès libre (à confirmer)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché de Noël solidaire du CPAS demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marché de Noël solidaire du CPAS dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

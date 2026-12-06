@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-marche-de-noel-du-cfan-a-la-salle-calva-@onfaitquoi.be
-DTSTAMP:20261205T150805Z
-DTSTART;VALUE=DATE:20261205
+DTSTAMP:20261206T150908Z
+DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Marché de Noël du CFAN à la salle Calva de Maisières
 LOCATION:Salle Calva (Maisières)\, Avenue des Espinois 79\, 7020 Maisières (Mons)

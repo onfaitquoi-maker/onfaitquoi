@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-vivacite-en-direct-du-marche-de-noel@onfaitquoi.be
+DTSTAMP:20261206T150908Z
+DTSTART:20261211T133000Z
+DTEND:20261211T160000Z
+SUMMARY:VivaCité en direct du marché de Noël
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:Émission en direct de RTBF VivaCité depuis la Grand-Place et les deux autres pôles du marché\, avec distribution de bonnets de Noël.\nPrix : Accès libre\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VivaCité en direct du marché de Noël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VivaCité en direct du marché de Noël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
