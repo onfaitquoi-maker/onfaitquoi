@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-08-2026-le-bilan-mieux-vaut-en-rire-sacha-p@onfaitquoi.be
-DTSTAMP:20261206T153855Z
+DTSTAMP:20261206T225620Z
 DTSTART:20261208T190000Z
 DTEND:20261208T220000Z
 SUMMARY:2026\, le bilan ! Mieux vaut en rire — Sacha & PE
 LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
-DESCRIPTION:Les humoristes Sacha Ferra et PE passent l’année 2026 à la moulinette : un bilan de l’actualité\, version stand-up\, parce que mieux vaut en rire.\nPrix : 30 € à 37 €\nhttps://www.ticketmaster.be/event/2026-le-bilan--mieux-vaut-en-rire-sacha--pe--tickets/262646531?language=fr-be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Les humoristes Sacha Ferra et PE passent l’année 2026 à la moulinette : un bilan de l’actualité\, version stand-up\, parce que mieux vaut en rire.\nPrix : Cat. 1 : 37 € · Cat. 2 : 32 € · Cat. 3 : 30 € (assis numéroté\, frais compris)\nhttps://www.ticketmaster.be/event/2026-le-bilan--mieux-vaut-en-rire-sacha--pe--tickets/262646531?language=fr-be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:2026\, le bilan ! Mieux vaut en rire — Sacha & PE demain

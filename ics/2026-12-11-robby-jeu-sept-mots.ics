@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-robby-jeu-sept-mots@onfaitquoi.be
+DTSTAMP:20261206T225620Z
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:Robby — Jeu\, Sept & Mots
+LOCATION:Théâtre des Rues\, Rue du Cerisier 20\, 7033 Cuesmes
+DESCRIPTION:Spectacle d’humour de Robby (Alexandre Robart)\, « le gendre idéal qu’on n’avait pas vu venir » : jeux de mots\, expressions détournées et langue française malmenée pour faire jaillir le rire. Billetterie sur Billetweb.\nPrix : 8 €\nhttps://www.instagram.com/robbyrobart/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Robby — Jeu\, Sept & Mots demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Robby — Jeu\, Sept & Mots dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
