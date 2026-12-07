@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-11-dj-holyx-au-friendly-bar@onfaitquoi.be
-DTSTAMP:20261207T185851Z
+DTSTAMP:20261207T190529Z
 DTSTART:20261211T190000Z
 DTEND:20261212T030000Z
 SUMMARY:DJ Holyx au Friendly Bar
 LOCATION:The Friendly Bar\, Rue de la Coupe 24\, 7000 Mons
-DESCRIPTION:Kéview présente le programme du week-end au Friendly : vendredi\, DJ Holyx aux platines jusqu’au bout de la nuit.\nPrix : Prix à confirmer\nhttps://www.instagram.com/thefriendlybarmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Kéview présente le programme du week-end au Friendly : vendredi\, DJ Holyx aux platines jusqu’au bout de la nuit.\nPrix : Gratuit\nhttps://www.instagram.com/thefriendlybarmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:DJ Holyx au Friendly Bar demain
