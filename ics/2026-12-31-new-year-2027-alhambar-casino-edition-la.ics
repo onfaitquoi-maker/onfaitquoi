@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-new-year-2027-alhambar-casino-edition-la@onfaitquoi.be
-DTSTAMP:20261207T134825Z
+DTSTAMP:20261207T141813Z
 DTSTART:20261231T200000Z
 DTEND:20270101T030000Z
 SUMMARY:New Year 2027 Alhambar — Casino Edition × La Monthly
 LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
-DESCRIPTION:La Monthly et l’Alhambar s’associent pour le Nouvel An : décor casino\, walking dinner\, champagne offert\, roulette à shots\, nouveau show lumière et animations spéciales. Réservation par téléphone.\nPrix : 15 €\ntel:+32472815286\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:La Monthly et l’Alhambar s’associent pour le Nouvel An : décor casino\, walking dinner\, champagne offert\, roulette à shots\, nouveau show lumière et animations spéciales. Billets en ligne sur Weezevent (15 €) ou réservation par téléphone au 0472 81 52 86.\nPrix : 15 €\nhttps://my.weezevent.com/new-year-2027-alhambar-casino-edition-la-monthly\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:New Year 2027 Alhambar — Casino Edition × La Monthly demain
