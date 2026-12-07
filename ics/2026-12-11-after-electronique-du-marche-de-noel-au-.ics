@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-after-electronique-du-marche-de-noel-au-@onfaitquoi.be
+DTSTAMP:20261207T155043Z
+DTSTART:20261211T210000Z
+DTEND:20261212T010000Z
+SUMMARY:After électronique du marché de Noël au Martia — DJ Enzo Postiga & Onavlis
+LOCATION:Martia\, Place des Combattants 7\, 7330 Saint-Ghislain
+DESCRIPTION:Pendant le marché de Noël de Saint-Ghislain\, le Martia lance un after électronique avec DJ Enzo Postiga et Onavlis aux platines.\nPrix : Prix à confirmer\nhttps://www.instagram.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After électronique du marché de Noël au Martia — DJ Enzo Postiga & Onavlis demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After électronique du marché de Noël au Martia — DJ Enzo Postiga & Onavlis dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
