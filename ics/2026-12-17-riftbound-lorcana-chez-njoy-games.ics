@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-17-riftbound-lorcana-chez-njoy-games@onfaitquoi.be
-DTSTAMP:20261207T080010Z
+DTSTAMP:20261207T092611Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Riftbound & Lorcana chez Njoy Games
 LOCATION:Njoy Games\, Rue d’Havré 72\, 7000 Mons
-DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Soirée jeux de cartes Riftbound et Lorcana.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Soirée jeux de cartes Riftbound et Lorcana.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Riftbound & Lorcana chez Njoy Games

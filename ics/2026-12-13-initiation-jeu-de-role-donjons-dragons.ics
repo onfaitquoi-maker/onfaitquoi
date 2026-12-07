@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-13-initiation-jeu-de-role-donjons-dragons@onfaitquoi.be
-DTSTAMP:20261207T080010Z
+DTSTAMP:20261207T092611Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Initiation jeu de rôle : Donjons & Dragons
 LOCATION:Njoy Games\, Rue d’Havré 72\, 7000 Mons
-DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Initiation au jeu de rôle Donjons & Dragons.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Initiation au jeu de rôle Donjons & Dragons.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Initiation jeu de rôle : Donjons & Dragons

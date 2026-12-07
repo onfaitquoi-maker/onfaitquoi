@@ -5,16 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-04-atelier-en-public-la-deuxieme-des-2emes@onfaitquoi.be
-DTSTAMP:20261207T080010Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+DTSTAMP:20261207T092611Z
+DTSTART:20270204T190000Z
+DTEND:20270204T220000Z
 SUMMARY:Atelier en public — La deuxième des 2èmes
 LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
-DESCRIPTION:Atelier de la troupe Caméléon Créations ouvert au public : la deuxième des 2èmes.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Atelier de la troupe Caméléon Créations ouvert au public : la deuxième des 2èmes.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Atelier en public — La deuxième des 2èmes
-TRIGGER:-PT15H
+DESCRIPTION:Atelier en public — La deuxième des 2èmes demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier en public — La deuxième des 2èmes dans 2 heures
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

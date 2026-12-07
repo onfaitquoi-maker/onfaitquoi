@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-23-pokemon-magic-chez-njoy-games@onfaitquoi.be
-DTSTAMP:20261207T080010Z
+DTSTAMP:20261207T092611Z
 DTSTART:20261223T110000Z
 DTEND:20261223T210000Z
 SUMMARY:Pokémon & Magic chez Njoy Games
 LOCATION:Njoy Games\, Rue d’Havré 72\, 7000 Mons
-DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Soirée jeux de cartes Pokémon et Magic.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Soirée jeux de cartes Pokémon et Magic.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pokémon & Magic chez Njoy Games demain

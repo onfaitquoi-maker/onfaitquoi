@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-18-one-piece-card-game-chez-njoy-games@onfaitquoi.be
-DTSTAMP:20261207T080010Z
+DTSTAMP:20261207T092611Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:One Piece Card Game chez Njoy Games
 LOCATION:Njoy Games\, Rue d’Havré 72\, 7000 Mons
-DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Soirée jeu de cartes One Piece.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Au programme du calendrier de décembre de Njoy Games\, à Mons. Soirée jeu de cartes One Piece.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:One Piece Card Game chez Njoy Games
