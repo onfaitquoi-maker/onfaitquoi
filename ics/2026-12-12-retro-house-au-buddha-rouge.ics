@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-12-retro-house-au-buddha-rouge@onfaitquoi.be
-DTSTAMP:20261207T155159Z
+DTSTAMP:20261207T185851Z
 DTSTART:20261212T220000Z
 DTEND:20261213T010000Z
 SUMMARY:Retro House au Buddha Rouge
 LOCATION:Buddha Rouge\, Rue Émile Wauquier 58\, 7022 Mons
-DESCRIPTION:Soirée 100 % Retro House « Back to the good times » : les classiques house qui ont marqué toute une génération\, avec Olivier Gosseries\, Francesco Marra\, Dave et The Bad’s Brothers. Entrée gratuite avant minuit.\nPrix : Gratuit avant minuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Soirée 100 % Retro House « Back to the good times » : les classiques house qui ont marqué toute une génération\, avec Dilivio (23h–minuit)\, Dave (minuit–1h30)\, Olivier Gosseries (1h30–3h)\, Francesco Marra (3h–4h) et The Bad’s Brothers (dès 4h). Entrée gratuite avant minuit.\nPrix : Gratuit avant minuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Retro House au Buddha Rouge demain
