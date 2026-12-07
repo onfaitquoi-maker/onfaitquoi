@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-premier-marche-de-noel-de-max-inclusion-@onfaitquoi.be
+DTSTAMP:20261207T154820Z
+DTSTART:20261219T100000Z
+DTEND:20261219T200000Z
+SUMMARY:Premier marché de Noël de Max Inclusion au Cowor-Coeur
+LOCATION:Coworcoeur\, Rue Ferrer 104 D\, 7080 Frameries
+DESCRIPTION:Max Inclusion organise son tout premier marché de Noël\, placé sous le signe du partage et de l’inclusion : artisans et créateurs\, champagne et huîtres venues de Zélande\, et un espace Snoezelen. L’association veut faire évoluer les regards sur le handicap et la différence.\nPrix : Entrée libre · PAF symbolique au choix\nhttps://www.instagram.com/max_inclusion/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premier marché de Noël de Max Inclusion au Cowor-Coeur demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premier marché de Noël de Max Inclusion au Cowor-Coeur dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
