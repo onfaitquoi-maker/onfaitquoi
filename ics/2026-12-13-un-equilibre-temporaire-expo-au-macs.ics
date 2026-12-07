@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-13-un-equilibre-temporaire-expo-au-macs@onfaitquoi.be
-DTSTAMP:20261206T225856Z
+DTSTAMP:20261207T080010Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270308
 SUMMARY:Un équilibre temporaire — expo au MACS
 LOCATION:MACS — Grand-Hornu\, Rue Sainte-Louise 82\, 7301 Hornu
-DESCRIPTION:Exposition collective organisée avec Le Botanique (commissaire : Jérôme André) : Lara Gasparotto\, Eva L’Hoest\, Pierre Liebaert\, Myrthe van der Mark\, Xavier Mary\, Julien Meert\, Léonard Pongo\, Yoel Pytowski\, Stéphanie Roland\, Maria Saygua André\, Jonathan Sullam\, Emmanuel Van der Auwera et Luca Vanello.\nPrix : Prix à confirmer · visites guidées gratuites mar.–ven. 14h\, dim. 11h et 14h\nhttps://www.mac-s.be/en/exhibitions/un-equilibre-temporaire\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Exposition collective organisée avec Le Botanique (commissaire : Jérôme André) : Lara Gasparotto\, Eva L’Hoest\, Pierre Liebaert\, Myrthe van der Mark\, Xavier Mary\, Julien Meert\, Léonard Pongo\, Yoel Pytowski\, Stéphanie Roland\, Maria Saygua André\, Jonathan Sullam\, Emmanuel Van der Auwera et Luca Vanello.\nPrix : 12 € · 6 € (senior +60 ans et cartes partenaires) · 2 € (étudiants\, scolaires\, demandeurs d’emploi) · 1\,25 € (Article 27) · gratuit (-6 ans\, enseignants\, ICOM/AICA/Museumpass) · gratuit pour tous le 1er dimanche du mois · visites guidées gratuites mar.–ven. 14h\, dim. 11h et 14h\nhttps://www.mac-s.be/en/exhibitions/un-equilibre-temporaire\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Un équilibre temporaire — expo au MACS

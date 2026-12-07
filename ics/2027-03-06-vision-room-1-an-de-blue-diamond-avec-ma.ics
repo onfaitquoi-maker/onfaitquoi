@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-vision-room-1-an-de-blue-diamond-avec-ma@onfaitquoi.be
+DTSTAMP:20261207T080010Z
+DTSTART:20270306T210000Z
+DTEND:20270307T050000Z
+SUMMARY:Vision Room — 1 an de Blue Diamond avec Martin Books
+LOCATION:Sparkoh! — Salle des Trémies (parking de covoiturage Pass\, Frameries)\, Rue de Mons 3\, 7080 Frameries
+DESCRIPTION:Vision Room fête 1 an de Blue Diamond dans la Salle des Trémies du Sparkoh!\, après une édition complète le 7 novembre. Invité : le DJ et producteur allemand Martin Books (Tresor Berlin)\, avec le collectif Vision Room (Deep In The Love\, 10g X.IT\, Stilnoxxx)\, un warm-up spécial de JM Marina (Café del Mar Ibiza) et les artistes Ama Dablam et Chrisdeq. Gros sound system\, scénographie soignée\, grand parking gratuit et privé\, vestiaires.\nPrix : Vague 1 (Very Early Bird) : 22 € · sur place : 35 € (vagues 2 et 3 : tarifs non précisés)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vision Room — 1 an de Blue Diamond avec Martin Books demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vision Room — 1 an de Blue Diamond avec Martin Books dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

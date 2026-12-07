@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-13-jazz-au-kiosque-martyne-heutte@onfaitquoi.be
-DTSTAMP:20261206T225856Z
+DTSTAMP:20261207T080010Z
 DTSTART:20261213T121000Z
 DTEND:20261213T125500Z
 SUMMARY:Jazz au Kiosque — Martyne Heutte
 LOCATION:Kiosque Magique — Grand-Place\, Grand-Place\, 7000 Mons
-DESCRIPTION:Trois sets jazz de Martyne Heutte au Kiosque Magique du marché de Noël.\nPrix : Accès libre (à confirmer)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Trois sets jazz de Martyne Heutte au Kiosque Magique du marché de Noël.\nPrix : Gratuit\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jazz au Kiosque — Martyne Heutte demain

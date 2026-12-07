@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-12-arnaud-tsamere@onfaitquoi.be
-DTSTAMP:20261206T225856Z
+DTSTAMP:20261207T080010Z
 DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:Arnaud Tsamère
 LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
-DESCRIPTION:Arnaud Tsamère en spectacle au Théâtre Royal de Mons.\nPrix : Tarif sur la billetterie (à confirmer)\nhttps://www.ticketmaster.be/event/arnaud-tsamere-tickets/277105061\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Arnaud Tsamère en spectacle au Théâtre Royal de Mons.\nPrix : Tarif sur la billetterie (à confirmer)\nhttps://www.ticketmaster.be/event/arnaud-tsamere-billets/277105061?language=fr-be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Arnaud Tsamère demain

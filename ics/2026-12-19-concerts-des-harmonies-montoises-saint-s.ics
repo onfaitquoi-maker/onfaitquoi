@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-19-concerts-des-harmonies-montoises-saint-s@onfaitquoi.be
-DTSTAMP:20261206T225856Z
+DTSTAMP:20261207T080010Z
 DTSTART:20261219T160000Z
 DTEND:20261219T190000Z
 SUMMARY:Concerts des Harmonies montoises — Saint-Symphorien\, Ghlin & Havré
 LOCATION:Église Sainte-Élisabeth\, Rue de Nimy 31\, 7000 Mons
-DESCRIPTION:Deuxième soirée des concerts de Noël des harmonies montoises à l’église Sainte-Élisabeth\, dans le cadre de Mons Cœur en Neige.\nPrix : Prix à confirmer\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Deuxième soirée des concerts de Noël des harmonies montoises à l’église Sainte-Élisabeth\, dans le cadre de Mons Cœur en Neige.\nPrix : Gratuit\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Concerts des Harmonies montoises — Saint-Symphorien\, Ghlin & Havré demain

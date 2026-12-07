@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-19-chorale-gospel-grace-dans-le-pietonnier@onfaitquoi.be
-DTSTAMP:20261206T225856Z
+DTSTAMP:20261207T080010Z
 DTSTART:20261219T130000Z
 DTEND:20261219T170000Z
 SUMMARY:Chorale Gospel Grace dans le piétonnier
 LOCATION:Angle de la rue Samson et du piétonnier\, Grand-Place\, 7000 Mons
-DESCRIPTION:La chorale Gospel Grace chante Noël dans les rues commerçantes\, dans le cadre de Mons Cœur en Neige.\nPrix : Accès libre (à confirmer)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:La chorale Gospel Grace chante Noël dans les rues commerçantes\, dans le cadre de Mons Cœur en Neige.\nPrix : Gratuit\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Chorale Gospel Grace dans le piétonnier demain

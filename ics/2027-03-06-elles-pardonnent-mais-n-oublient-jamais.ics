@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-elles-pardonnent-mais-n-oublient-jamais@onfaitquoi.be
+DTSTAMP:20261207T080010Z
+DTSTART:20270306T190000Z
+DTEND:20270306T220000Z
+SUMMARY:Elles pardonnent mais… n’oublient jamais
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Pièce de théâtre au Théâtre Royal de Mons.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/elles-pardonnent-mais-noublient-jamais-tickets/171438197\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Elles pardonnent mais… n’oublient jamais demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Elles pardonnent mais… n’oublient jamais dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
