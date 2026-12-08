@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-dany-boon@onfaitquoi.be
+DTSTAMP:20261208T113205Z
+DTSTART:20270307T170000Z
+DTEND:20270307T200000Z
+SUMMARY:Dany Boon
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Après 7 ans loin de la scène\, Dany Boon revient avec un tout nouveau one-man-show.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/dany-boon-tickets/1121089884\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dany Boon demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dany Boon dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

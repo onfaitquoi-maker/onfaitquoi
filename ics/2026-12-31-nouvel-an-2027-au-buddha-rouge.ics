@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-nouvel-an-2027-au-buddha-rouge@onfaitquoi.be
-DTSTAMP:20261208T013701Z
+DTSTAMP:20261208T113205Z
 DTSTART:20261231T220000Z
 DTEND:20270101T010000Z
 SUMMARY:Nouvel An 2027 au Buddha Rouge
-LOCATION:Buddha Rouge\, Rue Émile Wauquier 58\, 7022 Mons
+LOCATION:Buddha Rouge\, Rue Émile Wauquier 58\, 7040 Asquillies (Mons)
 DESCRIPTION:New Year’s Eve au Buddha Rouge : Radu & guest de 23h à 4h30\, puis after party avec Dilivio et Enzo Postiga jusqu’au bout de la nuit. Entrée à 20 € avec une coupe de bulles jusqu’à 4h30\, 10 € ensuite.\nPrix : 20 € avec une coupe de bulles (23h–4h30) · 10 € dès 4h30\nhttps://www.instagram.com/buddha.rouge/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY

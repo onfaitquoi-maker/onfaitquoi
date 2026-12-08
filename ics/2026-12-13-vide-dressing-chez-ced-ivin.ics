@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-vide-dressing-chez-ced-ivin@onfaitquoi.be
+DTSTAMP:20261208T113205Z
+DTSTART:20261213T150000Z
+DTEND:20261213T180000Z
+SUMMARY:Vide dressing chez Céd’ivin
+LOCATION:Céd’ivin\, Rue de la Cascade 18\, 7022 Hyon (Mons)
+DESCRIPTION:Vide dressing organisé par Teresa et son amie chez Céd’ivin\, à Hyon : de jolies trouvailles sans flamber ton portefeuille. On fouille\, on essaie\, on déniche son prochain coup de cœur\, un verre à la main.\nPrix : Entrée libre\nhttps://www.instagram.com/cedivinhyon/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vide dressing chez Céd’ivin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vide dressing chez Céd’ivin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
