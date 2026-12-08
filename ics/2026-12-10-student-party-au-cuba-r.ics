@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-student-party-au-cuba-r@onfaitquoi.be
+DTSTAMP:20261208T013059Z
+DTSTART:20261210T210000Z
+DTEND:20261211T020000Z
+SUMMARY:Student Party au Cuba’r
+LOCATION:Cuba’r\, Rue de Nimy 55\, 7000 Mons
+DESCRIPTION:Soirée étudiante au Cuba’r\, rue de Nimy : réduction sur les boissons pour les étudiants. Ramène ta team !\nPrix : Entrée gratuite\nhttps://www.instagram.com/cubar_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Student Party au Cuba’r demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Student Party au Cuba’r dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
