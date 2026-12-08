@@ -5,16 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-18-une-nuit-au-pays-des-merveilles-show-dra@onfaitquoi.be
-DTSTAMP:20261208T013059Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261208T013110Z
+DTSTART:20261218T190000Z
+DTEND:20261219T030000Z
 SUMMARY:Une nuit au pays des merveilles — show drag saoule au Friendly Bar
 LOCATION:The Friendly Bar\, Rue de la Coupe 24\, 7000 Mons
 DESCRIPTION:La Friendly passe de l’autre côté du miroir : soirée Alice au pays des merveilles avec un show drag saoule et DJ Ashlyi aux platines.\nPrix : Gratuit\nhttps://www.instagram.com/thefriendlybarmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Une nuit au pays des merveilles — show drag saoule au Friendly Bar
-TRIGGER:-PT15H
+DESCRIPTION:Une nuit au pays des merveilles — show drag saoule au Friendly Bar demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Une nuit au pays des merveilles — show drag saoule au Friendly Bar dans 2 heures
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
