@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-after-du-marche-de-noel-au-hype-francesc@onfaitquoi.be
+DTSTAMP:20261208T003826Z
+DTSTART:20261212T210000Z
+DTEND:20261213T020000Z
+SUMMARY:After du marché de Noël au Hype — Francesco Marra & Um Ritmo
+LOCATION:Le Hype — Bar & Food\, Rue des Chartriers 1\, 7000 Mons
+DESCRIPTION:Samedi\, l’after du marché de Noël continue au Hype : Francesco Marra et Um Ritmo aux platines pour une nuit placée sous le signe de la house\, de l’énergie et du plaisir.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lehypemons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After du marché de Noël au Hype — Francesco Marra & Um Ritmo demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After du marché de Noël au Hype — Francesco Marra & Um Ritmo dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
