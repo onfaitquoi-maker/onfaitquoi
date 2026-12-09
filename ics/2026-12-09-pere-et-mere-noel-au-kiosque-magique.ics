@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-pere-et-mere-noel-au-kiosque-magique@onfaitquoi.be
+DTSTAMP:20261209T132550Z
+DTSTART:20261209T130000Z
+DTEND:20261209T170000Z
+SUMMARY:Père et Mère Noël au Kiosque Magique
+LOCATION:Kiosque Magique — Grand-Place\, Grand-Place\, 7000 Mons
+DESCRIPTION:Le Père et la Mère Noël\, accompagnés de leurs mascottes\, accueillent les enfants au Kiosque Magique du marché de Noël.\nPrix : Gratuit\nhttps://monscoeurenneige.be/wp-content/uploads/2026/11/MCN2026_PROGRAMME_FR.pdf\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Père et Mère Noël au Kiosque Magique demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Père et Mère Noël au Kiosque Magique dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-patinoire-de-glace-et-luna-park-de-noel-@onfaitquoi.be
+DTSTAMP:20261209T132550Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270104
+SUMMARY:Patinoire de glace et Luna Park de Noël — place Léopold
+LOCATION:Place Léopold\, Place Léopold\, 7000 Mons
+DESCRIPTION:Patinoire de 600 m² avec espace couvert pour chausser les patins (tailles 32 à 46)\, patins à double lame pour les petits\, sièges de glisse pour les PMR sur demande. Tu peux aussi venir avec tes propres patins. À côté : le Luna Park de Noël et quelques chalets Horeca. Infos et réservations : reservation.ecolemons@colorsproduction.com.\nPrix : Patinoire (patins compris) : 7 € moins de 12 ans · 10 € dès 12 ans · Luna Park : prix des attractions\nhttps://monscoeurenneige.be/wp-content/uploads/2026/11/MCN2026_PROGRAMME_FR.pdf\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Patinoire de glace et Luna Park de Noël — place Léopold
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

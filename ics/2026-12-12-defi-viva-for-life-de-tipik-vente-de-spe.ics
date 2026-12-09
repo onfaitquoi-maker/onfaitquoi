@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-defi-viva-for-life-de-tipik-vente-de-spe@onfaitquoi.be
+DTSTAMP:20261209T132550Z
+DTSTART:20261212T130000Z
+DTEND:20261212T190000Z
+SUMMARY:Défi Viva for Life de Tipik — vente de spéculoos
+LOCATION:Marché de Noël — Grand-Place\, Grand-Place\, 7000 Mons
+DESCRIPTION:Les animateurs de Tipik (RTBF) vendent des spéculoos au marché de Noël au profit de Viva for Life.\nPrix : Accès libre\nhttps://monscoeurenneige.be/wp-content/uploads/2026/11/MCN2026_PROGRAMME_FR.pdf\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Défi Viva for Life de Tipik — vente de spéculoos demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Défi Viva for Life de Tipik — vente de spéculoos dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
