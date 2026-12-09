@@ -5,16 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-18-mp-07-au-chinchin-rym-nodu-warm-up-matim@onfaitquoi.be
-DTSTAMP:20261209T155832Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261209T182005Z
+DTSTART:20261218T200000Z
+DTEND:20261219T023000Z
 SUMMARY:MP 07 au Chinchin — RYM\, NODU · warm-up Matimotion
 LOCATION:Le Chinchin\, Rue des Clercs 15\, 7000 Mons
-DESCRIPTION:Soirée MP 07 au Chinchin avec RYM et NODU\, warm-up par Matimotion. Horaire à confirmer.\nPrix : Entrée gratuite\nhttps://www.instagram.com/chinchin.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Soirée MP 07 au Chinchin avec RYM et NODU\, warm-up par Matimotion.\nPrix : Entrée gratuite\nhttps://www.instagram.com/chinchin.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:MP 07 au Chinchin — RYM\, NODU · warm-up Matimotion
-TRIGGER:-PT15H
+DESCRIPTION:MP 07 au Chinchin — RYM\, NODU · warm-up Matimotion demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MP 07 au Chinchin — RYM\, NODU · warm-up Matimotion dans 2 heures
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
