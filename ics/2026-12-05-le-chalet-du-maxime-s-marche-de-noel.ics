@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-le-chalet-du-maxime-s-marche-de-noel@onfaitquoi.be
+DTSTAMP:20261209T133127Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270104
+SUMMARY:Le chalet du Maxime’s — marché de Noël
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:La brasserie Maxime’s retrouve son chalet sur la Grand-Place : vins chauds\, bières Diôle\, Jägermeister\, prosecco\, champagne\, et sa pita gyros de poulet maison.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/maximes_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le chalet du Maxime’s — marché de Noël
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

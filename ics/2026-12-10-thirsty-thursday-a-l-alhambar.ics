@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-thirsty-thursday-a-l-alhambar@onfaitquoi.be
+DTSTAMP:20261209T133127Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Thirsty Thursday à l’Alhambar
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:Jeudi soir à l’Alhambar\, rue du Miroir : vodka Red Bull à 5 €\, bière à 2 € et shots offerts.\nPrix : Entrée gratuite · vodka Red Bull 5 € · bière 2 € · shots offerts\nhttps://www.instagram.com/alhambar.official/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Thirsty Thursday à l’Alhambar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

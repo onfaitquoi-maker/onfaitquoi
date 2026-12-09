@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-hot-shots-a-l-alhambar@onfaitquoi.be
+DTSTAMP:20261209T133127Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Hot Shots à l’Alhambar
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:Samedi à l’Alhambar : un shot d’hiver offert au passage de chaque commande.\nPrix : Entrée gratuite · shot d’hiver offert à chaque commande\nhttps://www.instagram.com/alhambar.official/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hot Shots à l’Alhambar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

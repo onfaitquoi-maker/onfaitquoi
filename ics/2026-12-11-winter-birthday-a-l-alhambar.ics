@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-winter-birthday-a-l-alhambar@onfaitquoi.be
+DTSTAMP:20261209T133127Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Winter Birthday à l’Alhambar
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:Ton anniversaire tombe en décembre ? Viens avec 4 amis à l’Alhambar et reçois une bouteille de bulles offerte.\nPrix : Entrée gratuite\nhttps://www.instagram.com/alhambar.official/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winter Birthday à l’Alhambar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

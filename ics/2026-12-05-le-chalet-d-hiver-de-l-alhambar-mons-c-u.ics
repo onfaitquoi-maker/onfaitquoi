@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-le-chalet-d-hiver-de-l-alhambar-mons-c-u@onfaitquoi.be
-DTSTAMP:20261209T132550Z
+DTSTAMP:20261209T133127Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270104
 SUMMARY:Le chalet d’hiver de l’Alhambar — Mons Cœur en Neige
 LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
-DESCRIPTION:L’Alhambar s’installe sur le marché de Noël de la Grand-Place avec son chalet d’hiver : Mont des Anges (exclusivité du marché)\, Paix Dieu\, shots polonais et quelques autres surprises.\nPrix : Accès libre · consommations payantes\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:L’Alhambar s’installe sur le marché de Noël de la Grand-Place avec son chalet d’hiver : Mont des Anges (exclusivité du marché)\, Paix Dieu\, shots polonais\, et désormais vin chaud et chocolat chaud.\nPrix : Accès libre · consommations payantes\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le chalet d’hiver de l’Alhambar — Mons Cœur en Neige
