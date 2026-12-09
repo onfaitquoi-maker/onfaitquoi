@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-les-chalets-des-jack-s-le-get-a-l-ancien@onfaitquoi.be
+DTSTAMP:20261209T032659Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270104
+SUMMARY:Les chalets des Jack’s (Le GET × À l’Ancienne) au marché de Noël
+LOCATION:Le GET\, Marché aux Herbes 22\, 7000 Mons
+DESCRIPTION:Le GET et À l’Ancienne tiennent les chalets des Jack’s pendant tout le marché de Noël : un sur la Grand-Place\, un au Marché aux Herbes. À l’honneur : la Triple À l’ancienne au fût (8\,5 %)\, bière de Noël 100 % montoise dispo uniquement chez eux\, et les liqueurs artisanales montoises : rhum au beurre\, whisky beurre de cacahuète et noisette – chocolat blanc (shots dès 3\,5 €). Aussi : bières locales\, vin chaud 4 €\, Jack’s Coffee 8 € et pain porchetta 7 €. Caution 1 € par verre.\nPrix : Accès libre\nhttps://www.instagram.com/getmons7000/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les chalets des Jack’s (Le GET × À l’Ancienne) au marché de Noël
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
