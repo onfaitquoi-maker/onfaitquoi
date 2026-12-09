@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-guti-b2b-saber-au-chinchin@onfaitquoi.be
+DTSTAMP:20261209T185816Z
+DTSTART:20261212T210000Z
+DTEND:20261213T023000Z
+SUMMARY:Güti B2B Saber au Chinchin
+LOCATION:Le Chinchin\, Rue des Clercs 15\, 7000 Mons
+DESCRIPTION:Set DJ en B2B : Güti et Saber se relaient aux platines du Chinchin toute la nuit\, dans la cave de la rue des Clercs.\nPrix : Entrée gratuite\nhttps://www.instagram.com/chinchin.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Güti B2B Saber au Chinchin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Güti B2B Saber au Chinchin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
