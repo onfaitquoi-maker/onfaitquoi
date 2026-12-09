@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-les-guinguettes-de-la-rue-de-nimy-editio@onfaitquoi.be
+DTSTAMP:20261209T161824Z
+DTSTART:20261216T200000Z
+DTEND:20261217T020000Z
+SUMMARY:Les Guinguettes de la rue de Nimy (édition hiver) — Juan Pacifico
+LOCATION:Le Teddy's\, Rue de Nimy 8\, 7000 Mons
+DESCRIPTION:Tous les mercredis\, le Teddy’s présente Les Guinguettes de la rue de Nimy en édition hiver\, avec Juan Pacifico\, de 21h à 3h.\nPrix : Prix non communiqué\nhttps://leteddys.reservation.barestho.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Guinguettes de la rue de Nimy (édition hiver) — Juan Pacifico demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Guinguettes de la rue de Nimy (édition hiver) — Juan Pacifico dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

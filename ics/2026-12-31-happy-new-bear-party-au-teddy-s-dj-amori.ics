@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-happy-new-bear-party-au-teddy-s-dj-amori@onfaitquoi.be
+DTSTAMP:20261209T161824Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Happy New Bear Party au Teddy’s — DJ Amori
+LOCATION:Le Teddy's\, Rue de Nimy 8\, 7000 Mons
+DESCRIPTION:Le Teddy’s fête le Nouvel An : DJ Amori aux platines dès 19h\, entrée gratuite\, et menu de réveillon sur réservation.\nPrix : Entrée gratuite · menu sur réservation\nhttps://leteddys.reservation.barestho.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy New Bear Party au Teddy’s — DJ Amori demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy New Bear Party au Teddy’s — DJ Amori dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
