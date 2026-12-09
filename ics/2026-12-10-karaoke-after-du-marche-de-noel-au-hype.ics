@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-karaoke-after-du-marche-de-noel-au-hype@onfaitquoi.be
+DTSTAMP:20261209T032108Z
+DTSTART:20261210T220000Z
+DTEND:20261211T020000Z
+SUMMARY:Karaoké — after du marché de Noël au Hype
+LOCATION:Le Hype — Bar & Food\, Rue des Chartriers 1\, 7000 Mons
+DESCRIPTION:Jeudi\, l’after du marché de Noël se chante au Hype : soirée karaoké suivie d’un DJ set\, rue des Chartriers.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lehypemons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karaoké — after du marché de Noël au Hype demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karaoké — after du marché de Noël au Hype dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
