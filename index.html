@@ -1352,7 +1352,7 @@ $('#calNext').onclick=()=>{S.calMonth=new Date(S.calMonth.getFullYear(),S.calMon
 const norm = s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const toks = s=>norm(s).split(/[^a-z0-9]+/).filter(Boolean);
 const SYN = {electro:['electro','techno','house','drum','dnb','trance','minimal'], techno:['techno','electro'], dnb:['dnb','drum'], latino:['latino','latin','reggaeton','salsa','bachata'], reggaeton:['reggaeton','latino'], afro:['afro','shatta','dancehall','amapiano'], rap:['rap','hip','urban'], hiphop:['hip','rap','urban'], karaoke:['karaoke'], quiz:['quiz','blind'], jeux:['jeu','jeux','tournoi','quiz','blind','loup','karaoke']};
-function qMatch(text, q){ const t=toks(text); return toks(q).every(w=>(SYN[w]||[w]).some(a=>t.some(x=>x.startsWith(a)))); }
+function qMatch(text, q){ const t=toks(text); if(toks(q).every(w=>(SYN[w]||[w]).some(a=>t.some(x=>x.startsWith(a))))) return true; const cq=toks(q).join(''); return cq.length>=3 && t.join('').includes(cq); }
 function renderSearch(){
   catChips($('#searchCats'), S.sCats, true, k=>{ S.sCats.has(k)?S.sCats.delete(k):S.sCats.add(k); renderSearch(); });
   $('#searchCities').innerHTML = COMMUNES.map(c=>`<button class="chip plain ${S.commune===c?'on':''}" data-c="${c}">${c}</button>`).join('');
