@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-le-chalet-du-chinchin-marche-de-noel@onfaitquoi.be
-DTSTAMP:20261209T145254Z
+DTSTAMP:20261209T152449Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270104
 SUMMARY:Le chalet du Chinchin — marché de Noël
 LOCATION:Chalet n°15\, au milieu du marché (face à l’attraction des boules)\, Grand-Place\, 7000 Mons
-DESCRIPTION:Le Chinchin installe son chalet n°15 au cœur du marché de Noël. En exclusivité : le Chinchin\, l’élixir traditionnel montois (sur place ou à emporter\, 20 € les 50 cl\, 35 € le litre)\, le vin chaud maison au Chinchin et agrumes (7 €)\, le Chinchin Spritz et le Chin’ Fizz (9 €) et l’Irish coffee artisanal (8 €). Aussi : bières au fût de Brussels Beer Project\, dont The Winter Calling\, un stout espresso Martini (4\,50 €)\, bulles\, cocktails et panini raclette (7 €).\nPrix : Accès libre · consommations payantes · caution verre 2 €\nhttps://www.instagram.com/chinchin_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le Chinchin installe son chalet n°15 au cœur du marché de Noël. En exclusivité : le Chinchin\, l’élixir traditionnel montois (sur place ou à emporter\, 20 € les 50 cl\, 35 € le litre)\, le vin chaud maison au Chinchin et agrumes (7 €)\, le Chinchin Spritz et le Chin’ Fizz (9 €) et l’Irish coffee artisanal (8 €). Aussi : bières au fût de Brussels Beer Project\, dont The Winter Calling\, un stout espresso Martini (4\,50 €)\, bulles\, cocktails et panini raclette (7 €). Le jeudi\, le vendredi et le samedi\, la soirée continue au bar Chinchin pour l’after.\nPrix : Accès libre · consommations payantes · caution verre 2 €\nhttps://www.instagram.com/chinchin_mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le chalet du Chinchin — marché de Noël
