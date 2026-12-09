@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-dj-ndf-a-l-atelier-after-du-marche-de-no@onfaitquoi.be
+DTSTAMP:20261209T235101Z
+DTSTART:20261218T210000Z
+DTEND:20261219T000000Z
+SUMMARY:DJ NDF à L’Atelier — after du marché de Noël
+LOCATION:L’Atelier\, Rue des Fripiers 46\, 7000 Mons
+DESCRIPTION:Le bar à chupitos de la rue des Fripiers prolonge la magie du marché de Noël : DJ NDF aux platines dès 22h\, shows gogo spécial Christmas et ambiance chaleur made in L’Atelier.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lateliermons46/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJ NDF à L’Atelier — after du marché de Noël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJ NDF à L’Atelier — after du marché de Noël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

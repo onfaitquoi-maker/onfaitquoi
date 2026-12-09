@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-dj-amori-a-l-atelier-after-du-marche-de-@onfaitquoi.be
+DTSTAMP:20261209T235101Z
+DTSTART:20261210T210000Z
+DTEND:20261211T000000Z
+SUMMARY:DJ Amori à L’Atelier — after du marché de Noël
+LOCATION:L’Atelier\, Rue des Fripiers 46\, 7000 Mons
+DESCRIPTION:Le bar à chupitos de la rue des Fripiers prolonge la magie du marché de Noël : DJ Amori aux platines dès 22h\, shows gogo spécial Christmas et ambiance chaleur made in L’Atelier.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lateliermons46/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJ Amori à L’Atelier — after du marché de Noël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJ Amori à L’Atelier — after du marché de Noël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
