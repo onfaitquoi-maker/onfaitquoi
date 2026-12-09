@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-nostalgia-au-soho-80-s-90-s-2000-s-avec-@onfaitquoi.be
+DTSTAMP:20261209T235436Z
+DTSTART:20261211T213000Z
+DTEND:20261212T003000Z
+SUMMARY:Nostalgia au Soho — 80’s\, 90’s\, 2000’s avec DJ GV & Jok-R
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:Vendredi\, soirée Nostalgia au Soho : cassettes\, Tamagotchi et tubes des années 80\, 90 et 2000 avec DJ GV et Jok-R\, à partir de 22h30.\nPrix : Entrée gratuite · réservation de table en ligne conseillée\nhttps://soho-mons.be/fr/reservation\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nostalgia au Soho — 80’s\, 90’s\, 2000’s avec DJ GV & Jok-R demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nostalgia au Soho — 80’s\, 90’s\, 2000’s avec DJ GV & Jok-R dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

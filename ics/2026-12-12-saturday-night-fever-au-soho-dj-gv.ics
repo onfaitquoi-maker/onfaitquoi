@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-saturday-night-fever-au-soho-dj-gv@onfaitquoi.be
+DTSTAMP:20261209T235436Z
+DTSTART:20261212T213000Z
+DTEND:20261213T003000Z
+SUMMARY:Saturday Night Fever au Soho — DJ GV
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:Samedi\, Saturday Night Fever version Noël au Soho\, avec DJ GV aux platines à partir de 22h30.\nPrix : Entrée gratuite · réservation de table en ligne conseillée\nhttps://soho-mons.be/fr/reservation\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saturday Night Fever au Soho — DJ GV demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saturday Night Fever au Soho — DJ GV dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
