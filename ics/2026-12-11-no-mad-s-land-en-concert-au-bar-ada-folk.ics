@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-no-mad-s-land-en-concert-au-bar-ada-folk@onfaitquoi.be
+DTSTAMP:20261209T155832Z
+DTSTART:20261211T180000Z
+DTEND:20261211T210000Z
+SUMMARY:No’Mad’s Land en concert au Bar’ada — folk\, pop\, rock
+LOCATION:Bistro Le Bar’ada — Padel Dour\, Chemin des Fours 11\, 7370 Dour
+DESCRIPTION:Le Bar’ada se transforme en vrai pub irlandais : No’Mad’s Land joue les classiques d’hier et d’aujourd’hui\, de U2 à Coldplay en passant par Simple Minds. Accordéon\, violon\, guitares\, contrebasse et batterie\, refrains à chanter et une pinte à la main. Réserve ta table.\nPrix : Prix à confirmer · réservation de table conseillée\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:No’Mad’s Land en concert au Bar’ada — folk\, pop\, rock demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:No’Mad’s Land en concert au Bar’ada — folk\, pop\, rock dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
