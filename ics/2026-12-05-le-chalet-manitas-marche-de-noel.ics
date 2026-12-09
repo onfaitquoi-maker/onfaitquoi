@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-le-chalet-manitas-marche-de-noel@onfaitquoi.be
-DTSTAMP:20261209T140005Z
+DTSTAMP:20261209T142322Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270104
 SUMMARY:Le chalet Manitas — marché de Noël
 LOCATION:Grand-Place\, côté rue du Miroir (face au Ropieur)\, Grand-Place\, 7000 Mons
-DESCRIPTION:Le chalet Manitas s’installe sur la Grand-Place\, côté rue du Miroir\, juste en face du Ropieur. Produits phares : la Ruffus et la Cuvée des Jonquilles\, avec aussi du vin blanc.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le chalet Manitas\, tenu ensemble par le Mood Bar\, L’Atelier\, le Quartier Latin\, le Central et la Capitainerie\, s’installe sur la Grand-Place\, côté rue du Miroir\, juste en face du Ropieur. Produits phares : la Ruffus et la Cuvée des Jonquilles\, avec aussi du vin blanc.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le chalet Manitas — marché de Noël
