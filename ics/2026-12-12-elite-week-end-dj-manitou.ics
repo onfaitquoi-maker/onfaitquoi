@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-elite-week-end-dj-manitou@onfaitquoi.be
+DTSTAMP:20261209T161318Z
+DTSTART:20261212T210000Z
+DTEND:20261213T030000Z
+SUMMARY:Élite Week-end — DJ Manitou
+LOCATION:Elite Lounge\, Chaussée de Binche 50B\, 7000 Mons
+DESCRIPTION:Samedi\, deuxième soir de l’Élite Week-end à l’Elite Lounge : DJ Manitou aux platines dès 22h.\nPrix : Réservation conseillée\nhttps://elite-lounge.be/reservation\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Élite Week-end — DJ Manitou demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Élite Week-end — DJ Manitou dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
