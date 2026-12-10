@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-cine-women-marie-antoinette-sofia-coppol@onfaitquoi.be
+DTSTAMP:20261209T155832Z
+DTSTART:20261209T190000Z
+DTEND:20261209T220000Z
+SUMMARY:Ciné Women : Marie Antoinette — Sofia Coppola
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Séance unique présentée par Ciné Women\, avec une conversation après la projection. VOSTFR\, 2h03.\nPrix : 8 €\nhttps://plaza-mons.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ciné Women : Marie Antoinette — Sofia Coppola demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ciné Women : Marie Antoinette — Sofia Coppola dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-open-roc-au-monkey-s-scene-ouverte-stand@onfaitquoi.be
+DTSTAMP:20261209T155832Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Open ROC au Monkey’s — scène ouverte stand-up
+LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
+DESCRIPTION:Scène ouverte du ROC au Monkey’s Café : des humoristes viennent tester leurs blagues devant le public.\nPrix : Gratuit\nhttps://monkeyscafe.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Open ROC au Monkey’s — scène ouverte stand-up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
