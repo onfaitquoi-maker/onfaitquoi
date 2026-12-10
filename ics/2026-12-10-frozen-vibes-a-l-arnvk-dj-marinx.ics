@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-frozen-vibes-a-l-arnvk-dj-marinx@onfaitquoi.be
+DTSTAMP:20261210T115928Z
+DTSTART:20261210T170000Z
+DTEND:20261210T200000Z
+SUMMARY:Frozen Vibes à l’ARNVK — DJ Marinx
+LOCATION:ARNVK\, Marché aux Herbes 25\, 7000 Mons
+DESCRIPTION:Jeudi\, soirée Frozen Vibes à l’ARNVK (Marché aux Herbes 25) avec DJ Marinx dès 18h. De 20h à 23h\, la vodka est à 5 €.\nPrix : Entrée gratuite · vodka à 5 € de 20h à 23h\nhttps://www.instagram.com/arnvkmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Frozen Vibes à l’ARNVK — DJ Marinx demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Frozen Vibes à l’ARNVK — DJ Marinx dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
