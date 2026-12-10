@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-12-benin-presente-heure-d-hiver-au-central-@onfaitquoi.be
-DTSTAMP:20261209T155832Z
+DTSTAMP:20261210T231428Z
 DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Bénin présente « Heure d’hiver » au Central Comedy Club
 LOCATION:Le Central\, Grand-Place 18\, 7000 Mons
-DESCRIPTION:Bénin\, révélé sur Amazon Prime avec Éric et Ramzy\, prépare son premier spectacle et vient le roder au comedy club du Central (What The Fun) : « Ton Rwandais préféré revient avec quelques blagues bien au chaud pour cet hiver. » Deux séances : 19h et 21h. Places limitées.\nPrix : 16 €\nhttps://www.whatthefun.be/agenda-what-the-fun/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Bénin\, révélé sur Amazon Prime avec Éric et Ramzy\, prépare son premier spectacle et vient le roder au comedy club du Central (What The Fun) : « Ton Rwandais préféré revient avec quelques blagues bien au chaud pour cet hiver. » Deux séances : 19h et 21h. Places limitées.\nPrix : 16 €\nhttps://www.billetweb.fr/benin-au-central-comedy-club\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bénin présente « Heure d’hiver » au Central Comedy Club demain
