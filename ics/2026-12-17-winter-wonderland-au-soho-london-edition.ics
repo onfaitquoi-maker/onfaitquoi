@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-winter-wonderland-au-soho-london-edition@onfaitquoi.be
+DTSTAMP:20261211T163853Z
+DTSTART:20261217T213000Z
+DTEND:20261218T003000Z
+SUMMARY:Winter Wonderland au Soho — London Edition\, DJ Dilivio B2B DJ GV
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:Jeudi\, le Soho rejoue son Winter Wonderland « London Edition » façon fête foraine londonienne\, avec un B2B spécial entre DJ Dilivio et DJ GV\, à partir de 22h30.\nPrix : Entrée gratuite · réservation de table en ligne conseillée\nhttps://soho-mons.be/fr/reservation\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winter Wonderland au Soho — London Edition\, DJ Dilivio B2B DJ GV demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winter Wonderland au Soho — London Edition\, DJ Dilivio B2B DJ GV dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
