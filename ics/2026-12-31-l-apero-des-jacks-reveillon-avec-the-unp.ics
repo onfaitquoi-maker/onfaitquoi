@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-l-apero-des-jacks-reveillon-avec-the-unp@onfaitquoi.be
-DTSTAMP:20261209T155832Z
-DTSTART:20261231T120000Z
+DTSTAMP:20261211T115648Z
+DTSTART:20261231T100000Z
 DTEND:20261231T150000Z
 SUMMARY:L’apéro des Jacks · réveillon avec The Unpluggers
 LOCATION:Le GET\, Marché aux Herbes 22\, 7000 Mons
-DESCRIPTION:Apéro de réveillon du Nouvel An au GET\, de 13h à 16h\, avec le live concert des Unpluggers dès 14h.\nPrix : Prix à confirmer\nhttps://www.instagram.com/getmons7000/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Apéro de réveillon du Nouvel An au GET\, de 11h à 16h\, avec le live concert des Unpluggers dès 14h.\nPrix : Gratuit\nhttps://www.instagram.com/getmons7000/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:L’apéro des Jacks · réveillon avec The Unpluggers demain
