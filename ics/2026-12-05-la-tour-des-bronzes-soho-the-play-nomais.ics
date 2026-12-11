@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-la-tour-des-bronzes-soho-the-play-nomais@onfaitquoi.be
-DTSTAMP:20261211T135619Z
+DTSTAMP:20261211T140056Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270104
 SUMMARY:La Tour des Bronzés (Soho × The Play × NoMaison) — marché de Noël
-LOCATION:Grand-Place\, en plein milieu du marché (en hauteur)\, Grand-Place\, 7000 Mons
-DESCRIPTION:La Tour des Bronzés\, tenue par le Soho\, The Play et NoMaison\, se dresse en hauteur en plein milieu du marché de Noël : impossible de la rater. Côté cuisine\, des créations du chef Benoît Neusy : burger des Bronzés (10 €)\, croziflette (10 €)\, sandwich raclette (10 €) et arrosticini (15 € les 10\, 25 € les 20). Côté verre : le cocktail des Bronzés\, le Christmas Jack et le spritz de Noël (10 €)\, le génépi Ovis Nigra (artisanat montois\, 4 € le shot\, 3 pour 10 €)\, vin chaud (4\,50 €)\, rhum chaud\, chocolats chauds\, champagne Ruelle Dommange et bières au fût (Dominicains de Noël\, Troll). Gaufres Vitalgaufre en dessert. Caution en cash : gobelet 1 €\, verre 3 €.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+LOCATION:Grand-Place\, en plein milieu du marché\, Grand-Place\, 7000 Mons
+DESCRIPTION:La Tour des Bronzés\, tenue par le Soho\, The Play et NoMaison\, se dresse en plein milieu du marché de Noël : impossible de la rater. Côté cuisine\, des créations originales du chef Benoît Neusy : burger des Bronzés (10 €)\, croziflette (10 €)\, sandwich raclette (10 €) et arrosticini (15 € les 10\, 25 € les 20). Côté verre : le cocktail des Bronzés\, le Christmas Jack et le spritz de Noël (10 €)\, le génépi Ovis Nigra (artisanat montois\, 4 € le shot\, 3 pour 10 €)\, vin chaud (4\,50 €)\, rhum chaud\, chocolats chauds\, champagne Ruelle Dommange et bières au fût (Dominicains de Noël\, Troll). Gaufres Vitalgaufre en dessert. Caution en cash : gobelet 1 €\, verre 3 €. La soirée continue ensuite au Soho\, au The Play et chez NoMaison.\nPrix : Accès libre · consommations payantes\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:La Tour des Bronzés (Soho × The Play × NoMaison) — marché de Noël
