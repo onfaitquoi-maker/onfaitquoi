@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-bingo-drag-de-noel-du-drag-d-or-show-au-@onfaitquoi.be
+DTSTAMP:20261211T161209Z
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
+SUMMARY:Bingo drag de Noël du Drag d’Or Show au Monkey’s
+LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
+DESCRIPTION:Le Drag d’Or Show revient au Monkey’s Café pour un bingo drag spécial Noël\, animé par Murphya\, avec le duo liégeois Midas et Petrouchna : parties de bingo\, lots à gagner et performances drag. Entrée uniquement sur réservation (achat d’au moins une grille). Grilles payables en cash\, le bar accepte la carte. Lieu accessible aux personnes à mobilité réduite.\nPrix : Sur réservation · grilles : 1 = 5 € · 2 = 8 € · 3 = 12 € · 4 = 15 € (cash uniquement)\nhttps://forms.gle/6ZCPNrg6qECH8jNv9\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bingo drag de Noël du Drag d’Or Show au Monkey’s demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bingo drag de Noël du Drag d’Or Show au Monkey’s dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
