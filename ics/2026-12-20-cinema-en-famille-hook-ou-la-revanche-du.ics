@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-20-cinema-en-famille-hook-ou-la-revanche-du@onfaitquoi.be
-DTSTAMP:20261211T183122Z
+DTSTAMP:20261211T183242Z
 DTSTART:20261220T150000Z
 DTEND:20261220T180000Z
 SUMMARY:Cinéma en famille : Hook ou la Revanche du capitaine Crochet (VF)
 LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
-DESCRIPTION:Séance famille de Hook\, le film de Steven Spielberg : Peter Pan\, devenu adulte\, retourne au Pays imaginaire affronter le capitaine Crochet. Goûter et surprise à prix sympa\, puis visite du Père Noël après la séance.\nPrix : Tarif unique : 9 € · Article 27 accepté\nhttps://shop.infinitix.be/PLAZAMONS/F/BF489C01-14F9-A579-0ACA-51EA90E1E776/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Séance famille de Hook\, le film de Steven Spielberg : Peter Pan\, devenu adulte\, retourne au Pays imaginaire affronter le capitaine Crochet. Goûter et surprise à prix sympa\, puis visite du Père Noël après la séance.\nPrix : Tarif unique : 9 €\nhttps://shop.infinitix.be/PLAZAMONS/F/BF489C01-14F9-A579-0ACA-51EA90E1E776/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Cinéma en famille : Hook ou la Revanche du capitaine Crochet (VF) demain
