@@ -5,16 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-16-blind-test-francais-au-monkey-s@onfaitquoi.be
-DTSTAMP:20261209T155832Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261211T113859Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
 SUMMARY:Blind test français au Monkey’s
 LOCATION:Monkey's Café\, Rue de la Chaussée 32\, 7000 Mons
 DESCRIPTION:Blind test 100 % chanson française au Monkey’s Café.\nPrix : Gratuit\nhttps://monkeyscafe.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Blind test français au Monkey’s
-TRIGGER:-PT15H
+DESCRIPTION:Blind test français au Monkey’s demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Blind test français au Monkey’s dans 2 heures
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
