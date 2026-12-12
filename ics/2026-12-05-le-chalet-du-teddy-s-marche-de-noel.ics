@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-le-chalet-du-teddy-s-marche-de-noel@onfaitquoi.be
+DTSTAMP:20261212T122944Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270104
+SUMMARY:Le chalet du Teddy’s — marché de Noël
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:Le Teddy’s s’installe au marché de Noël avec son partenaire principal Gobert Matériaux. Au menu : le crémant Teddy’s\, la Paix Dieu et des croquettes à la truffe\, sauce carbonara et guanciale. DJ et soirée tous les soirs\, et leur folie : la mascotte et la cloche.\nPrix : Accès libre · consommations payantes\nhttp://www.leteddys.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le chalet du Teddy’s — marché de Noël
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
