@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-15-seance-speciale-demain-je-tombe-amoureux@onfaitquoi.be
+DTSTAMP:20261214T103602Z
+DTSTART:20261215T130000Z
+DTEND:20261215T160000Z
+SUMMARY:Séance spéciale : Demain je tombe amoureux + drink
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Le film de Martin Provost suivi d’un drink offert. VF\, 1h47.\nPrix : 8 €\nhttps://plaza-mons.be/film/seance-speciale-demain-je-tombe-amoureux/2026-12-15\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance spéciale : Demain je tombe amoureux + drink demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Séance spéciale : Demain je tombe amoureux + drink dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

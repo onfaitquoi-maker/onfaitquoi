@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-12-nuit-de-la-bioluminescence-les-nuits-du-@onfaitquoi.be
+DTSTAMP:20261214T103602Z
+DTSTART:20270312T183000Z
+DTEND:20270312T213000Z
+SUMMARY:Nuit de la bioluminescence — Les Nuits du MUMONS
+LOCATION:MUMONS\, Place du Parc 24\, 7000 Mons
+DESCRIPTION:Nocturne scientifique du MUMONS consacrée à la bioluminescence : un thème qui enthousiasme l’équipe\, abordé en long\, en large et en travers.\nPrix : Gratuit (inscription uniquement pour certaines activités de la soirée)\nhttps://mumons.be/museum/activites/les-nuits-du-mumons-edition-2026-2027/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuit de la bioluminescence — Les Nuits du MUMONS demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuit de la bioluminescence — Les Nuits du MUMONS dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

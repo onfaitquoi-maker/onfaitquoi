@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-10-jeremy-moriau@onfaitquoi.be
+DTSTAMP:20261214T103602Z
+DTSTART:20270310T190000Z
+DTEND:20270310T220000Z
+SUMMARY:Jérémy Moriau
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Nouveau spectacle de Jérémy Moriau.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/jeremy-moriau-tickets/452365451\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jérémy Moriau demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jérémy Moriau dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

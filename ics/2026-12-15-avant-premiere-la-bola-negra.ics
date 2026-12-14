@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-15-avant-premiere-la-bola-negra@onfaitquoi.be
+DTSTAMP:20261214T103602Z
+DTSTART:20261215T190000Z
+DTEND:20261215T220000Z
+SUMMARY:Avant-première : La bola negra
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Les destins de trois hommes à trois époques de l’histoire espagnole (1932\, 1937\, 2017). Suivi d’une conversation avec le groupe « Genre.S » (UMons\, HEPH Condorcet\, HEH). VOSTFR\, 2h35.\nPrix : 8 €\nhttps://plaza-mons.be/film/avant-premiere-la-bola-negra/2026-12-15\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Avant-première : La bola negra demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Avant-première : La bola negra dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

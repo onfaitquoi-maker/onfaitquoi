@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-cine-club-pop-clap-changer-l-eau-des-fle@onfaitquoi.be
+DTSTAMP:20261214T103602Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:Ciné-club Pop & Clap : Changer l’eau des fleurs
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Violette\, garde-cimetière en Bourgogne\, reçoit les confidences des visiteurs jusqu’à la venue d’un policier. Présenté par le ciné-club Pop & Clap. VF\, 2h18.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 € · mercredi dès 19h\, étudiants : 1 place achetée = 1 offerte\nhttps://shop.infinitix.be/PLAZAMONS/S/622B37DC-3508-5A46-217D-F652D7E59FBA/?d=9DCCD9ED-4076-DF3A-837C-86EF4E7B19A6\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ciné-club Pop & Clap : Changer l’eau des fleurs demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ciné-club Pop & Clap : Changer l’eau des fleurs dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-14-congo-boy-rafiki-fariala@onfaitquoi.be
+DTSTAMP:20261214T103602Z
+DTSTART:20261214T133000Z
+DTEND:20261214T163000Z
+SUMMARY:Congo Boy — Rafiki Fariala
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:À Bangui\, Robert\, 17 ans\, réfugié congolais\, élève seul ses frères et sœurs \; il rêve de musique et tente de gagner un concours. 1h30.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/congo-boy/2026-12-14\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congo Boy — Rafiki Fariala demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congo Boy — Rafiki Fariala dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
