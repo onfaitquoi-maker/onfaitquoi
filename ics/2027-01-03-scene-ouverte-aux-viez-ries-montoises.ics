@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-scene-ouverte-aux-viez-ries-montoises@onfaitquoi.be
+DTSTAMP:20261214T140621Z
+DTSTART:20270103T130000Z
+DTEND:20270103T190000Z
+SUMMARY:Scène ouverte aux Vièz’rîes Montoises
+LOCATION:L'bar des Vièz'rîes Montoises\, Rue Notre-Dame 5\, 7000 Mons
+DESCRIPTION:Le bar des Vièz’rîes Montoises reprend ses événements avec une scène ouverte : un petit projet à présenter\, des premiers pas sur scène\, un peu plus d’expérience à prendre\, ou simplement un moment convivial et bienveillant. Inscription en message privé sur Instagram ou directement au bar. À noter : le bar est fermé du 25 décembre au 2 janvier.\nPrix : Inscription et entrée gratuites\nhttps://www.instagram.com/viezries_montoises/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scène ouverte aux Vièz’rîes Montoises demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scène ouverte aux Vièz’rîes Montoises dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
