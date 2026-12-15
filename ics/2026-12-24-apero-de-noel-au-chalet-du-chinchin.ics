@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-de-noel-au-chalet-du-chinchin@onfaitquoi.be
+DTSTAMP:20261215T152623Z
+DTSTART:20261224T100000Z
+DTEND:20261224T150000Z
+SUMMARY:Apéro de Noël au chalet du Chinchin
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:Le Chinchin fête la veille de Noël avec un apéro à son chalet du marché de Noël\, sur la Grand-Place de Mons\, de 11h à 16h.\nPrix : Entrée libre\nhttps://www.instagram.com/chinchin.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël au chalet du Chinchin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël au chalet du Chinchin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
