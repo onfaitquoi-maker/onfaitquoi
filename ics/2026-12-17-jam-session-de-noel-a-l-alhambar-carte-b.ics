@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-jam-session-de-noel-a-l-alhambar-carte-b@onfaitquoi.be
+DTSTAMP:20261215T150351Z
+DTSTART:20261217T193000Z
+DTEND:20261217T223000Z
+SUMMARY:Jam Session de Noël à l’Alhambar · carte blanche à Jacques Pili
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:Jam session ouverte à tous à l’Alhambar\, avec carte blanche au musicien Jacques Pili. Musiciens et curieux bienvenus.\nPrix : Entrée gratuite\nhttps://www.instagram.com/alhambar.official/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jam Session de Noël à l’Alhambar · carte blanche à Jacques Pili demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jam Session de Noël à l’Alhambar · carte blanche à Jacques Pili dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
