@@ -1288,7 +1288,7 @@ function occursOn(e,d){
   if(e.cat==='cinema' || ds){
     const n=new Date(), real=new Date(n.getFullYear(),n.getMonth(),n.getDate());
     if(d<real) return false;
-    if(+d===+real && t.length) return Math.max(...t)+30>n.getHours()*60+n.getMinutes();
+    if(+d===+real && t.length) return Math.max(...t)>n.getHours()*60+n.getMinutes();
   }
   return true;
 }
@@ -1302,12 +1302,14 @@ function todayState(e){ // 'gone' | 'live' | ''
   const now=new Date(), start=new Date(today); start.setHours(+m[1],+(m[2]||0),0,0);
   const rest=e.time.slice(m.index+m[0].length), m2=rest.match(/^\s*[–\-→>]+\s*(\d{1,2})\s*[:h]\s*(\d{2})?/);
   let end; if(m2){ end=new Date(today); end.setHours(+m2[1],+(m2[2]||0),0,0); if(end<=start) end.setDate(end.getDate()+1); } else if(e.cat==='soiree'){ end=new Date(today); end.setHours(4,0,0,0); if(end<=start) end.setDate(end.getDate()+1); } else end=new Date(start.getTime()+3*3600e3);
-  if(e.cat==='cinema') return now>start.getTime()+30*60e3 ? 'gone' : '';
+  if(e.cat==='cinema'){ const ts=[...e.time.matchAll(/(\d{1,2})[:h](\d{2})/g)].map(x=>(+x[1])*60+(+x[2])); return ts.length && now.getHours()*60+now.getMinutes()>=Math.max(...ts) ? 'gone' : ''; }
   const fixed = SHOWS.includes(e.cat) || (e.cat==='expo');
   if(fixed) return now>start.getTime()+15*60e3 ? 'gone' : '';
   if(now>end) return 'gone';
   return now>=start ? 'live' : '';
 }
+/* prochaine date où l'événement a vraiment lieu (films : seulement les jours de séance, et plus après le début de la dernière séance) */
+function nextOcc(e){ const en=e.end?parse(e.end):parse(e.date); for(let d=new Date(Math.max(+parse(e.date),+today)); d<=en; d=add(d,1)) if(occursOn(e,d) && !(+d===+today && todayState(e)==='gone')) return new Date(d); return null; }
 function eventsBetween(a,b){ // occurrences (event, date) sur la période
   const out=[]; for(let d=new Date(a); d<=b; d=add(d,1)){ eventsOn(d).forEach(e=>{ if(+d===+today && todayState(e)==='gone') return; if(!out.some(o=>o.e===e)) out.push({e,d:new Date(d)}) }); } return out;
 }
@@ -1336,7 +1338,8 @@ const ICON = {
 const vc=(v,c)=> (!v||v===c) ? esc(c) : esc(v)+' · '+esc(c);
 function evRow(e,d){
   d = d || parse(e.date); const c=CATS[e.cat];
-  const ds=daySlots(e), dt=ds&&ds[d.getDay()];
+  const ds=daySlots(e); let dt=ds&&ds[d.getDay()];
+  if(dt&&+d===+today){ const n=new Date(), nm=n.getHours()*60+n.getMinutes(); dt=dt.filter(m=>m>nm); }
   const multi = dt&&dt.length ? dt.map(m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')).join(' · ') : e.end ? `jusqu'au ${parse(e.end).getDate()} ${['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'][parse(e.end).getMonth()]}` : e.time;
   return `<div class="ev" data-ev="${e.id}" role="button" tabindex="0" style="--c:${c.color}">
     <div class="d"><b>${d.getDate()}</b><span>${JOURS[d.getDay()]}</span></div>
@@ -1451,13 +1454,13 @@ function renderSearch(){
       if(S.free&&!e.free) return false;
       if(q&&!qMatch([e.title,e.venue,e.commune,e.desc,CATS[e.cat].label,e.free?'gratuit free':''].join(' '),q)) return false;
       return true;
-    }).sort((a,b)=>Math.max(parse(a.date),today)-Math.max(parse(b.date),today));
+    }).map(e=>({e,d:nextOcc(e)})).filter(o=>o.d).sort((a,b)=>a.d-b.d);
     const pl = q ? PLACES.filter(p=>(!S.commune||p.commune===S.commune) && qMatch([p.name,p.kind,p.loc,p.commune,...p.acts].join(' '),q)) : [];
     const plHtml = pl.length ? `<h2 class="sec">Lieux <small>${pl.length}</small></h2><div class="list">${pl.map(plRow).join('')}</div>` : '';
     const n=evs.length+pl.length;
     if(q) head=`<p class="lead" style="margin:2px 0 4px"><b>${n} résultat${n>1?'s':''}</b> pour « ${esc(S.q.trim())} »${S.sCats.size||S.commune||S.free?' · filtres actifs':''}</p>`;
     if(evs.length){
-      out+=`<h2 class="sec">Événements <small>${evs.length} résultat${evs.length>1?'s':''}</small></h2><div class="list">${evs.slice(0,60).map(e=>evRow(e, parse(e.date)<today?today:parse(e.date))).join('')}</div>`+plHtml;
+      out+=`<h2 class="sec">Événements <small>${evs.length} résultat${evs.length>1?'s':''}</small></h2><div class="list">${evs.slice(0,60).map(o=>evRow(o.e,o.d)).join('')}</div>`+plHtml;
     } else if(pl.length){
       out+=plHtml+`<p class="lead" style="margin-top:14px">Aucun événement à venir pour « ${esc(S.q.trim())} ».</p>`;
     } else {
@@ -1497,7 +1500,7 @@ function renderFavs(){
   let h='';
   if(!evs.length&&!pl.length) h=`<div class="empty" style="margin-top:20px"><b>Rien de gardé</b>Aucun coup de cœur ? On ne juge pas. Enfin, un peu. Touche le cœur sur un événement ou un lieu pour le retrouver ici.</div>`;
   if(evs.length){ const up=evs.filter(e=>(e.end?parse(e.end):parse(e.date))>=today);
-    h+=`<h2 class="sec">Événements</h2>${up.length&&!IS_ANDROID&&ON_PAGES?`<button class="btn" style="margin:0 0 12px" onclick="addAllIcs()">📅 Tout ajouter à mon agenda (${up.length})</button>`:''}<div class="list">${evs.map(e=>evRow(e)).join('')}</div>`; }
+    h+=`<h2 class="sec">Événements</h2>${up.length&&!IS_ANDROID&&ON_PAGES?`<button class="btn" style="margin:0 0 12px" onclick="addAllIcs()">📅 Tout ajouter à mon agenda (${up.length})</button>`:''}<div class="list">${evs.map(e=>evRow(e, nextOcc(e)||undefined)).join('')}</div>`; }
   if(pl.length) h+=`<h2 class="sec">Lieux</h2><div class="list">${pl.map(plRow).join('')}</div>`;
   $('#favs').innerHTML=h;
 }
@@ -1681,13 +1684,13 @@ function openEvent(id){
 }
 function openPlace(id, withEvents){
   const p=P[id]; if(!p) return;
-  const up=EVENTS.filter(e=>e.place===id && (e.end?parse(e.end):parse(e.date))>=today).sort((a,b)=>parse(a.date)-parse(b.date));
+  const up=EVENTS.filter(e=>e.place===id).map(e=>({e,d:nextOcc(e)})).filter(o=>o.d).sort((a,b)=>a.d-b.d);
   openSheet(`<div class="band" style="--c:${LOISIRS.color}"></div><span class="tag" style="--c:${LOISIRS.color}">${esc(p.kind)}</span>${p.todo?' <span class="badge">Fiche à compléter</span>':''}
     <h3>${esc(p.name)}</h3>
     <div class="facts"><div>${ICON.pin}<span>${esc(p.addr)}</span></div></div>
     ${p.acts.length?`<div class="acts" style="margin-bottom:16px">${p.acts.map(a=>`<i>${esc(a)}</i>`).join('')}</div>`:''}
     <div class="actions"><a class="btn pri" href="${mapsUrl(p)}" target="_blank" rel="noopener">${ICON.go} Itinéraire</a><button class="btn" data-fav="${p.id}">${ICON.heart} ${S.favs.has(p.id)?'Retirer':'Garder'}</button>${p.book?`<a class="btn" href="${p.book}" target="_blank" rel="noopener">${esc(p.bookLabel||'Réserver')} ↗</a>`:''}</div>
-    ${up.length?`<h2 class="sec">À venir ici <small>${up.length}</small></h2><div class="list">${up.slice(0,8).map(e=>evRow(e, parse(e.date)<today?today:parse(e.date))).join('')}</div>`:''}
+    ${up.length?`<h2 class="sec">À venir ici <small>${up.length}</small></h2><div class="list">${up.slice(0,8).map(o=>evRow(o.e,o.d)).join('')}</div>`:''}
     ${p.note?`<p class="src">${esc(p.note)}</p>`:''}
     ${p.src?`<p class="src">Info repérée sur : <a href="${p.src}" target="_blank" rel="noopener">${new URL(p.src).hostname}</a> — à confirmer avec le lieu.</p>`:''}`);
 }
