@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-burlesk-capodanno-2027-reveillon-buffet-@onfaitquoi.be
+DTSTAMP:20261216T114112Z
+DTSTART:20261231T183000Z
+DTEND:20261231T213000Z
+SUMMARY:Burlesk Capodanno 2027 · réveillon buffet dansant au Tivoli
+LOCATION:Salle Tivoli\, Place de Wasmuël 34\, 7390 Quaregnon
+DESCRIPTION:Réveillon de Nouvel An « Burlesk Capodanno » par Mind of Italy Prod. : buffet gourmand de 8 services\, soirée dansante en deux actes jusqu’à l’aube avec DJ Claudio Fernandez et un DJ invité surprise. Pour toutes les générations. Dress code burlesque\, chacun son style. Navette disponible\, places limitées. Réservation aussi au +33 7 66 27 03 51 ou chez les partenaires (Della Nonna à Flénu\, Les Grands Prés Chez Joseph).\nPrix : 89 € boissons comprises (eaux\, softs\, bière\, vins jusqu’à minuit\, cocktail de bienvenue et coupe à minuit) · 69 € buffet seul (boissons à la carte) · 39 € enfants de 6 à 12 ans · gratuit pour les moins de 6 ans\ntel:+32473322001\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Burlesk Capodanno 2027 · réveillon buffet dansant au Tivoli demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Burlesk Capodanno 2027 · réveillon buffet dansant au Tivoli dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
