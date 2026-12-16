@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-jeudredi-night-au-hype-dj-set-all-around@onfaitquoi.be
+DTSTAMP:20261216T131930Z
+DTSTART:20261216T230000Z
+DTEND:20261217T020000Z
+SUMMARY:Jeudredi Night au Hype — DJ set all around hits
+LOCATION:Le Hype — Bar & Food\, Rue des Chartriers 1\, 7000 Mons
+DESCRIPTION:Le Weekend du Hype commence jeudi : après le Labo du Père Noël\, place à la Jeudredi Night\, un DJ set « all around hits » de minuit à 3h.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lehypemons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeudredi Night au Hype — DJ set all around hits demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeudredi Night au Hype — DJ set all around hits dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

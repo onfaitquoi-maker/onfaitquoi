@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-2000-s-party-au-hype-dj-set-y2k-hits@onfaitquoi.be
+DTSTAMP:20261216T131930Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:2000’s Party au Hype — DJ set Y2K hits
+LOCATION:Le Hype — Bar & Food\, Rue des Chartriers 1\, 7000 Mons
+DESCRIPTION:Samedi\, le Weekend du Hype se termine avec une 2000’s Party : DJ set de hits Y2K\, de minuit à 3h.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lehypemons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2000’s Party au Hype — DJ set Y2K hits demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2000’s Party au Hype — DJ set Y2K hits dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
