@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-20-marche-aux-flambeaux-mons-c-ur-en-neige@onfaitquoi.be
-DTSTAMP:20261214T105331Z
+DTSTAMP:20261216T095559Z
 DTSTART:20261220T153000Z
-DTEND:20261220T183000Z
+DTEND:20261220T173000Z
 SUMMARY:Marche aux flambeaux — Mons Cœur en Neige
 LOCATION:Départ Collégiale Sainte-Waudru → crèche de la Grand-Place\, Grand-Place\, 7000 Mons
-DESCRIPTION:Marche aux flambeaux au départ de la Collégiale Sainte-Waudru jusqu’à la crèche de la Grand-Place\, dans le cadre de Mons Cœur en Neige.\nPrix : Accès libre (en rue)\nhttps://monscoeurenneige.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Marche aux flambeaux au départ de la Collégiale Sainte-Waudru (place du Chapitre) jusqu’à la crèche de la Grand-Place\, avec un message du Doyen à l’arrivée. Le même jour\, de 16h45 à 18h30 : Ave Maria par une chanteuse lyrique et chants de Noël traditionnels par la chorale Allegre Voci. Les commerces du centre-ville sont ouverts ce dimanche.\nPrix : Accès libre (en rue)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Marche aux flambeaux — Mons Cœur en Neige demain

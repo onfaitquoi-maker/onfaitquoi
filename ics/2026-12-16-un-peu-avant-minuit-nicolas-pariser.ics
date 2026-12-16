@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-un-peu-avant-minuit-nicolas-pariser@onfaitquoi.be
+DTSTAMP:20261216T095559Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261223
+SUMMARY:Un peu avant minuit — Nicolas Pariser
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Léo\, 49 ans\, apprend la mort d’un père biologique qu’il n’a jamais connu et\, de passage à Paris\, revisite son passé. Avec Melvil Poupaud\, Chiara Mastroianni et Golshifteh Farahani. Drame\, 1h47.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/un-peu-avant-minuit/2026-12-16\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Un peu avant minuit — Nicolas Pariser
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

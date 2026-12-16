@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-19-le-noel-de-pinocchio-luc-petit@onfaitquoi.be
-DTSTAMP:20261214T105331Z
+DTSTAMP:20261216T095559Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261224
 SUMMARY:Le Noël de Pinocchio — Luc Petit
 LOCATION:Collégiale Sainte-Waudru\, Place du Chapitre\, 7000 Mons
-DESCRIPTION:Spectacle de Luc Petit pour Les Nocturnales : Pinocchio comme vous ne l’avez jamais vu\, du 19 au 23 décembre.\nPrix : Tarif affiché sur la billetterie\nhttps://www.nocturnales.be/portfolio/le-noel-de-pinocchio\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Spectacle familial de Luc Petit pour Les Nocturnales\, d’après Collodi (texte de Michel Teheux) : cirque\, musique\, acrobaties et projections dans la collégiale. Avec Bernard Tirtiaux (Geppetto)\, Maria Palatine (harpe)\, David Notebaert (le Grillon)\, Daniela Mars (flûtes)\, Catwall Acrobats et Giulio Linguiti (jonglage). Entrée par la rue du Chapitre. Séances ajoutées les 21\, 22 et 23 décembre.\nPrix : Tarif jour J : carré or 50 € (enfant -12 ans 40 €) · cat. 1 : 40 € (30 €) · cat. 2 : 30 € (24 €) · cat. 3 : 25 € (18 €) · gratuit -3 ans sur les genoux\nhttps://www.nocturnales.be/portfolio/le-noel-de-pinocchio\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Le Noël de Pinocchio — Luc Petit

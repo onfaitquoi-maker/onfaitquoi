@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-memorial-nicolas-dufrane@onfaitquoi.be
+DTSTAMP:20261216T095559Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Mémorial Nicolas Dufrane
+LOCATION:Mons (départ à confirmer)\, Mons — lieu de départ à confirmer
+DESCRIPTION:Jogging à Mons\, manche du Challenge Hainaut : 6 km ou 11 km. Heure\, lieu de départ et tarifs à confirmer.\nPrix : Prix à confirmer\nhttps://www.challengehainaut.be/course.php?cr_id=2027040\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mémorial Nicolas Dufrane
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

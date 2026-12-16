@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-les-mascottes-de-casse-noisette-au-march@onfaitquoi.be
+DTSTAMP:20261216T095559Z
+DTSTART:20261230T130000Z
+DTEND:20261230T170000Z
+SUMMARY:Les mascottes de Casse-Noisette au marché de Noël
+LOCATION:Marché de Noël — Mons Cœur en Neige\, Grand-Place\, 7000 Mons
+DESCRIPTION:Les mascottes de Casse-Noisette se promènent dans les allées du marché de Noël : photos et câlins pour les enfants.\nPrix : Accès libre (en rue)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les mascottes de Casse-Noisette au marché de Noël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les mascottes de Casse-Noisette au marché de Noël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

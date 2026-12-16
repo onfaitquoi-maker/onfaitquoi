@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-le-noel-d-ernest-et-celestine@onfaitquoi.be
+DTSTAMP:20261216T095559Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261223
+SUMMARY:Le Noël d’Ernest et Célestine
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Six petites histoires d’hiver dans la neige avec Ernest et Célestine. Animation tous publics\, 1h11.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · séances de 11h : 7 € · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/le-noel-dernest-et-celestine/2026-12-16\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le Noël d’Ernest et Célestine
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

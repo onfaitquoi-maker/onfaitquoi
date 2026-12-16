@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-deambulation-sucre-d-orge-et-princesse-d@onfaitquoi.be
+DTSTAMP:20261216T095559Z
+DTSTART:20261219T173000Z
+DTEND:20261219T203000Z
+SUMMARY:Déambulation « Sucre d’orge et Princesse de Noël » (KDance)
+LOCATION:Grand-Place de Mons\, Grand-Place\, 7000 Mons
+DESCRIPTION:Déambulation de Noël de la troupe KDance sur la Grand-Place\, dans le cadre de Mons Cœur en Neige.\nPrix : Accès libre (en rue)\nhttps://monscoeurenneige.be/programme/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Déambulation « Sucre d’orge et Princesse de Noël » (KDance) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Déambulation « Sucre d’orge et Princesse de Noël » (KDance) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
