@@ -169,6 +169,7 @@ h2.sec small{font-family:var(--body);font-size:12px;font-weight:600;color:var(--
 .sheet p.desc{color:var(--ink-2);margin-bottom:16px}
 .actions{display:flex;gap:8px;flex-wrap:wrap}
 .badge.live{background:#E06A3F;color:#161513;border-color:#E06A3F}
+.badge.full{background:#B3261E;color:#fff;border-color:#B3261E}
 .calbox{margin-top:14px;padding:12px;border-radius:14px;border:1.5px dashed var(--line,#3a3733);display:flex;flex-direction:column;gap:10px}.calbox>span{font-weight:700;font-size:14px}.calhint{margin:0;font-size:12.5px;line-height:1.4;opacity:.75}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border-radius:13px;font-weight:800;font-size:14px;border:1.5px solid var(--ink);text-decoration:none}
 .btn.pri{background:var(--ink);color:var(--paper)}
@@ -1344,7 +1345,7 @@ function evRow(e,d){
   return `<div class="ev" data-ev="${e.id}" role="button" tabindex="0" style="--c:${c.color}">
     <div class="d"><b>${d.getDate()}</b><span>${JOURS[d.getDay()]}</span></div>
     <div><div class="t">${esc(e.title)}</div>
-      <div class="m"><span class="tag" style="--c:${c.color}">${c.label}</span><span>${vc(e.venue,e.commune)}</span><span>${esc(multi)}</span>${e.free?'<span class="badge free">Gratuit</span>':''}${(+d===+today&&todayState(e)==='live')?'<span class="badge live">En cours</span>':''}</div>
+      <div class="m"><span class="tag" style="--c:${c.color}">${c.label}</span><span>${vc(e.venue,e.commune)}</span><span>${esc(multi)}</span>${e.full?'<span class="badge full">Complet</span>':''}${e.free?'<span class="badge free">Gratuit</span>':''}${(+d===+today&&todayState(e)==='live')?'<span class="badge live">En cours</span>':''}</div>
     </div>
     <button class="fav ${S.favs.has(e.id)?'on':''}" data-fav="${e.id}" aria-label="Ajouter aux favoris">${ICON.heart}</button>
   </div>`;
@@ -1675,7 +1676,7 @@ function openEvent(id){
   const when = e.end ? `Du ${d.getDate()} ${MOIS[d.getMonth()]} au ${parse(e.end).getDate()} ${MOIS[parse(e.end).getMonth()]}` : `${JOURSL[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]} ${d.getFullYear()}`;
   openSheet(`<div class="band" style="--c:${c.color}"></div><span class="tag" style="--c:${c.color}">${c.label}</span> 
     <h3>${esc(e.title)}</h3>
-    <div class="facts"><div>${ICON.cal}<span style="text-transform:capitalize">${when}</span></div><div>${ICON.clock}<span>${esc(e.time)}</span></div><div>${ICON.pin}<span>${esc(e.venue)}<br><small style="color:var(--muted)">${esc(p.addr)}</small></span></div><div>${ICON.euro}<span>${(!e.free&&/voir la page|à confirmer/i.test(e.price)&&(e.book||e.page||e.src))?`${/à confirmer/i.test(e.price)?esc(e.price)+' · ':''}<a class="evlink" href="${e.page||e.book||e.src}" target="_blank" rel="noopener">Plus d’infos ↗</a>`:esc(e.price)}</span></div></div>
+    <div class="facts"><div>${ICON.cal}<span style="text-transform:capitalize">${when}</span></div><div>${ICON.clock}<span>${esc(e.time)}</span></div><div>${ICON.pin}<span>${esc(e.venue)}<br><small style="color:var(--muted)">${esc(p.addr)}</small></span></div><div>${ICON.euro}<span>${e.full?'<span class="badge full" style="margin-right:6px">Complet</span>':''}${(!e.free&&/voir la page|à confirmer/i.test(e.price)&&(e.book||e.page||e.src))?`${/à confirmer/i.test(e.price)?esc(e.price)+' · ':''}<a class="evlink" href="${e.page||e.book||e.src}" target="_blank" rel="noopener">Plus d’infos ↗</a>`:esc(e.price)}</span></div></div>
     <p class="desc">${esc(e.desc||'')}</p>
     <div class="actions">${e.book?`<a class="btn pri" href="${e.book}" target="_blank" rel="noopener">${esc(e.bookLabel||'🎟️ Réserver')} ↗</a>`:(e.free?'':((e.page||e.src)?`<a class="btn pri" href="${e.page||e.src}" target="_blank" rel="noopener">ℹ️ Plus d’infos ↗</a>`:''))}<a class="btn" href="${mapsUrl(p)}" target="_blank" rel="noopener">${ICON.go} Itinéraire</a>
       <button class="btn" data-fav="${e.id}">${ICON.heart} ${S.favs.has(e.id)?'Retirer':'Garder'}</button></div>
