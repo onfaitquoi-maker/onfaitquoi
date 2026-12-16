@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-the-loft-dj-set-party-du-grand-opening-d@onfaitquoi.be
+DTSTAMP:20261216T134244Z
+DTSTART:20261219T200000Z
+DTEND:20261220T010000Z
+SUMMARY:The Loft — DJ set & party du Grand Opening de l’ACE Club (KMR & Carlo D’Elia)
+LOCATION:ACE Club\, Rue de Mons 1\, 7080 Frameries
+DESCRIPTION:Pour le Grand Opening de l’ACE Club\, la fête monte à l’étage\, à The Loft : DJ set de KMR et Carlo D’Elia\, cocktails et bottle service\, de 21h à 2h.\nPrix : Infos sur Instagram\nhttps://www.instagram.com/aceclub.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Loft — DJ set & party du Grand Opening de l’ACE Club (KMR & Carlo D’Elia) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Loft — DJ set & party du Grand Opening de l’ACE Club (KMR & Carlo D’Elia) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
