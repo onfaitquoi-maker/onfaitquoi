@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-18-l-apero-ruffus-au-chalet-la-manitas@onfaitquoi.be
-DTSTAMP:20261217T165707Z
+DTSTAMP:20261217T165805Z
 DTSTART:20261218T170000Z
 DTEND:20261218T200000Z
 SUMMARY:L’Apéro Ruffus au chalet La Manitas
-LOCATION:Chalet La Manitas\, marché de Noël (Grand-Place\, côté café Le Central)\, Grand-Place\, 7000 Mons
+LOCATION:Chalet La Manitas\, marché de Noël (Grand-Place\, côté rue du Miroir\, face au Théâtre Royal)\, Grand-Place\, 7000 Mons
 DESCRIPTION:Apéro au champagne belge Ruffus au chalet La Manitas\, sur le marché de Noël de Mons. À chaque Ruffus commandé\, un petit cadeau (lunettes de soleil\, tabliers\, polos et autres goodies)\, dans la limite des stocks disponibles.\nPrix : Entrée libre · Ruffus Sauvage : 8 € la coupe\, 42 € la bouteille\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
