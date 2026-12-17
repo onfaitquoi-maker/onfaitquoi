@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-l-apero-de-noel-au-soho-dj-gv-et-le-pere@onfaitquoi.be
+DTSTAMP:20261217T101823Z
+DTSTART:20261224T100000Z
+DTEND:20261224T170000Z
+SUMMARY:L’apéro de Noël au Soho — DJ GV et le Père Noël
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:Le 24 décembre\, apéro de Noël au Soho avec DJ GV : coupe de champagne à l’accueil\, cocktail spécial Noël\, distribution de cadeaux et espace photo. Activité pour les enfants de 12h à 16h : photo avec le Père Noël et distribution de bonbons. Une bouteille de champagne achetée = des tapas offertes. Réservation au 0472 75 19 68.\nPrix : Entrée libre · réservation au 0472 75 19 68\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’apéro de Noël au Soho — DJ GV et le Père Noël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’apéro de Noël au Soho — DJ GV et le Père Noël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

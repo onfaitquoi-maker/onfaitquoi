@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-brunch-creatif-special-fetes-vide-dressi@onfaitquoi.be
+DTSTAMP:20261217T101823Z
+DTSTART:20261220T100000Z
+DTEND:20261220T140000Z
+SUMMARY:Brunch créatif spécial fêtes & vide dressing
+LOCATION:Le Hype — Bar & Food\, Rue des Chartriers 1\, 7000 Mons
+DESCRIPTION:Brunch créatif spécial fêtes au Hype\, espace créatif libre\, bienveillant et inclusif. Au programme : vide dressing (petits stands de seconde main)\, décoration d’une boule de Noël en collage (participation de 5 €\, tout le matériel fourni de 11h à 15h) et brunch maison (parts de gâteaux\, quiches\, wraps\, jus et boissons chaudes\, options vegan).\nPrix : Entrée libre · atelier boule de Noël 5 € · brunch à la carte\nhttps://www.instagram.com/brunch_creatif/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brunch créatif spécial fêtes & vide dressing demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brunch créatif spécial fêtes & vide dressing dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
