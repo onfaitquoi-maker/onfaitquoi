@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-22-legends-of-retro-the-xxl-indoor-festival@onfaitquoi.be
-DTSTAMP:20261216T095559Z
+DTSTAMP:20261219T014818Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270124
 SUMMARY:Legends of Retro — The XXL Indoor Festival
 LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
-DESCRIPTION:Festival indoor rétro house\, la nuit du 22 au 23 janvier.\nPrix : Tarif affiché sur la billetterie\nhttps://www.legendsofretro.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le grand rendez-vous rétro house de Wallonie et du Nord de la France : 3 scènes\, 3 ambiances et un show lumière XXL\, de la house old-school aux sons électro\, non-stop jusqu’à 5h. Line-up : DJ Ghost\, The Mackenzie\, DJ HS\, Binum\, Olivier Gosseries\, Laurent Top\, Neon\, Blvckprint\, The Cube Legacy\, Ninety-Eight\, Steven\, Miguel\, Twin Pulse et d’autres.\nPrix : Tarif affiché sur la billetterie\nhttps://www.legendsofretro.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Legends of Retro — The XXL Indoor Festival

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-dour-impro-match-2027-compagnie-du-chamb@onfaitquoi.be
+DTSTAMP:20261219T014818Z
+DTSTART:20270129T190000Z
+DTEND:20270129T220000Z
+SUMMARY:Dour Impro Match 2027 — Compagnie du Chambard
+LOCATION:Centre culturel de Dour — Salle d’initiatives\, Rue du Marché 1\, 7370 Dour
+DESCRIPTION:Soirée d’improvisation théâtrale avec la Compagnie du Chambard\, dans le cadre du Dour Impro Match (3 soirées : 29 janvier\, 26 février et 26 mars 2027). Jauge limitée. Grand parking gratuit à proximité (P1 Athéna).\nPrix : Prévente 8 € · sur place 10 € · Article 27 : 1\,25 €\nhttps://centrecultureldour.be/programme/dour-impro-match-2027/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dour Impro Match 2027 — Compagnie du Chambard demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dour Impro Match 2027 — Compagnie du Chambard dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

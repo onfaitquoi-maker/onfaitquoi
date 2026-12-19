@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-la-nuit-des-celibataires-winter-edition-@onfaitquoi.be
+DTSTAMP:20261219T014818Z
+DTSTART:20261219T220000Z
+DTEND:20261220T010000Z
+SUMMARY:La Nuit des Célibataires — Winter Edition au Buddha Rouge
+LOCATION:Buddha Rouge\, Rue Émile Wauquier 58\, 7040 Asquillies (Mons)
+DESCRIPTION:Soirée célibataires édition hiver au Buddha Rouge\, avec Dilivio et Radu aux platines. Happy hours de 23h à minuit : un verre acheté\, le deuxième offert. Entrée offerte avant minuit.\nPrix : Entrée offerte avant minuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Nuit des Célibataires — Winter Edition au Buddha Rouge demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Nuit des Célibataires — Winter Edition au Buddha Rouge dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
