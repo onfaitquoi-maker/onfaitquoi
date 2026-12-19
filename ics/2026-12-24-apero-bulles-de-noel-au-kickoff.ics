@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-bulles-de-noel-au-kickoff@onfaitquoi.be
+DTSTAMP:20261219T133825Z
+DTSTART:20261224T100000Z
+DTEND:20261224T170000Z
+SUMMARY:Apéro bulles de Noël au Kickoff
+LOCATION:Kickoff SportsBar\, Rue du Hautbois 1\, 7000 Mons
+DESCRIPTION:Apéro bulles du 24 décembre au Kickoff SportsBar : plateaux apéritifs offerts et Fines en bulles du Vignoble de Sirault à 35 € la bouteille.\nPrix : Entrée gratuite · plateaux apéritifs offerts · Fines en bulles du Vignoble de Sirault : 35 € la bouteille\nhttps://www.instagram.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro bulles de Noël au Kickoff demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro bulles de Noël au Kickoff dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

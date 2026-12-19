@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-jeudi-au-jazz-a-l-alhambar-mons-en-jazz-@onfaitquoi.be
+DTSTAMP:20261219T133825Z
+DTSTART:20270114T190000Z
+DTEND:20270114T220000Z
+SUMMARY:Jeudi au Jazz à l’Alhambar — Mons en Jazz & More
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:Nouvelle édition des Jeudis au Jazz organisés par Mons en Jazz & More : jazz live à l’Alhambar\, rue du Miroir 4.\nPrix : Entrée gratuite\nhttps://www.instagram.com/monsenjazzandmore/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeudi au Jazz à l’Alhambar — Mons en Jazz & More demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeudi au Jazz à l’Alhambar — Mons en Jazz & More dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
