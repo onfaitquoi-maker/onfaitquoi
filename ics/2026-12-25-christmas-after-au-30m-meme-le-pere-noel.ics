@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25-christmas-after-au-30m-meme-le-pere-noel@onfaitquoi.be
+DTSTAMP:20261220T161848Z
+DTSTART:20261225T210000Z
+DTEND:20261226T000000Z
+SUMMARY:Christmas after au 30m² — même le Père Noël a droit à son after
+LOCATION:30m²\, Marché aux Herbes 18\, 7000 Mons
+DESCRIPTION:Le soir de Noël\, le 30m² organise son after de Noël : « Small space. Big Christmas. » Rendez-vous au Marché aux Herbes pour finir le 25 en soirée.\nPrix : Voir sur place\nhttps://www.instagram.com/30mcarre/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas after au 30m² — même le Père Noël a droit à son after demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas after au 30m² — même le Père Noël a droit à son after dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
