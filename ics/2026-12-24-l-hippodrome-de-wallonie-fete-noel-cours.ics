@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-l-hippodrome-de-wallonie-fete-noel-cours@onfaitquoi.be
+DTSTAMP:20261220T152720Z
+DTSTART:20261224T153000Z
+DTEND:20261224T183000Z
+SUMMARY:L’Hippodrome de Wallonie fête Noël — courses de la veille de Noël
+LOCATION:Hippodrome de Wallonie\, Route de Wallonie 31A\, 7011 Ghlin (Mons)
+DESCRIPTION:Courses de trot\, ateliers créatifs et magicien pour les enfants.\nPrix : Gratuit\nhttps://monsblog.be/information/lhippodrome-de-mons-fete-noel-22-au-24-decembre-2026/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’Hippodrome de Wallonie fête Noël — courses de la veille de Noël demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’Hippodrome de Wallonie fête Noël — courses de la veille de Noël dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

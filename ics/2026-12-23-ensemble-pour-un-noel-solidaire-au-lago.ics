@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-ensemble-pour-un-noel-solidaire-au-lago@onfaitquoi.be
+DTSTAMP:20261220T152720Z
+DTSTART:20261223T150000Z
+DTEND:20261223T190000Z
+SUMMARY:Ensemble pour un Noël solidaire au LAGO
+LOCATION:LAGO Mons — Piscine du Grand Large\, Avenue de la Sapinette 20\, 7000 Mons
+DESCRIPTION:Après-midi solidaire au profit de l’asbl Pêcheur de Lune\, avec plus de 300 enfants d’institutions locales invités : spectacle feu et laser par Pyronix\, DJs\, bar et planches apéritives\, présence du Père Noël. Avec le service prévention de la Ville de Mons.\nPrix : Accès pour le public à confirmer · « étoile » à acheter à l’accueil pour offrir l’entrée à un enfant (prix à confirmer)\nhttps://monsblog.be/information/ensemble-pour-un-noel-solidaire-mercredi-23-decembre-17h30-lago-mons-grand-large/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ensemble pour un Noël solidaire au LAGO demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ensemble pour un Noël solidaire au LAGO dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

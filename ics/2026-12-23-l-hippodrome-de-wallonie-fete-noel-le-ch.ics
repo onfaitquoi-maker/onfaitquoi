@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-l-hippodrome-de-wallonie-fete-noel-le-ch@onfaitquoi.be
+DTSTAMP:20261220T152720Z
+DTSTART:20261223T090000Z
+DTEND:20261223T160000Z
+SUMMARY:L’Hippodrome de Wallonie fête Noël — « Le cheval fait son show »
+LOCATION:Hippodrome de Wallonie\, Route de Wallonie 31A\, 7011 Ghlin (Mons)
+DESCRIPTION:Journée de démonstrations : initiation au trot attelé\, dressage\, voltige cosaque\, Pony Games\, spectacles en liberté\, attelage\, toilettage d’un cheval de trait\, maréchaux-ferrants en action. Aussi : balades à poney\, ateliers créatifs\, tatouages\, grimage et char à bancs.\nPrix : Gratuit\nhttps://monsblog.be/information/lhippodrome-de-mons-fete-noel-22-au-24-decembre-2026/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’Hippodrome de Wallonie fête Noël — « Le cheval fait son show » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’Hippodrome de Wallonie fête Noël — « Le cheval fait son show » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

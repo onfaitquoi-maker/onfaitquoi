@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-apero-bulles-soiree-dj-du-nouvel-an-au-k@onfaitquoi.be
+DTSTAMP:20261220T152720Z
+DTSTART:20261231T100000Z
+DTEND:20261231T130000Z
+SUMMARY:Apéro bulles & soirée DJ du Nouvel An au Kickoff — Colo & DJ Tchitchel
+LOCATION:Kickoff SportsBar\, Rue du Hautbois 1\, 7000 Mons
+DESCRIPTION:Le 31 décembre\, apéro bulles dès 11h au Kickoff SportsBar puis soirée DJ avec Colo et DJ Tchitchel jusqu’au bout de la nuit. Plateaux apéritifs offerts\, Fines en bulles du Vignoble de Sirault à 35 € la bouteille.\nPrix : Entrée gratuite · plateaux apéritifs offerts · Fines en bulles du Vignoble de Sirault : 35 € la bouteille\nhttps://www.instagram.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro bulles & soirée DJ du Nouvel An au Kickoff — Colo & DJ Tchitchel demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro bulles & soirée DJ du Nouvel An au Kickoff — Colo & DJ Tchitchel dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
