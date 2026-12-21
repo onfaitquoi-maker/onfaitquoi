@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-jurassic-park-le-monde-perdu-avec-le-pir@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20270110T133000Z
+DTEND:20270110T163000Z
+SUMMARY:Jurassic Park + Le Monde perdu avec le Pirate Movie Club
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Double dose de dinosaures en VF : films cultes à voir entre amis en commentant les scènes\, avec soft drinks\, chips et popcorn. Séance présentée par Caroline Poisson du Pirate Movie Club.\nPrix : 8 € le film · 14 € les deux (abonnements et pass Cineville acceptés)\nhttps://shop.infinitix.be/PLAZAMONS/F/C24DC8D1-07D0-0C44-19F3-298FBD80D983/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jurassic Park + Le Monde perdu avec le Pirate Movie Club demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jurassic Park + Le Monde perdu avec le Pirate Movie Club dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

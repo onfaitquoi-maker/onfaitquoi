@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-05-marathon-dance-weekend-kizomba-afro-semb@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20270205T160000Z
+DTEND:20270205T190000Z
+SUMMARY:Marathon Dance Weekend — Kizomba\, Afro & Semba Night
+LOCATION:Harley-Davidson Mons\, Rue de la Poire d’Or 23\, 7033 Mons
+DESCRIPTION:Ouverture du Marathon Dance Weekend (5–7 février) au Harley-Davidson : kizomba\, grooves africains et semba. Parking gratuit. Organisation AsiSalsa – Art N’Dance Events.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marathon Dance Weekend — Kizomba\, Afro & Semba Night demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marathon Dance Weekend — Kizomba\, Afro & Semba Night dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

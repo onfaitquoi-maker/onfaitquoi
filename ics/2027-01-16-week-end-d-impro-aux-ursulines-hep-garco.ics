@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-week-end-d-impro-aux-ursulines-hep-garco@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20270116T180000Z
+DTEND:20270116T210000Z
+SUMMARY:Week-end d’impro aux Ursulines — Hep Garçon !
+LOCATION:École des Ursulines\, Avenue du Tir 12\, 7000 Mons
+DESCRIPTION:Une table\, un chef\, cinq serveurs : le public passe commande et la brigade du Chambard improvise le spectacle à la carte.\nPrix : Billetterie en ligne\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Week-end d’impro aux Ursulines — Hep Garçon ! demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Week-end d’impro aux Ursulines — Hep Garçon ! dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

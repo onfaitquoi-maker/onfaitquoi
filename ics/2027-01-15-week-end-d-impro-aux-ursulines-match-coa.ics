@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15-week-end-d-impro-aux-ursulines-match-coa@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20270115T180000Z
+DTEND:20270115T210000Z
+SUMMARY:Week-end d’impro aux Ursulines — match coachs vs élèves
+LOCATION:École des Ursulines\, Avenue du Tir 12\, 7000 Mons
+DESCRIPTION:Le Chambard met ses élèves face à leurs coachs\, sous l’œil d’un arbitre : thèmes improbables et vote du public.\nPrix : Billetterie en ligne\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Week-end d’impro aux Ursulines — match coachs vs élèves demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Week-end d’impro aux Ursulines — match coachs vs élèves dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

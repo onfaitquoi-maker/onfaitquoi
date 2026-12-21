@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-chalet-de-la-solidarite-soupe-solidaire-@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20261223T100000Z
+DTEND:20261223T183000Z
+SUMMARY:Chalet de la solidarité — soupe solidaire pour les animaux des Petits Vieux
+LOCATION:Près du Kiosque Magique\, Grand-Place\, 7000 Mons
+DESCRIPTION:La Team bénévoles pour les animaux tient le chalet de la solidarité de Mons Cœur en Neige pour soutenir les animaux de l’asbl Les Petits Vieux\, et sert la soupe solidaire offerte par la Loterie Nationale.\nPrix : Accès libre · dons bienvenus\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chalet de la solidarité — soupe solidaire pour les animaux des Petits Vieux demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chalet de la solidarité — soupe solidaire pour les animaux des Petits Vieux dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

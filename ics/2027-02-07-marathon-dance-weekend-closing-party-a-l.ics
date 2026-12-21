@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-marathon-dance-weekend-closing-party-a-l@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Marathon Dance Weekend — Closing Party à l’Alhambar
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:Dernière danse du Marathon Dance Weekend\, débutants comme confirmés.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marathon Dance Weekend — Closing Party à l’Alhambar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

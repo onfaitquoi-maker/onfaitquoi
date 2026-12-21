@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27-soiree-blood-on-the-clocktower-chez-njoy@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20261227T150000Z
+DTEND:20261227T180000Z
+SUMMARY:Soirée Blood on the Clocktower chez Njoy Games
+LOCATION:Njoy Games\, Rue d’Havré 72\, 7000 Mons
+DESCRIPTION:Jeu à rôles cachés dans la lignée du Loup-Garou\, en mieux : plus de rôles\, plus de stratégie\, et personne n’est éliminé. Places limitées\, inscription uniquement par message privé à Njoy Games.\nPrix : 5 €\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Blood on the Clocktower chez Njoy Games demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Blood on the Clocktower chez Njoy Games dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

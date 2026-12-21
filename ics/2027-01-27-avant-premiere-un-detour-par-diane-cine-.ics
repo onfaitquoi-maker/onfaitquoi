@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-avant-premiere-un-detour-par-diane-cine-@onfaitquoi.be
+DTSTAMP:20261221T155215Z
+DTSTART:20270127T190000Z
+DTEND:20270127T220000Z
+SUMMARY:Avant-première : Un détour par Diane — Ciné Women
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Film belge d’Ann Sirot et Raphaël Balboni (1h32\, VO FR)\, présenté par Ciné Women en présence d’invités. Diane veut venger sa mère\, victime d’un viol avant sa naissance \; sa mère\, elle\, veut tourner la page.\nPrix : 8 € (abonnements et pass Cineville acceptés)\nhttps://shop.infinitix.be/PLAZAMONS/F/98E72B57-A6F5-0AC0-3A84-0B83277EADDE/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Avant-première : Un détour par Diane — Ciné Women demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Avant-première : Un détour par Diane — Ciné Women dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
