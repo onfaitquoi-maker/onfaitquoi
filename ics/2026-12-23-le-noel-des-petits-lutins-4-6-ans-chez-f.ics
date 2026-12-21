@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-le-noel-des-petits-lutins-4-6-ans-chez-f@onfaitquoi.be
+DTSTAMP:20261221T155834Z
+DTSTART:20261223T123000Z
+DTEND:20261223T143000Z
+SUMMARY:Le Noël des petits lutins (4–6 ans) chez Florilège
+LOCATION:Florilège — Livres & Jeux\, Rue du Hautbois 12\, 7000 Mons
+DESCRIPTION:Histoires de Noël et jeux de société à la librairie\, pendant que les parents font leurs derniers achats en toute discrétion. Places limitées : animations@librairieflorilege.be ou 065 33 99 13.\nPrix : 22 € par enfant\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le Noël des petits lutins (4–6 ans) chez Florilège demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le Noël des petits lutins (4–6 ans) chez Florilège dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

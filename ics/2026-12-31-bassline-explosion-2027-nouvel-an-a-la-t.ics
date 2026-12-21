@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-bassline-explosion-2027-nouvel-an-a-la-t@onfaitquoi.be
+DTSTAMP:20261221T155834Z
+DTSTART:20261231T200000Z
+DTEND:20270101T040000Z
+SUMMARY:Bassline Explosion 2027 — Nouvel An à la Tango Factory
+LOCATION:Tango Factory\, Place du Marché aux Herbes 8\, 7000 Mons
+DESCRIPTION:La Tango Factory renaît pour le Nouvel An : décompte de minuit\, bons sons et ambiance familiale\, à venir entre amis ou seul pour s’en faire.\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bassline Explosion 2027 — Nouvel An à la Tango Factory demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bassline Explosion 2027 — Nouvel An à la Tango Factory dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

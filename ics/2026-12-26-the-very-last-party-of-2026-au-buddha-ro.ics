@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-the-very-last-party-of-2026-au-buddha-ro@onfaitquoi.be
+DTSTAMP:20261221T155834Z
+DTSTART:20261226T220000Z
+DTEND:20261227T010000Z
+SUMMARY:The Very Last Party of 2026 au Buddha Rouge
+LOCATION:Buddha Rouge\, Rue Émile Wauquier 58\, 7040 Asquillies (Mons)
+DESCRIPTION:Dernier samedi de 2026 avec Dilivio & Valeuu aux platines. Parking gratuit.\nPrix : Entrée et coupe offertes avant minuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Very Last Party of 2026 au Buddha Rouge demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Very Last Party of 2026 au Buddha Rouge dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

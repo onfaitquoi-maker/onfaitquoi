@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-soiree-annees-folles-au-van-der-valk@onfaitquoi.be
+DTSTAMP:20261221T155834Z
+DTSTART:20270123T180000Z
+DTEND:20270124T000000Z
+SUMMARY:Soirée Années Folles au Van der Valk
+LOCATION:À l’étage du Van der Valk\, Avenue Melina Mercouri 7\, 7000 Mons
+DESCRIPTION:Le New York des années 1920 : coupe de bulles à l’arrivée\, buffet à volonté avec live cooking\, spectacle de danse de l’ASBL Arabesque (direction Rakiya The Artist)\, puis DJ jusqu’à 1h. Boissons à volonté de 19h à 1h (bière au fût\, vin maison\, softs). Infos : 065 39 02 07.\nPrix : 65 € all-in · -50 % pour les 3–12 ans · prépaiement obligatoire\nhttps://sevn.ly/xCCPPTAn\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Années Folles au Van der Valk demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Années Folles au Van der Valk dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-10-catch-litteraire@onfaitquoi.be
+DTSTAMP:20261221T155834Z
+DTSTART:20270310T190000Z
+DTEND:20270310T210000Z
+SUMMARY:Catch littéraire
+LOCATION:Auditorium Abel Dubois (RTBF)\, Esplanade Anne-Charlotte de Lorraine\, 7000 Mons
+DESCRIPTION:Quatre lutteurs des mots (journalistes\, auteurs\, slameurs) s’affrontent deux par deux\, clavier en main : trois minutes par combat sur des thèmes imposés\, le public vote. Verre de clôture à la P’tite Maison Folie.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Catch littéraire demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Catch littéraire dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
