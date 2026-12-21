@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-vernissage-vincent-peal-world-news-a-la-@onfaitquoi.be
+DTSTAMP:20261221T155057Z
+DTSTART:20270107T150000Z
+DTEND:20270107T200000Z
+SUMMARY:Vernissage — Vincent Peal « World News » à la Galerie Fracas
+LOCATION:Galerie Fracas\, Rue des Capucins 50\, 7000 Mons
+DESCRIPTION:Photographies de Vincent Peal\, ex-leader d’Emma Peal : portraits bruts de marginaux et de « vrais gens » du monde entier. Concert d’environ 35 min avec Cécile Grévisse (The Cure\, Iggy Pop\, Rita Mitsouko…). Thèmes sensibles et explicites\, déconseillé aux moins de 16 ans.\nPrix : Entrée gratuite\nhttps://galeriefracas.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vernissage — Vincent Peal « World News » à la Galerie Fracas demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vernissage — Vincent Peal « World News » à la Galerie Fracas dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

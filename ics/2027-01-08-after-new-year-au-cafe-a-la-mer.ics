@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-after-new-year-au-cafe-a-la-mer@onfaitquoi.be
+DTSTAMP:20261221T155057Z
+DTSTART:20270108T160000Z
+DTEND:20270108T230000Z
+SUMMARY:After New-Year au café À la Mer
+LOCATION:Café À la Mer\, Grand-Place 7\, 7000 Mons
+DESCRIPTION:Deuxième édition de l’after Nouvel An : spritz\, bulles et bonne humeur sur la Grand-Place pour fêter la nouvelle année.\nPrix : Entrée libre · spritz 6 € · bouteille de cava 16 €\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After New-Year au café À la Mer demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After New-Year au café À la Mer dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

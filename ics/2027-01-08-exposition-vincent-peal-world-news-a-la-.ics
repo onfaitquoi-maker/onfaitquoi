@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-exposition-vincent-peal-world-news-a-la-@onfaitquoi.be
+DTSTAMP:20261221T155057Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270131
+SUMMARY:Exposition Vincent Peal « World News » à la Galerie Fracas
+LOCATION:Galerie Fracas\, Rue des Capucins 50\, 7000 Mons
+DESCRIPTION:Photojournalisme et photographie sociale : de la jungle de Calais aux favelas de Rio. Déconseillé aux moins de 16 ans.\nPrix : Entrée gratuite\nhttps://galeriefracas.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Exposition Vincent Peal « World News » à la Galerie Fracas
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

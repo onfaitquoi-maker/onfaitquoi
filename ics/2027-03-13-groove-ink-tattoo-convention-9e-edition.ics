@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-groove-ink-tattoo-convention-9e-edition@onfaitquoi.be
+DTSTAMP:20261221T155057Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Groove Ink Tattoo Convention — 9e édition
+LOCATION:Espace Magnum\, Avenue Docteur Schweitzer 100\, 7340 Colfontaine
+DESCRIPTION:Deux jours de tatouage à l’Espace Magnum : artistes tatoueurs\, créations uniques\, concours et ambiance.\nPrix : Billets sur nightandday.be\nhttps://www.nightandday.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Groove Ink Tattoo Convention — 9e édition
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
