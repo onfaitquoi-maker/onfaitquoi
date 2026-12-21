@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-champagne-des-bronzes-veille-de-no@onfaitquoi.be
+DTSTAMP:20261221T153339Z
+DTSTART:20261224T170000Z
+DTEND:20261224T200000Z
+SUMMARY:Apéro champagne des Bronzés — veille de Noël à la Tour des Bronzés
+LOCATION:La Tour des Bronzés\, en plein milieu du marché de Noël\, Grand-Place\, 7000 Mons
+DESCRIPTION:Apéro champagne de la veille de Noël à la Tour des Bronzés\, sur la Grand-Place\, avec le Soho\, The Play et No Maison.\nPrix : Entrée libre\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro champagne des Bronzés — veille de Noël à la Tour des Bronzés demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro champagne des Bronzés — veille de Noël à la Tour des Bronzés dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

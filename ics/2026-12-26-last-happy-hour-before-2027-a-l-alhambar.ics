@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-last-happy-hour-before-2027-a-l-alhambar@onfaitquoi.be
+DTSTAMP:20261221T153339Z
+DTSTART:20261226T200000Z
+DTEND:20261226T230000Z
+SUMMARY:Last Happy Hour before 2027 à l’Alhambar
+LOCATION:Alhambar\, Rue du Miroir 4\, 7000 Mons
+DESCRIPTION:L’Alhambar rouvre après Noël (fermé les 24 et 25) avec son dernier happy hour de l’année\, de 22h30 à 23h30.\nPrix : Entrée libre\nhttps://www.instagram.com/alhambarmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last Happy Hour before 2027 à l’Alhambar demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last Happy Hour before 2027 à l’Alhambar dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
