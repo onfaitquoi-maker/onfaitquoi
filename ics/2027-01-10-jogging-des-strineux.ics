@@ -5,16 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-10-jogging-des-strineux@onfaitquoi.be
-DTSTAMP:20261220T152720Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTAMP:20261221T074913Z
+DTSTART:20270110T090000Z
+DTEND:20270110T120000Z
 SUMMARY:Jogging des Strineux
-LOCATION:Eugies (Frameries) — départ à confirmer\, Frameries — point de départ à confirmer
-DESCRIPTION:Jogging à Eugies : 5\,1 km ou 11\,3 km. Heure\, lieu de départ et tarifs à confirmer sur le site de l’organisateur (bellesduhautpays.com).\nPrix : Prix à confirmer\nhttps://fr.milesrepublic.com/event/jogging-des-strineux-12590\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+LOCATION:Salle du foyer\, Rue Haute\, 7080 Eugies (Frameries)\, Frameries — point de départ à confirmer
+DESCRIPTION:Jogging à Eugies : deux parcours de 5\,1 km ou 11\,3 km\, départ et arrivée à la salle du foyer\, rue Haute. Inscription 5 € par course.\nPrix : 5 € par course\nhttps://fr.milesrepublic.com/event/jogging-des-strineux-12590\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Jogging des Strineux
-TRIGGER:-PT15H
+DESCRIPTION:Jogging des Strineux demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jogging des Strineux dans 2 heures
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

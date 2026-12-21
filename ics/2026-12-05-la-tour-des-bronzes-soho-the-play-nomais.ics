@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-05-la-tour-des-bronzes-soho-the-play-nomais@onfaitquoi.be
-DTSTAMP:20261220T152720Z
-DTSTART;VALUE=DATE:20261220
+DTSTAMP:20261221T074913Z
+DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270104
 SUMMARY:La Tour des Bronzés (Soho × The Play × NoMaison) — marché de Noël
 LOCATION:Grand-Place\, en plein milieu du marché\, Grand-Place\, 7000 Mons
