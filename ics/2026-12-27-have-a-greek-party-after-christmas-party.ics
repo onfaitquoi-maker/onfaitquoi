@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27-have-a-greek-party-after-christmas-party@onfaitquoi.be
+DTSTAMP:20261222T190329Z
+DTSTART:20261227T200000Z
+DTEND:20261227T230000Z
+SUMMARY:Have a Greek Party — After Christmas Party au Soho
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:Soirée grecque pour prolonger Noël au Soho : DJ Yanni et DJ Padeli aux platines\, musique grecque et ambiance de fête.\nPrix : À confirmer\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Have a Greek Party — After Christmas Party au Soho demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Have a Greek Party — After Christmas Party au Soho dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
