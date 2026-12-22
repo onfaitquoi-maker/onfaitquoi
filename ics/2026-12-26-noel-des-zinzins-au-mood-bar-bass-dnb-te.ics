@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-noel-des-zinzins-au-mood-bar-bass-dnb-te@onfaitquoi.be
+DTSTAMP:20261222T202334Z
+DTSTART:20261226T210000Z
+DTEND:20261227T023000Z
+SUMMARY:Noël des ZinZins au Mood Bar — Bass / DnB / Techno
+LOCATION:Mood Bar\, Rue de la Raquette 4\, 7000 Mons
+DESCRIPTION:Le Collectif ZinZin fête Noël au Mood Bar avec une soirée bass\, drum and bass et techno : Di Gelato\, Fennek\, Skinny P et Slimprod aux platines.\nPrix : À confirmer\nhttps://www.instagram.com/mood.bar_mons_off/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Noël des ZinZins au Mood Bar — Bass / DnB / Techno demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Noël des ZinZins au Mood Bar — Bass / DnB / Techno dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
