@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-wild-horse-nine-martin-mcdonagh@onfaitquoi.be
+DTSTAMP:20261222T095411Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261230
+SUMMARY:Wild Horse Nine — Martin McDonagh
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Peu avant le coup d’État chilien de 1973\, deux agents de la CIA (John Malkovich et Sam Rockwell) sont envoyés sur l’île de Pâques. 1h56.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/wild-horse-nine/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wild Horse Nine — Martin McDonagh
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

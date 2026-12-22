@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-wildwood-la-prophetie-de-la-foret-travis@onfaitquoi.be
+DTSTAMP:20261222T095411Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261230
+SUMMARY:Wildwood : La Prophétie de la forêt — Travis Knight
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Film d’animation : une forêt cachée aux portes de Portland\, peuplée d’animaux qui parlent et d’êtres magiques\, où le petit frère de Prue a été emmené. Dès 10 ans\, 2h12.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · séances de 11h : 7 € · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/wildwood-la-prophetie-de-la-foret/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wildwood : La Prophétie de la forêt — Travis Knight
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
