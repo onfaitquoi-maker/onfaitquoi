@@ -1833,7 +1833,7 @@ renderAll(); go(location.hash.slice(1)||'accueil');
 </script>
 <script>
 /* Statistiques de visite (GoatCounter, sans cookies) — uniquement sur le site public */
-(function(){ if(!/github\.io$/.test(location.hostname)) return;
+(function(){ if(!/(^|\.)onfaitquoi\.eu$|github\.io$/.test(location.hostname)) return;
   var s=document.createElement('script'); s.async=true; s.src='https://gc.zgo.at/count.js';
   s.setAttribute('data-goatcounter','https://onfaitquoi.goatcounter.com/count');
   s.setAttribute('data-goatcounter-settings','{"no_onload": true}');
