@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-24-turkish-night-christmas-eve-a-the-play@onfaitquoi.be
-DTSTAMP:20261221T155215Z
+DTSTAMP:20261222T202820Z
 DTSTART:20261224T210000Z
 DTEND:20261225T023000Z
 SUMMARY:Turkish Night — Christmas Eve à The Play
 LOCATION:The Play\, Place du Marché aux Herbes 24\, 7000 Mons
-DESCRIPTION:Réveillon aux couleurs d’Istanbul : sonorités turques et rythmes orientaux avec DJ Kante et DJ Fatih Rec. Tenue correcte exigée.\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Réveillon aux couleurs d’Istanbul : sonorités turques et rythmes orientaux avec DJ Kante et DJ Fatih Rec. Tenue correcte exigée.\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Turkish Night — Christmas Eve à The Play demain
