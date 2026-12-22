@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-22-la-villa-soiree-celibataires-a-the-play@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20261222T200000Z
+DTEND:20261222T225500Z
+SUMMARY:La Villa — soirée célibataires à The Play
+LOCATION:The Play\, Place du Marché aux Herbes 24\, 7000 Mons
+DESCRIPTION:Soirée célibataires chic et festive\, ambiance de Noël. Tenue correcte exigée \; cocktails Porn star et Lipstick en 1+1 pour les filles jusqu’à minuit.\nPrix : Entrée gratuite · une bouteille achetée = une bouteille de Bellini offerte\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Villa — soirée célibataires à The Play demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Villa — soirée célibataires à The Play dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

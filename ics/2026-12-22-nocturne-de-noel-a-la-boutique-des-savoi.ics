@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-22-nocturne-de-noel-a-la-boutique-des-savoi@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:Nocturne de Noël à la Boutique des Savoir-Faire
+LOCATION:Boutique des Savoir-Faire\, Chaussée de Maubeuge 548\, 7024 Ciply (Mons)
+DESCRIPTION:Dernières idées cadeaux chez les artisans de Ciply (bois tourné et gravé\, céramique\, bougies\, bijoux en micro-macramé\, textile\, gourmandises)\, autour d’un vin chaud.\nPrix : Entrée libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nocturne de Noël à la Boutique des Savoir-Faire
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

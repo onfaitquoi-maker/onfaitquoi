@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-giedre-maxi-best-of-sans-frite@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
+SUMMARY:GiedRé — Maxi Best Of sans frite
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:GiedRé revient avec ses tenues kitsch et ses chansons à l’humour décapant\, entre concert\, stand-up et théâtre\, pour rire des absurdités de la vie.\nPrix : Tarif affiché sur la billetterie\nhttps://shop.infinitix.be/SURMARSBE_INF/Q/quantity/ADCFC2C2-AA0B-2C07-3A69-E3600EB45FC6\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GiedRé — Maxi Best Of sans frite demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GiedRé — Maxi Best Of sans frite dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

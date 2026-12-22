@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-16-les-midis-d-arts-5-ensemble-de-cuivres-d@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270316T111500Z
+DTEND:20270316T141500Z
+SUMMARY:Les Midis d’ARTS² #5 — Ensemble de cuivres d’ARTS²
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Concert de midi des étudiants en trompette\, trombone et cor du Conservatoire royal de Mons\, sur des arrangements phares du répertoire classique. Accessible aux personnes à mobilité réduite.\nPrix : 5 € sandwich inclus · gratuit pour les étudiants et enseignants d’ARTS² (inscription : evenements@artsaucarre.be)\nhttps://surmars.be/agenda/2027-03/musique/les-midis-darts2\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Midis d’ARTS² #5 — Ensemble de cuivres d’ARTS² demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Midis d’ARTS² #5 — Ensemble de cuivres d’ARTS² dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

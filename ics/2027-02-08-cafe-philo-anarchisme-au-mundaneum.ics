@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-08-cafe-philo-anarchisme-au-mundaneum@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270208T130000Z
+DTEND:20270208T150000Z
+SUMMARY:Café philo « Anarchisme » au Mundaneum
+LOCATION:Mundaneum\, Rue de Nimy 76\, 7000 Mons
+DESCRIPTION:Le Labo Philo de Picardie Laïque et le Mundaneum proposent un cycle de cafés philo autour des idées anarchistes et de ce qu’elles questionnent encore aujourd’hui. Ouvert à toutes et tous\, sans prérequis : on part de textes\, d’images\, de BD ou d’œuvres pour discuter et confronter ses points de vue.\nPrix : Gratuit · sur inscription (places limitées) : labo.philo@laicite.net\nmailto:labo.philo@laicite.net\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Café philo « Anarchisme » au Mundaneum demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Café philo « Anarchisme » au Mundaneum dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-de-noel-a-l-instant-c@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20261224T090000Z
+DTEND:20261224T150000Z
+SUMMARY:Apéro de Noël à L’Instant C
+LOCATION:L’Instant C\, Rue d’Enghien 8\, 7000 Mons
+DESCRIPTION:Le restaurant au pied du Beffroi ouvre ses portes la veille de Noël pour trinquer avant le réveillon\, en famille ou entre amis.\nPrix : Premier verre de bulles offert · consommations payantes\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël à L’Instant C demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël à L’Instant C dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

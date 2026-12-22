@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-de-noel-au-medieval@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20261224T110000Z
+DTEND:20261224T160000Z
+SUMMARY:Apéro de Noël au Médiéval
+LOCATION:Brasserie Le Médiéval\, Rue de Boussu 238\, 7334 Hautrage (Saint-Ghislain)
+DESCRIPTION:La taverne de Hautrage ouvre ses portes la veille de Noël : bulles\, gourmandises et musique avant de passer à table en famille.\nPrix : Entrée libre · consommations payantes\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël au Médiéval demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël au Médiéval dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-bassani-un-orphee-oublie-concert-baroque@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270131T160000Z
+DTEND:20270131T190000Z
+SUMMARY:Bassani\, un Orphée oublié — concert baroque
+LOCATION:Maison Culturelle de Quaregnon\, Grand-Place 1\, 7390 Quaregnon
+DESCRIPTION:Chœur et instruments font revivre les Armonici entusiasmi di Davide de Giovanni Battista Bassani\, joyau du baroque sacré italien du XVIIe siècle.\nPrix : Tarif sur la billetterie\nhttps://maisonculturellequaregnon.be/agenda/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bassani\, un Orphée oublié — concert baroque demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bassani\, un Orphée oublié — concert baroque dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

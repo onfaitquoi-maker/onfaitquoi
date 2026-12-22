@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-slowly-please-en-concert-au-cowor-coeur@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270123T183000Z
+DTEND:20270123T213000Z
+SUMMARY:Slowly Please en concert au Cowor-Coeur
+LOCATION:Coworcoeur\, Rue Ferrer 104 D\, 7080 Frameries
+DESCRIPTION:Le groupe montois et tournaisien Slowly Please joue son rock post-shoegaze à Frameries.\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Slowly Please en concert au Cowor-Coeur demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Slowly Please en concert au Cowor-Coeur dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

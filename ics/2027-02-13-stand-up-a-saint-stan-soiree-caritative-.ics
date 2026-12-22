@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-stand-up-a-saint-stan-soiree-caritative-@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270213T190000Z
+DTEND:20270213T220000Z
+SUMMARY:Stand-up à Saint-Stan — soirée caritative pré-Saint-Valentin
+LOCATION:Collège Saint-Stanislas\, Rue des Dominicains 15\, 7000 Mons
+DESCRIPTION:Six humoristes de la région (Emile\, Rocco Mathy\, Carmelo\, Quentin stp\, Régis Canon\, Jus Vale) et la MC Laura pour 1 h 30 de rire. Une partie des bénéfices est reversée à l’association Iles de Paix.\nPrix : Tarif sur la billetterie Weezevent\nhttps://my.weezevent.com/soiree-stand-up-27\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stand-up à Saint-Stan — soirée caritative pré-Saint-Valentin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stand-up à Saint-Stan — soirée caritative pré-Saint-Valentin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

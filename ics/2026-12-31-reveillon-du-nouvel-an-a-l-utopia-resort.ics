@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-reveillon-du-nouvel-an-a-l-utopia-resort@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20261231T173000Z
+DTEND:20261231T203000Z
+SUMMARY:Réveillon du Nouvel An à l’Utopia Resort
+LOCATION:Utopia Resort\, Chaussée Brunehault 392b\, 7050 Masnuy-Saint-Jean (Jurbise)
+DESCRIPTION:Grand buffet gastronomique (écailler\, homard\, huîtres\, biche\, faisan\, fromages et desserts) puis soirée DJ à Jurbise. Réservation et paiement obligatoires\, places limitées.\nPrix : 130 € par adulte · 60 € pour les 4–11 ans (buffet\, boissons jusqu’à 2h et DJ) · soirée DJ seule dès 22:30 : 25 €\nhttps://www.utopia-hotel.be/event-details/reveillon-de-nouvel-an-2026\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Réveillon du Nouvel An à l’Utopia Resort demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Réveillon du Nouvel An à l’Utopia Resort dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

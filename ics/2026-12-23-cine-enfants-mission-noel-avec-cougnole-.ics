@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23-cine-enfants-mission-noel-avec-cougnole-@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20261223T130000Z
+DTEND:20261223T160000Z
+SUMMARY:Ciné enfants : « Mission Noël » avec cougnole et cacao
+LOCATION:Salle Saint-Michel\, Place de Pâturages 13\, 7340 Colfontaine
+DESCRIPTION:L’ASBL Convivialité en Actions propose un film de Noël aux enfants \; les parents peuvent rester pour la séance ou les reprendre à 17h.\nPrix : 5 € par personne\, cacao et cougnole compris · inscription au 0485 69 23 54\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ciné enfants : « Mission Noël » avec cougnole et cacao demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ciné enfants : « Mission Noël » avec cougnole et cacao dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

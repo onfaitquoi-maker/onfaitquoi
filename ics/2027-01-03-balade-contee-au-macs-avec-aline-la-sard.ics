@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-balade-contee-au-macs-avec-aline-la-sard@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270103T130000Z
+DTEND:20270103T140000Z
+SUMMARY:Balade contée au MACS avec Aline la Sardine
+LOCATION:MACS — Grand-Hornu\, Rue Sainte-Louise 82\, 7301 Hornu
+DESCRIPTION:Visite des expositions du MACS en compagnie de la conteuse Aline la Sardine\, dont les histoires s’inspirent des œuvres. Dans le cadre de Noël au Grand-Hornu.\nPrix : Gratuit avec le billet d’entrée du musée · dès 6 ans · sur réservation\nhttps://www.billetweb.fr/macs-balade-contee\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Balade contée au MACS avec Aline la Sardine demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Balade contée au MACS avec Aline la Sardine dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

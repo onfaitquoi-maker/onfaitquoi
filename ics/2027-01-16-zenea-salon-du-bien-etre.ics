@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-zenea-salon-du-bien-etre@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270116T080000Z
+DTEND:20270116T110000Z
+SUMMARY:Zenéa — Salon du bien-être
+LOCATION:Palais des Congrès (MICX)\, Avenue Melina Mercouri 9\, 7000 Mons
+DESCRIPTION:Exposants\, conférences et ateliers autour du bien-être. Une partie des bénéfices est reversée à une maison de ressourcement pour personnes touchées par le cancer.\nPrix : Tarif sur la billetterie\nhttps://www.billetweb.fr/zenea-le-salon-du-bien-etre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zenéa — Salon du bien-être demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zenéa — Salon du bien-être dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

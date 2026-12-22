@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-atelier-couronne-des-rois-pour-enfants@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270109T130000Z
+DTEND:20270109T150000Z
+SUMMARY:Atelier couronne des Rois pour enfants
+LOCATION:Maison du Peuple de Boussu-Bois\, Rue Alfred Dendal 251\, 7300 Boussu
+DESCRIPTION:Création d’une couronne des Rois à emporter\, dégustation de galette et petite boisson\, proposées bénévolement par la Petite Maison du Peuple de Colfontaine.\nPrix : Gratuit · 4–10 ans · 10 places\, réservation obligatoire par SMS au 0472 63 17 63\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier couronne des Rois pour enfants demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier couronne des Rois pour enfants dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

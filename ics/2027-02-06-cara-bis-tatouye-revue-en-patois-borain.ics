@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-cara-bis-tatouye-revue-en-patois-borain@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270206T190000Z
+DTEND:20270206T220000Z
+SUMMARY:Cara-Bis-Tatouye — revue en patois borain
+LOCATION:Maison Culturelle de Quaregnon\, Grand-Place 1\, 7390 Quaregnon
+DESCRIPTION:Quatrième volet des Carabistouyes d’Eric Chamelot par la troupe ScènZenvieS : une revue-spectacle rythmée où le patois borain se fait langue vivante et drôle.\nPrix : Prévente : 10 € (+18 ans) · 8 € (-18 ans\, étudiants\, demandeurs d’emploi) · sur place : 12 € / 10 € · Article 27\nhttps://maisonculturellequaregnon.be/agenda/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cara-Bis-Tatouye — revue en patois borain demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cara-Bis-Tatouye — revue en patois borain dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

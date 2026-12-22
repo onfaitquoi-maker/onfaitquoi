@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26-benabar@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270226T190000Z
+DTEND:20270226T220000Z
+SUMMARY:Bénabar
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Le chanteur à la plume malicieuse\, figure de la chanson française depuis plus de 25 ans\, en concert à Mons.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/benabar-tickets/1579796897\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bénabar demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bénabar dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

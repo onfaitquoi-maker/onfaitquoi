@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-emily-loizeau-seule-au-piano@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270107T190000Z
+DTEND:20270107T220000Z
+SUMMARY:Emily Loizeau — seule au piano
+LOCATION:Maison Culturelle de Quaregnon\, Grand-Place 1\, 7390 Quaregnon
+DESCRIPTION:Vingt ans de chansons et six albums revisités dans un concert intimiste\, piano-voix.\nPrix : Prévente : 12 € (+18 ans) · 10 € (-18 ans\, étudiants\, demandeurs d’emploi) · sur place : 14 € / 12 €\nhttps://maisonculturellequaregnon.be/agenda/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Emily Loizeau — seule au piano demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Emily Loizeau — seule au piano dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-happy-birthday-miles-davis-centenaire-en@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270130T183000Z
+DTEND:20270130T213000Z
+SUMMARY:Happy Birthday Miles Davis ! — centenaire en jazz
+LOCATION:Maison de la Laïcité de Frameries\, Rue de la Libération 152\, 7080 La Bouverie (Frameries)
+DESCRIPTION:Pierre Malempré (trompette)\, Michel Mainil (sax ténor)\, Paolo Loveri (guitare)\, Eric D’Agostino (contrebasse) et Patrick Wante (batterie) traversent l’œuvre de Miles Davis\, de Kind of Blue aux années électriques.\nPrix : Prix communiqué ultérieurement · réservation souhaitée\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Birthday Miles Davis ! — centenaire en jazz demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Happy Birthday Miles Davis ! — centenaire en jazz dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

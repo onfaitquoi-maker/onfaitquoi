@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-new-year-after-party-au-bbar-club@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270102T220000Z
+DTEND:20270103T030000Z
+SUMMARY:New Year After Party au BBAR Club
+LOCATION:BBAR Club\, Rue de Valenciennes 487\, 7300 Boussu
+DESCRIPTION:Première grosse nuit de 2027 avec DJ S-One aux platines. Parking gratuit.\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Year After Party au BBAR Club demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Year After Party au BBAR Club dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

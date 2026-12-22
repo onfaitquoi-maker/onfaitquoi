@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29-gabo-en-concert-dernier-live-de-l-annee-@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20261229T193000Z
+DTEND:20261229T223000Z
+SUMMARY:Gabo en concert — dernier live de l’année à La Lorgnette
+LOCATION:La Lorgnette\, Rue des Clercs 2\, 7000 Mons
+DESCRIPTION:Tradition oblige\, Gabo signe le dernier concert de 2026 à la taverne : du son live et une ambiance de famille avant le Nouvel An.\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gabo en concert — dernier live de l’année à La Lorgnette demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gabo en concert — dernier live de l’année à La Lorgnette dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

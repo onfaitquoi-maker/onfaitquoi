@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-le-chant-des-forets-vincent-munier@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270114T190000Z
+DTEND:20270114T220000Z
+SUMMARY:Le chant des forêts — Vincent Munier
+LOCATION:Maison Culturelle de Quaregnon\, Grand-Place 1\, 7390 Quaregnon
+DESCRIPTION:Après La Panthère des neiges\, Vincent Munier filme les forêts des Vosges avec son père naturaliste et son fils : cerfs\, lynx\, renards et peut-être le grand tétras.\nPrix : Tarif sur la billetterie\nhttps://maisonculturellequaregnon.be/agenda/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le chant des forêts — Vincent Munier demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le chant des forêts — Vincent Munier dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

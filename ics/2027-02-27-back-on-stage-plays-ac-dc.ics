@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-back-on-stage-plays-ac-dc@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270227T191500Z
+DTEND:20270227T221500Z
+SUMMARY:Back On Stage plays AC/DC
+LOCATION:Studio Canal 10\, Quai Beuten 10\, 7334 Hautrage (Saint-Ghislain)
+DESCRIPTION:Le groupe de reprises rock Back On Stage rend hommage à AC/DC\, de « Highway to Hell » à « Thunderstruck » en passant par « Back in Black ».\nPrix : Prix à confirmer\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Back On Stage plays AC/DC demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Back On Stage plays AC/DC dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

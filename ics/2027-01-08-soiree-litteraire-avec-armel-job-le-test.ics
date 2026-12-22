@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-soiree-litteraire-avec-armel-job-le-test@onfaitquoi.be
+DTSTAMP:20261222T180903Z
+DTSTART:20270108T183000Z
+DTEND:20270108T213000Z
+SUMMARY:Soirée littéraire avec Armel Job — « Le testament du diable »
+LOCATION:Bibliothèque communale de Boussu\, Rue Léon Figue 19\, 7300 Boussu
+DESCRIPTION:Rencontre avec l’auteur belge autour de son dernier roman\, une histoire de secrets\, de non-dits et de failles humaines : entretien avec l’auteur\, ouvert aux lecteurs comme aux curieux.\nPrix : Prix non communiqué\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée littéraire avec Armel Job — « Le testament du diable » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée littéraire avec Armel Job — « Le testament du diable » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
