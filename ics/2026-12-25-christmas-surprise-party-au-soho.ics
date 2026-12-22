@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25-christmas-surprise-party-au-soho@onfaitquoi.be
+DTSTAMP:20261222T190820Z
+DTSTART:20261225T210000Z
+DTEND:20261226T000000Z
+SUMMARY:Christmas Surprise Party au Soho
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:Le soir de Noël\, le Soho ouvre ses portes pour une soirée surprise : de quoi prolonger le réveillon en musique.\nPrix : Entrée gratuite\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas Surprise Party au Soho demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas Surprise Party au Soho dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
