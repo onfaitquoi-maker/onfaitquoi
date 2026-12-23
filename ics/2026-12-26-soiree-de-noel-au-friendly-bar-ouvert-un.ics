@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-soiree-de-noel-au-friendly-bar-ouvert-un@onfaitquoi.be
+DTSTAMP:20261223T000308Z
+DTSTART:20261226T210000Z
+DTEND:20261227T000000Z
+SUMMARY:Soirée de Noël au Friendly Bar — ouvert uniquement ce samedi
+LOCATION:The Friendly Bar\, Rue de la Coupe 24\, 7000 Mons
+DESCRIPTION:Fermé le vendredi de Noël\, le Friendly Bar ouvre ses portes uniquement ce samedi 26 décembre pour une soirée aux couleurs de Noël.\nPrix : Entrée gratuite\nhttps://www.instagram.com/thefriendlybarmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée de Noël au Friendly Bar — ouvert uniquement ce samedi demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée de Noël au Friendly Bar — ouvert uniquement ce samedi dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
