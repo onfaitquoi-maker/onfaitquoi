@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-apero-de-noel-au-martia@onfaitquoi.be
+DTSTAMP:20261223T121656Z
+DTSTART:20261224T110000Z
+DTEND:20261224T150000Z
+SUMMARY:Apéro de Noël au Martia
+LOCATION:Martia\, Place des Combattants 7\, 7330 Saint-Ghislain
+DESCRIPTION:Le bar à dégustation de Saint-Ghislain ouvre ses portes le midi du 24 décembre pour un apéro de Noël\, avant le réveillon.\nPrix : Entrée gratuite\nhttps://www.instagram.com/marlo_0/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël au Martia demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de Noël au Martia dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
