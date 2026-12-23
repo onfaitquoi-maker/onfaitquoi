@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-love-mania-disco-dasco-la-saint-valentin@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270213T190000Z
+DTEND:20270214T030000Z
+SUMMARY:Love Mania — Disco Dasco\, la Saint-Valentin XXL
+LOCATION:Mons.Arena\, Rue des Laminoirs 2A\, 7012 Jemappes (Mons)
+DESCRIPTION:Pour les 20 ans du concept Disco Dasco\, Night Life Noise transforme la Mons Arena en grande fête de la Saint-Valentin : shows drag\, pyrotechnie\, écrans géants\, lâcher de ballons géant et quatre DJ (Disco Dasco\, Forgione\, San Fortunato\, Tiffany VDK). Ouvert à tous\, en couple\, célibataire ou entre amis. Âge minimum annoncé : 21 et 23 ans\, tenue correcte exigée\, parking.\nPrix : Billetterie : infos à venir\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Love Mania — Disco Dasco\, la Saint-Valentin XXL demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Love Mania — Disco Dasco\, la Saint-Valentin XXL dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

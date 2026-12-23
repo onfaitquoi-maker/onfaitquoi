@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-dans-la-tete-des-assassins-et-des-abuseu@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270120T180000Z
+DTEND:20270120T210000Z
+SUMMARY:Dans la tête des assassins et des abuseurs sexuels — conférence du Dr Samuël Leistedt
+LOCATION:Salle Allard l’Olivier (Hôtel de Ville)\, Grand-Place 1\, 7390 Quaregnon
+DESCRIPTION:Le psychiatre Samuël Leistedt décrypte les mécanismes psychologiques qui mènent à certains comportements criminels\, puis répond aux questions du public. Vente de livres et dédicaces. Organisé par la Pharmacie Lambert & Médical.\nPrix : 7 €\nhttps://samuel-leistedt.eventsquare.store/24ioq3b6vau4\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans la tête des assassins et des abuseurs sexuels — conférence du Dr Samuël Leistedt demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans la tête des assassins et des abuseurs sexuels — conférence du Dr Samuël Leistedt dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

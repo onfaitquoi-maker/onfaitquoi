@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-mega-vide-dressing-au-lotto-mons-expo@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270314T090000Z
+DTEND:20270314T160000Z
+SUMMARY:MEGA Vide-Dressing au Lotto Mons Expo
+LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
+DESCRIPTION:Un des plus grands vide-dressings de Belgique et du nord de la France : plusieurs centaines d’exposants pour chiner à petit prix. Buvette et food trucks\, parking gratuit.\nPrix : Prix d’entrée non communiqué · emplacements sur le site\nhttps://www.megavidedressing.com\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MEGA Vide-Dressing au Lotto Mons Expo demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MEGA Vide-Dressing au Lotto Mons Expo dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

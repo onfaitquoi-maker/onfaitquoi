@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-megavidedressing-walter-a-l-espace-magnu@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270207T090000Z
+DTEND:20270207T160000Z
+SUMMARY:MegaVideDressing Walter à l’Espace Magnum
+LOCATION:Espace Magnum\, Avenue Docteur Schweitzer 100\, 7340 Colfontaine
+DESCRIPTION:Grand vide-dressing couvert : vêtements et chaussures hommes\, femmes et enfants\, puériculture\, maroquinerie\, montres et bijoux de seconde main. Réservation des emplacements en ligne.\nPrix : Entrée 3 € (0\,50 € de réduction avec le visuel imprimé ou téléchargé) · emplacement 25 à 40 €\nhttps://www.megavidedressingwalter.com/fr/event/43/megavidedressingwalter-espace-magnum-colfontaine\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MegaVideDressing Walter à l’Espace Magnum demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MegaVideDressing Walter à l’Espace Magnum dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

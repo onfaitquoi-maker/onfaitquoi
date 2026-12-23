@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-apres-midi-bingo-a-la-salle-saint-michel@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270131T140000Z
+DTEND:20270131T170000Z
+SUMMARY:Après-midi bingo à la salle Saint-Michel
+LOCATION:Salle Saint-Michel\, Place de Pâturages 13\, 7340 Colfontaine
+DESCRIPTION:Bingo organisé par l’ASBL Convivialité en Actions : trois tirages et de nombreux lots électroménagers à gagner. Bar et petite restauration sur place. Infos : Lionel Pistone\, 0477 51 30 41.\nPrix : 10 € par personne (3 cartes + 1 ticket de tombola) · réservation obligatoire\, places limitées\nhttps://forms.gle/FcEnVYAF5WBUwZBU7\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Après-midi bingo à la salle Saint-Michel demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Après-midi bingo à la salle Saint-Michel dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

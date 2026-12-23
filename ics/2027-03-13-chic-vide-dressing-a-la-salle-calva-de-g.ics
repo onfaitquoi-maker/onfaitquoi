@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-chic-vide-dressing-a-la-salle-calva-de-g@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Chic Vide Dressing à la salle CALVA de Ghlin
+LOCATION:Salle CALVA de Ghlin\, Place de Ghlin 28\, 7011 Ghlin (Mons)
+DESCRIPTION:Vide-dressing couvert sur deux jours : vêtements et chaussures pour toute la famille\, articles de puériculture\, maroquinerie\, montres et bijoux de seconde main.\nPrix : Entrée 2 € sur place · gratuit pour les enfants · emplacement 30 € par jour\nhttps://www.megavidedressingwalter.com/fr/event/45/chic-vide-dressing-calva-de-ghlin\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chic Vide Dressing à la salle CALVA de Ghlin
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

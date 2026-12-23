@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-apero-arpentage-des-chasses-aux-sorciere@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270120T170000Z
+DTEND:20270120T200000Z
+SUMMARY:Apéro-arpentage : des chasses aux sorcières au féminicide
+LOCATION:LAB — Local Autogéré du Borinage\, Rue Marguerite Bervoets 10\, 7000 Mons
+DESCRIPTION:Lecture collective du livre de Silvia Federici sur le lien entre chasses aux sorcières\, capitalisme et violences faites aux femmes aujourd’hui. On se partage le livre\, chacun lit un morceau puis on en discute : aucun prérequis.\nPrix : Gratuit · réservation souhaitée (mons@joc.be)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro-arpentage : des chasses aux sorcières au féminicide demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro-arpentage : des chasses aux sorcières au féminicide dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

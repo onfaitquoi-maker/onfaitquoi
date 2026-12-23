@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-the-underground-society-au-chinchin@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270123T200000Z
+DTEND:20270124T030000Z
+SUMMARY:The Underground Society au Chinchin
+LOCATION:La cave voûtée\, Rue des Clercs 15\, 7000 Mons
+DESCRIPTION:Chaque samedi\, la cave voûtée du Chinchin devient un club de musiques électroniques avec le résident DJ Laurent Delzenne et des invités.\nPrix : Entrée libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Underground Society au Chinchin demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Underground Society au Chinchin dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-jam-en-folie-jam-electro-a-la-p-tite-mai@onfaitquoi.be
+DTSTAMP:20261223T234835Z
+DTSTART:20270309T180000Z
+DTEND:20270309T220000Z
+SUMMARY:Jam en Folie — Jam Électro à la P’tite Maison Folie
+LOCATION:La P’tite Maison Folie\, Rue de Nimy 46\, 7000 Mons
+DESCRIPTION:Jam ouverte aux machines\, synthés et beats : électro\, synthwave\, ambient\, techno\, house ou expérimentations. Seule l’amplification est fournie\, chacun apporte son matériel. Avec les Jeunesses Musicales de Mons-Borinage.\nPrix : Gratuit\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jam en Folie — Jam Électro à la P’tite Maison Folie demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jam en Folie — Jam Électro à la P’tite Maison Folie dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
