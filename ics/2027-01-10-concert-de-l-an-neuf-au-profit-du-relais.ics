@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-concert-de-l-an-neuf-au-profit-du-relais@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20270110T150000Z
+DTEND:20270110T180000Z
+SUMMARY:Concert de l’An neuf — au profit du Relais pour la Vie
+LOCATION:Centre culturel de Dour\, Rue du Marché 1\, 7370 Dour
+DESCRIPTION:Concert caritatif au profit du Relais pour la Vie de Dour. Préventes à la bibliothèque de Dour (centre Athéna\, rue E. Stiévenart 14\, tél. 065 76 18 45).\nPrix : 12 € en prévente · 15 € le jour même\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concert de l’An neuf — au profit du Relais pour la Vie demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concert de l’An neuf — au profit du Relais pour la Vie dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

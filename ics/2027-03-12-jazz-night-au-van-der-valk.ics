@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-12-jazz-night-au-van-der-valk@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20270312T180000Z
+DTEND:20270312T210000Z
+SUMMARY:Jazz Night au Van der Valk
+LOCATION:Restaurant Quai5 — Van der Valk\, Avenue Melina Mercouri 7\, 7000 Mons
+DESCRIPTION:Paolo au piano et un invité surprise\, buffet à volonté avec live cooking et coupe de bulles offerte à l’arrivée.\nPrix : 40 € par adulte (hors boissons) · -50 % pour les 3–12 ans\nhttps://sevn.ly/xby2yQDM\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jazz Night au Van der Valk demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jazz Night au Van der Valk dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

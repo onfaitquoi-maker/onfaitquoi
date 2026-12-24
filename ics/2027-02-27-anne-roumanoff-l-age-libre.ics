@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-anne-roumanoff-l-age-libre@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20270227T190000Z
+DTEND:20270227T220000Z
+SUMMARY:Anne Roumanoff — « L’Âge libre »
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Coach québécoise\, cheffe d’entreprise cynique\, bouchère influenceuse ou octogénaire en roue libre : Anne Roumanoff passe l’actualité et les nouveaux codes au crible de son humour.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/anne-roumanoff-tickets/2066763248\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anne Roumanoff — « L’Âge libre » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anne Roumanoff — « L’Âge libre » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

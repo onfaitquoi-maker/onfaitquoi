@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-le-traditionnel-apero-de-noel-a-la-guing@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20261224T100000Z
+DTEND:20261224T130000Z
+SUMMARY:Le traditionnel apéro de Noël à La Guinguette
+LOCATION:La Guinguette Montoise\, Avenue d’Hyon 69\, 7000 Mons
+DESCRIPTION:Avant le réveillon\, La Guinguette Montoise sert huîtres\, foie gras et coupes de champagne\, avec un DJ pour l’ambiance.\nPrix : Entrée gratuite · huîtres\, foie gras et champagne à la carte\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le traditionnel apéro de Noël à La Guinguette demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le traditionnel apéro de Noël à La Guinguette dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

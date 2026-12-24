@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27-noel-au-grand-hornu-atelier-un-bijou-pou@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20261227T140000Z
+DTEND:20261227T170000Z
+SUMMARY:Noël au Grand-Hornu — atelier « Un bijou pour le sapin »
+LOCATION:MACS — Grand-Hornu\, Rue Sainte-Louise 82\, 7301 Hornu
+DESCRIPTION:Initiation au métal repoussé : transformer une feuille de métal en suspension pour le sapin\, pleine de relief.\nPrix : Gratuit avec le billet d’entrée du musée · dès 6 ans · sur réservation\nhttps://www.billetweb.fr/macs-un-bijou-pour-le-sapin\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Noël au Grand-Hornu — atelier « Un bijou pour le sapin » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Noël au Grand-Hornu — atelier « Un bijou pour le sapin » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

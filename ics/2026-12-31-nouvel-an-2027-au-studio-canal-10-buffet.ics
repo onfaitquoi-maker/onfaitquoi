@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-nouvel-an-2027-au-studio-canal-10-buffet@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Nouvel An 2027 au Studio Canal 10 — buffet et coupe à minuit
+LOCATION:Studio Canal 10\, Quai Beuten 10\, 7334 Hautrage (Saint-Ghislain)
+DESCRIPTION:Réveillon au bord du canal à Hautrage : buffet froid (demi-homard\, gambas\, saumon\, charcuteries) et chaud (volaille\, porcelet\, lasagne)\, fromages et desserts\, coupe de champagne à minuit.\nPrix : Tarif sur la billetterie Weezevent\nhttps://my.weezevent.com/nouvel-an-2027-studio-canal-10\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An 2027 au Studio Canal 10 — buffet et coupe à minuit demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An 2027 au Studio Canal 10 — buffet et coupe à minuit dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

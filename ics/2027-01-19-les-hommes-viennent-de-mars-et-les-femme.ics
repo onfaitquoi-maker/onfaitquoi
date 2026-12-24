@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-les-hommes-viennent-de-mars-et-les-femme@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20270119T190000Z
+DTEND:20270119T220000Z
+SUMMARY:Les hommes viennent de Mars et les femmes de Vénus — mise à jour 2.0
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Le spectacle culte sur la vie de couple\, vu par trois millions de spectateurs\, revient remis au goût du jour : drôle\, léger et sans mettre personne dans une case.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/les-hommes-viennent-de-mars-et-les-femmes-de-venus-mise-a-jour-20-tickets/113981989\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les hommes viennent de Mars et les femmes de Vénus — mise à jour 2.0 demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les hommes viennent de Mars et les femmes de Vénus — mise à jour 2.0 dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

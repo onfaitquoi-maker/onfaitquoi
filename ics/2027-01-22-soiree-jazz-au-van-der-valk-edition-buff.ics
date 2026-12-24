@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-soiree-jazz-au-van-der-valk-edition-buff@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20270122T180000Z
+DTEND:20270122T210000Z
+SUMMARY:Soirée jazz au Van der Valk — édition buffet savoyard
+LOCATION:Restaurant Quai5 — Van der Valk\, Avenue Melina Mercouri 7\, 7000 Mons
+DESCRIPTION:Jazz live au Quai5 autour d’un buffet savoyard (raclette\, charcuteries\, plats chauds et desserts)\, coupe de bulles offerte à l’arrivée.\nPrix : Tarif sur la page de réservation\nhttps://sevn.ly/xNaieeFl\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée jazz au Van der Valk — édition buffet savoyard demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée jazz au Van der Valk — édition buffet savoyard dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

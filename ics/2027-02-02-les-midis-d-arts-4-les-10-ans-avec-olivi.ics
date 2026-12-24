@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-les-midis-d-arts-4-les-10-ans-avec-olivi@onfaitquoi.be
+DTSTAMP:20261224T003457Z
+DTSTART:20270202T111500Z
+DTEND:20270202T141500Z
+SUMMARY:Les Midis d’ARTS² #4 — les 10 ans avec Olivier Douyez
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Pour les 10 ans des Midis d’ARTS²\, l’accordéoniste Olivier Douyez et le pianiste Pierre Liémans\, qui avaient ouvert la toute première saison\, reviennent à Arsonic.\nPrix : 5 € sandwich inclus\nhttps://surmars.be/agenda/2027-02/musique/les-10-ans-des-midis-darts2\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Midis d’ARTS² #4 — les 10 ans avec Olivier Douyez demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Midis d’ARTS² #4 — les 10 ans avec Olivier Douyez dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
