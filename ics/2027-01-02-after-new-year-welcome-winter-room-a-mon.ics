@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-after-new-year-welcome-winter-room-a-mon@onfaitquoi.be
+DTSTAMP:20261225T183038Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:After New Year — Welcome × Winter Room à Mons Expo
+LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
+DESCRIPTION:« Mons\, the party is not over » : le samedi 2 janvier\, Welcome et la Winter Room organisent l’After New Year à Lotto Mons Expo. Parfum : lendemain de fête. Horaire et prix à confirmer sur leurs réseaux.\nPrix : Infos sur Instagram\nhttps://www.instagram.com/welcome2the6_/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After New Year — Welcome × Winter Room à Mons Expo
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
