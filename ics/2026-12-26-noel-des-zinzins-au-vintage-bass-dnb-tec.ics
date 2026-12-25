@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-26-noel-des-zinzins-au-vintage-bass-dnb-tec@onfaitquoi.be
-DTSTAMP:20261225T155808Z
+DTSTAMP:20261225T160043Z
 DTSTART:20261226T210000Z
 DTEND:20261227T023000Z
 SUMMARY:Noël des ZinZins au Vintage — Bass / DnB / Techno
 LOCATION:Vintage\, Marché aux Herbes 26\, 7000 Mons
-DESCRIPTION:Changement de lieu : le Collectif ZinZin fête Noël au Vintage (Marché aux Herbes 26)\, et non plus au Mood Bar. Soirée bass\, drum and bass et techno avec Di Gelato\, Fennek\, Skinny P et Slimprod aux platines.\nPrix : Entrée gratuite\nhttps://www.instagram.com/collectifzinzin/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le Collectif ZinZin fête Noël au Vintage (Marché aux Herbes 26). Soirée bass\, drum and bass et techno avec Di Gelato\, Fennek\, Skinny P et Slimprod aux platines.\nPrix : Entrée gratuite\nhttps://www.instagram.com/collectifzinzin/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Noël des ZinZins au Vintage — Bass / DnB / Techno demain
