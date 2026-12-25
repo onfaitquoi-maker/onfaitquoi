@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-25-christmas-fever-a-l-arnvk-dj-jake@onfaitquoi.be
+DTSTAMP:20261225T155808Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:Christmas Fever à l’ARNVK — DJ Jake
+LOCATION:ARNVK\, Marché aux Herbes 25\, 7000 Mons
+DESCRIPTION:Vendredi 25 décembre\, soirée Christmas Fever à l’ARNVK (Marché aux Herbes 25) avec DJ Jake. Ouverture dès 18h\, bouteille à 50 € de 20h à 23h. Entrée gratuite.\nPrix : Entrée gratuite · bouteille à 50 € de 20h à 23h\nhttps://www.instagram.com/arnvkmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas Fever à l’ARNVK — DJ Jake demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas Fever à l’ARNVK — DJ Jake dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
