@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-connect-nous-conference-sur-la-fracture-@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270204T170000Z
+DTEND:20270204T203000Z
+SUMMARY:Connect & Nous — conférence sur la fracture numérique
+LOCATION:UMONS — Auditoire Van Gogh (Plaine de Nimy)\, Avenue du Champ de Mars\, 7000 Mons
+DESCRIPTION:Conférence de l’Agence 3MC (HEPH Condorcet) en soutien à l’action « Ensemble\, tous connectés » de la Croix-Rouge : comprendre la fracture numérique\, témoignages de personnes concernées et acteurs de terrain montois\, puis networking. Surtout pour les professionnels et futurs professionnels de l’accompagnement social.\nPrix : Gratuit · inscription sur Eventbrite\nhttps://www.eventbrite.com/e/conference-connect-nous-le-numerique-sans-barriere-tickets-2004439028091\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Connect & Nous — conférence sur la fracture numérique demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Connect & Nous — conférence sur la fracture numérique dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

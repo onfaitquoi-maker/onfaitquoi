@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-francois-pirette-six-seven@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270117T193000Z
+DTEND:20270117T223000Z
+SUMMARY:François Pirette — Six/Seven
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Nouveau spectacle de François Pirette\, qui braque cette fois son humour sur la génération Z après plus de quarante ans de scène. Déconseillé aux moins de 8 ans.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/francois-pirette--six-seven-tickets/119969796\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:François Pirette — Six/Seven demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:François Pirette — Six/Seven dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

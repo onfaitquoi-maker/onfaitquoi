@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-ladies-night-imagix-mamma-mia@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270113T180000Z
+DTEND:20270113T220000Z
+SUMMARY:Ladies Night Imagix — Mamma Mia !
+LOCATION:Imagix Mons\, Boulevard André Delvaux 1\, 7000 Mons
+DESCRIPTION:Première Ladies Night de 2027 à l’Imagix : soirée entre copines autour de Mamma Mia ! et des tubes d’ABBA. Tenue disco bienvenue. Accueil dès 19h\, introduction et concours partenaires à 20h\, puis projection du film.\nPrix : Payant · tarif sur la billetterie\nhttps://tickets.imagix.be/movie/7916/mamma-mia-fr/special/4\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ladies Night Imagix — Mamma Mia ! demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ladies Night Imagix — Mamma Mia ! dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

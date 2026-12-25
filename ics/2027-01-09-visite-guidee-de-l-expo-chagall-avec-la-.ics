@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-visite-guidee-de-l-expo-chagall-avec-la-@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270109T140000Z
+DTEND:20270109T170000Z
+SUMMARY:Visite guidée de l’expo Chagall avec la Maison de la Laïcité de Mons
+LOCATION:CAP — Musée des Beaux-Arts de Mons\, Rue Neuve 8\, 7000 Mons
+DESCRIPTION:Visite guidée de l’exposition « Marc Chagall. Matières »\, consacrée aux techniques artisanales explorées par le peintre (tapisserie\, céramique\, vitrail\, sculpture). Après la visite\, verre de l’amitié à deux pas du musée\, où la Maison de la Laïcité de Mons présente son programme 2027. Inscription par mail ou par SMS au 0475 61 62 01 après le virement.\nPrix : 15 € · paiement par virement à l’inscription\nmailto:lorelineh@yahoo.fr\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Visite guidée de l’expo Chagall avec la Maison de la Laïcité de Mons demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Visite guidée de l’expo Chagall avec la Maison de la Laïcité de Mons dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

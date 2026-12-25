@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-journee-chagall-et-hotel-de-ville-avec-l@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270121T093000Z
+DTEND:20270121T150000Z
+SUMMARY:Journée Chagall et Hôtel de Ville avec la Maison de la Laïcité de Frameries
+LOCATION:CAP — Musée des Beaux-Arts de Mons\, puis Hôtel de Ville\, Rue Neuve 8\, 7000 Mons
+DESCRIPTION:Journée culturelle organisée par la Maison de la Laïcité de Frameries : le matin\, visite guidée de l’exposition Marc Chagall \; repas régional (entrée\, plat\, dessert\, au choix lors de l’inscription) \; l’après-midi\, visite libre de l’Hôtel de Ville de Mons avec audioguide.\nPrix : 51 € (membres en ordre de cotisation) · 55 € · repas et boissons compris\nhttps://forms.gle/xDkYVwp67yqx1iiK9\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Journée Chagall et Hôtel de Ville avec la Maison de la Laïcité de Frameries demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Journée Chagall et Hôtel de Ville avec la Maison de la Laïcité de Frameries dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

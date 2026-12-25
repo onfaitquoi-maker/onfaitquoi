@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-atelier-d-ecriture-a-la-bibliotheque-de-@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270116T090000Z
+DTEND:20270116T110000Z
+SUMMARY:Atelier d’écriture à la bibliothèque de Boussu
+LOCATION:Bibliothèque communale de Boussu\, Rue Léon Figue 19\, 7300 Boussu
+DESCRIPTION:Atelier d’écriture mensuel animé par Nicole Nisol : jouer avec les mots\, laisser parler son imagination et partager ses textes dans une ambiance conviviale\, que l’on débute ou que l’on écrive déjà. Inscription au 065 78 39 47 ou par mail.\nPrix : Gratuit · inscription indispensable\nmailto:bibliotheque@boussu.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier d’écriture à la bibliothèque de Boussu demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier d’écriture à la bibliothèque de Boussu dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

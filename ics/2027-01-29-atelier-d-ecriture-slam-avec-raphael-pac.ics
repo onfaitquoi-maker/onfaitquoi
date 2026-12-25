@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-atelier-d-ecriture-slam-avec-raphael-pac@onfaitquoi.be
+DTSTAMP:20261225T010850Z
+DTSTART:20270129T163000Z
+DTEND:20270129T193000Z
+SUMMARY:Atelier d’écriture slam avec Raphaël Pace
+LOCATION:Maison de la Laïcité de Frameries\, Rue de la Libération 152\, 7080 La Bouverie (Frameries)
+DESCRIPTION:Nouvel atelier d’écriture de la Maison de la Laïcité de Frameries\, animé par Raphaël Pace\, jeune slameur de la région : un moment pour soi et une autre façon de s’exprimer.\nPrix : Prix non communiqué · inscriptions ouvertes\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier d’écriture slam avec Raphaël Pace demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier d’écriture slam avec Raphaël Pace dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
