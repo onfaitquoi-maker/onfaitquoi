@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-tu-aimes-tellement-la-vie-benoit-poelvoo@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270127T190000Z
+DTEND:20270127T220000Z
+SUMMARY:Tu aimes tellement la vie — Benoît Poelvoorde et Bérénice Bourgueil
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Date supplémentaire. Pièce belge à deux personnages\, écrite et jouée par Benoît Poelvoorde et Bérénice Bourgueil\, mise en scène par Virginie Hocq : une comédie tendre sur la vie à deux\, l’attachement et le désordre des sentiments.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/tu-aimes-tellement-la-vie-tickets/511936534\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tu aimes tellement la vie — Benoît Poelvoorde et Bérénice Bourgueil demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tu aimes tellement la vie — Benoît Poelvoorde et Bérénice Bourgueil dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

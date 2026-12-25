@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-foire-du-disque-de-mons@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270314T100000Z
+DTEND:20270314T170000Z
+SUMMARY:Foire du disque de Mons
+LOCATION:Palais des Congrès (MICX)\, Avenue Melina Mercouri 9\, 7000 Mons
+DESCRIPTION:Une cinquantaine d’exposants venus de toute l’Europe : surtout des vinyles\, mais aussi des CD\, du rock au hip-hop en passant par la soul\, le métal et la chanson française\, pour tous les budgets. Organisé par Be POP Mons.\nPrix : 5 € · gratuit pour les moins de 12 ans\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Foire du disque de Mons demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Foire du disque de Mons dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

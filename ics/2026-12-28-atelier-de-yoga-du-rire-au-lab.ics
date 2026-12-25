@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28-atelier-de-yoga-du-rire-au-lab@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20261228T170000Z
+DTEND:20261228T183000Z
+SUMMARY:Atelier de Yoga du rire au LAB
+LOCATION:LAB — Local Autogéré du Borinage\, Rue Marguerite Bervoets 10\, 7000 Mons
+DESCRIPTION:Atelier festif de Yoga du rire proposé par Tranche de rire pour finir l’année : jeux\, bonne humeur et rires partagés\, à vivre en famille ou entre proches. Aucune expérience nécessaire.\nPrix : Prix non communiqué · réservation au 0472 79 90 75\ntel:+32472799075\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier de Yoga du rire au LAB demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atelier de Yoga du rire au LAB dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

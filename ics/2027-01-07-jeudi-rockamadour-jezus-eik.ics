@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-jeudi-rockamadour-jezus-eik@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270107T180000Z
+DTEND:20270107T220000Z
+SUMMARY:Jeudi Rockamadour — Jezus Eik
+LOCATION:Brasserie du Borinage\, Rue François Dorzée 99\, 7300 Boussu
+DESCRIPTION:Soirée rock à la Brasserie du Borinage\, carte blanche à Fabrice « Boods » pour la scène alternative locale. Au programme : Jezus Eik\, power trio montois entre grunge et rock alternatif des années 90.\nPrix : Prix libre (urne reversée au groupe) · cruche de pils 10 €\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeudi Rockamadour — Jezus Eik demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeudi Rockamadour — Jezus Eik dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

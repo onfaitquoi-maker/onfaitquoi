@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-electrique-visite-guidee-pour-enfants-au@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270214T130000Z
+DTEND:20270214T143000Z
+SUMMARY:Électrique ! — visite guidée pour enfants au MUMONS
+LOCATION:MUMONS\, Place du Parc 24\, 7000 Mons
+DESCRIPTION:Visite guidée de l’exposition « Électrique ! » pensée pour les 7–12 ans accompagnés : découvrir\, manipuler\, jouer et s’émerveiller autour de l’électricité.\nPrix : 4\,50 € par enfant (7–12 ans) · accompagnants gratuits (2 max.)\nhttps://www.billetweb.fr/lectrique-visite-guidee-enfants1\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Électrique ! — visite guidée pour enfants au MUMONS demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Électrique ! — visite guidée pour enfants au MUMONS dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

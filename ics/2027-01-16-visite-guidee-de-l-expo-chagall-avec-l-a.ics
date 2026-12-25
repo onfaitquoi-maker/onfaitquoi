@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-visite-guidee-de-l-expo-chagall-avec-l-a@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270116T101000Z
+DTEND:20270116T131000Z
+SUMMARY:Visite guidée de l’expo Chagall avec l’ASBL Pourquoi pas toi
+LOCATION:CAP — Musée des Beaux-Arts de Mons\, Rue Neuve 8\, 7000 Mons
+DESCRIPTION:Visite guidée de l’exposition « Marc Chagall. Matières »\, qui montre comment le peintre a travaillé avec les artisans (tapisserie\, céramique\, vitrail\, pierre). Possibilité de prendre un verre ensuite au siège de l’ASBL. Places limitées.\nPrix : 20 € · 25 € avec verre et en-cas ensuite (rue d’Havré 114) · paiement par virement\nmailto:marie-laurence@asblpourquoipastoi.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Visite guidée de l’expo Chagall avec l’ASBL Pourquoi pas toi demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Visite guidée de l’expo Chagall avec l’ASBL Pourquoi pas toi dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-chagall-matieres-a-lire-et-a-ra-conter-s@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270121T173000Z
+DTEND:20270121T191500Z
+SUMMARY:« Chagall. Matières… à lire et à (ra)conter » — soirée littéraire
+LOCATION:CAP — Musée des Beaux-Arts de Mons (entrée à gauche du bâtiment si la principale est fermée)\, Rue Neuve 8\, 7000 Mons
+DESCRIPTION:Deuxième soirée de lectures des Amis des Musées autour de l’expo Chagall\, animée par Patricia Beudin : textes d’auteurs amis de l’artiste\, hommages et écrits de Chagall lui-même\, à lire\, dire et chanter. Pour adultes et jeunes adultes.\nPrix : 6 € en liquide · gratuit pour les Amis des Musées de Mons\nmailto:delphine.dupont@ville.mons.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:« Chagall. Matières… à lire et à (ra)conter » — soirée littéraire demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:« Chagall. Matières… à lire et à (ra)conter » — soirée littéraire dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

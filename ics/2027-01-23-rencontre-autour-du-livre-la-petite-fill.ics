@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-rencontre-autour-du-livre-la-petite-fill@onfaitquoi.be
+DTSTAMP:20261225T183916Z
+DTSTART:20270123T130000Z
+DTEND:20270123T150000Z
+SUMMARY:Rencontre autour du livre « La petite fille aux fils rouges »
+LOCATION:Rhiz(H)ome 2\, Rue de la Petite Guirlande 13\, 7000 Mons
+DESCRIPTION:Esther Debosque-Stevens présente son conte autobiographique sur l’enfance\, le silence et la reconstruction : naissance du projet\, maquette originale\, gravures et techniques plastiques utilisées.\nPrix : Prix non communiqué\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rencontre autour du livre « La petite fille aux fils rouges » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rencontre autour du livre « La petite fille aux fils rouges » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
