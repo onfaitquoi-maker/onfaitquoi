@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-31-nouvel-an-au-friendly-bar-mama-party-by-@onfaitquoi.be
-DTSTAMP:20261221T074913Z
+DTSTAMP:20261225T231256Z
 DTSTART:20261231T210000Z
-DTEND:20270101T030000Z
+DTEND:20270101T050000Z
 SUMMARY:Nouvel An au Friendly Bar — Mama Party by Marisa avec DJ Ashlyi 🌈
 LOCATION:The Friendly Bar\, Rue de la Coupe 24\, 7000 Mons
-DESCRIPTION:Le Friendly Bar est ouvert le 31 décembre : soirée de Nouvel An « Mama Party » by Marisa\, avec DJ Ashlyi aux platines\, de 22h à 4h.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lebarfriendly/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Le Friendly Bar est ouvert le 31 décembre : soirée de Nouvel An « Mama Party » by Marisa\, avec DJ Ashlyi aux platines\, de 22h à 6h.\nPrix : Entrée gratuite\nhttps://www.instagram.com/lebarfriendly/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Nouvel An au Friendly Bar — Mama Party by Marisa avec DJ Ashlyi 🌈 demain
