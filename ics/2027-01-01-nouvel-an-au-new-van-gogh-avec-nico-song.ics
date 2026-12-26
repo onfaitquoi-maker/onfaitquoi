@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01-nouvel-an-au-new-van-gogh-avec-nico-song@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270101T110000Z
+DTEND:20270101T220000Z
+SUMMARY:Nouvel An au New Van Gogh avec Nico Song
+LOCATION:Le New Van Gogh\, Rue Neuve 91\, 7300 Boussu
+DESCRIPTION:Le restaurant boussutois ouvre le 1er janvier midi et soir pour commencer 2027 autour d’une table : choucroute maison au menu (ou la carte)\, accompagnée en musique par le chanteur Nico Song. Parking privé.\nPrix : Prix non communiqué · choucroute du Nouvel An\, carte ou suggestions · réservation vivement conseillée\ntel:+3265950162\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An au New Van Gogh avec Nico Song demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An au New Van Gogh avec Nico Song dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

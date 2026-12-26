@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-scene-slam-centre-culturel-de-frameries@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270211T190000Z
+DTEND:20270211T220000Z
+SUMMARY:Scène slam — Centre culturel de Frameries
+LOCATION:Centre culturel de Frameries\, Rue des Alliés 41\, 7080 Frameries
+DESCRIPTION:Scène slam ouverte à toutes et tous\, organisée par Mars et l’ASBL enV.I.E.S. : chacun dispose de trois minutes pour dire son texte\, dans une ambiance d’écoute et de bienveillance. Atelier d’écriture gratuit de 18h à 19h pour préparer son texte (réservation souhaitée au 065 39 59 39 ou public@surmars.be)\, inscription des slameurs à 19h30.\nPrix : Gratuit\, sans réservation\nhttps://surmars.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scène slam — Centre culturel de Frameries demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scène slam — Centre culturel de Frameries dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

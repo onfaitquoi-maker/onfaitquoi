@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-pre-lancement-hellbreak-tcg-chez-magicfr@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270116T100000Z
+DTEND:20270116T130000Z
+SUMMARY:Pré-lancement Hellbreak TCG chez MagicFranco
+LOCATION:MagicFranco Jemappes\, Avenue Maréchal Foch 934\, 7012 Jemappes (Mons)
+DESCRIPTION:Découverte en avant-première de Hellbreak\, le nouveau jeu de cartes à collectionner qui réunit les figures de l’horreur (Dracula\, Les Dents de la mer…). Un animateur Asmodee explique les règles\, les decks de démo sont fournis\, et chaque participant repart avec des goodies du lancement (dans la limite des stocks).\nPrix : Gratuit · inscription conseillée au magasin\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pré-lancement Hellbreak TCG chez MagicFranco demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pré-lancement Hellbreak TCG chez MagicFranco dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

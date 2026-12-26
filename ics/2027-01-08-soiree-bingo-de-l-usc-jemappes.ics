@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-soiree-bingo-de-l-usc-jemappes@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270108T173000Z
+DTEND:20270108T213000Z
+SUMMARY:Soirée bingo de l’USC Jemappes
+LOCATION:Buvette du club\, Rue des Préelles\, 7012 Jemappes (Mons)
+DESCRIPTION:Le club de foot de Jemappes organise un bingo à la buvette : trois tirages\, neuf lots et une surprise à gagner\, animation musicale. Ouvert aux supporters\, familles et amis \; places limitées.\nPrix : 15 € (3 grilles\, apéro et part de pizza) · grille supplémentaire : 3 € · réservation obligatoire\, le paiement valide la place\ntel:+32498456902\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée bingo de l’USC Jemappes demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée bingo de l’USC Jemappes dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

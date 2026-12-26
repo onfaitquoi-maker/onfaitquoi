@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-18-scene-slam-theatre-le-manege@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270318T190000Z
+DTEND:20270318T220000Z
+SUMMARY:Scène slam — Théâtre le Manège
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Scène slam ouverte à toutes et tous\, organisée par Mars et l’ASBL enV.I.E.S. : chacun dispose de trois minutes pour dire son texte\, dans une ambiance d’écoute et de bienveillance. Atelier d’écriture gratuit de 18h à 19h pour préparer son texte (réservation souhaitée au 065 39 59 39 ou public@surmars.be)\, inscription des slameurs à 19h30.\nPrix : Gratuit\, sans réservation\nhttps://surmars.be/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scène slam — Théâtre le Manège demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scène slam — Théâtre le Manège dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27-dimanche-de-la-figurine-chez-hasard-ludi@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20261227T090000Z
+DTEND:20261227T170000Z
+SUMMARY:Dimanche de la figurine chez Hasard Ludique
+LOCATION:Hasard Ludique Mons\, Grand’Rue 12\, 7000 Mons
+DESCRIPTION:Journée consacrée aux jeux de figurines au magasin : on vient jouer ses armées sur les tables\, peindre ou simplement regarder. Débutants comme joueurs aguerris sont les bienvenus \; les parties s’organisent aussi sur le Discord du magasin.\nPrix : Accès libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dimanche de la figurine chez Hasard Ludique demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dimanche de la figurine chez Hasard Ludique dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

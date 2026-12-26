@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-yennayer-2977-fete-du-nouvel-an-amazigh@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270116T173000Z
+DTEND:20270116T203000Z
+SUMMARY:Yennayer 2977 — fête du Nouvel An amazigh
+LOCATION:Salle polyvalente du parc de Baudour\, Parc communal\, rue du Parc\, 7331 Baudour (Saint-Ghislain)
+DESCRIPTION:La Fraternité algérienne de Mons en Belgique fête le Nouvel An berbère : stands culturels et artisanaux\, ateliers et animations pour les enfants\, soirée dansante avec DJ Hadri et menu traditionnel (trida au poulet et douceurs). Réservation par téléphone ou WhatsApp au 0497 74 02 71 ou 0470 86 35 87.\nPrix : Adultes 25 € · enfants de moins de 10 ans 10 € · gratuit pour les moins de 5 ans (repas compris) · réservation obligatoire avant le 5/01\ntel:+32497740271\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yennayer 2977 — fête du Nouvel An amazigh demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yennayer 2977 — fête du Nouvel An amazigh dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

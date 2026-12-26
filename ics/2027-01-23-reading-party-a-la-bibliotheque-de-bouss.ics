@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-reading-party-a-la-bibliotheque-de-bouss@onfaitquoi.be
+DTSTAMP:20261226T222837Z
+DTSTART:20270123T090000Z
+DTEND:20270123T120000Z
+SUMMARY:Reading party à la bibliothèque de Boussu
+LOCATION:Bibliothèque communale de Boussu\, Rue Léon Figue 19\, 7300 Boussu
+DESCRIPTION:Première reading party de la bibliothèque : une matinée pour lire ensemble\, chacun dans son livre (le sien ou un emprunté sur place)\, téléphone en mode avion. Pas de programme imposé \; ceux qui le souhaitent peuvent échanger sur leurs lectures. Tout public\, seul\, entre amis ou en famille.\nPrix : Entrée libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reading party à la bibliothèque de Boussu demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reading party à la bibliothèque de Boussu dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
