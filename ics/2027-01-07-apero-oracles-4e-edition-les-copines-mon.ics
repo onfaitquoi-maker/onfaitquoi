@@ -5,16 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-07-apero-oracles-4e-edition-les-copines-mon@onfaitquoi.be
-DTSTAMP:20261221T074913Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTAMP:20261226T055056Z
+DTSTART:20270107T173000Z
+DTEND:20270107T200000Z
 SUMMARY:Apéro Oracles — 4e édition (Les Copines Montoises)
-LOCATION:Mons — lieu à confirmer\, Mons — lieu de départ à confirmer
-DESCRIPTION:Quatrième édition de l’Apéro Oracles organisé par Les Copines Montoises : activité\, apéro\, snack et guidance avec cartes de tarot et oracles. Tout est compris dans le prix. Lieu et heure à confirmer.\nPrix : 49 € tout compris\nhttps://www.instagram.com/lescopinesmontoises/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+LOCATION:Avenue Albert 1er 7\, Avenue Albert 1er 7\, 7022 Mons
+DESCRIPTION:Quatrième édition de l’Apéro Oracles organisé par Les Copines Montoises : initiation aux oracles (outils\, jeux de cartes et tirages à faire soi-même)\, initiation à la numérologie\, rituel de nouvelle et pleine lune pour poser ses intentions\, tirage individuel avec Aurore\, petits cadeaux pour tes intentions 2027\, apéro et snacks. Tout est compris dans le prix.\nPrix : 49 € tout compris\nhttps://www.billetweb.fr/apero-oracles\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Apéro Oracles — 4e édition (Les Copines Montoises)
-TRIGGER:-PT15H
+DESCRIPTION:Apéro Oracles — 4e édition (Les Copines Montoises) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro Oracles — 4e édition (Les Copines Montoises) dans 2 heures
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
