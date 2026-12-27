@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-la-derniere-2000-de-2026-au-the-play-mix@onfaitquoi.be
+DTSTAMP:20261227T004849Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:La dernière 2000’ de 2026 au The Play — mix by Jok-R
+LOCATION:The Play\, Place du Marché aux Herbes 24\, 7000 Mons
+DESCRIPTION:Dernière soirée avant la nouvelle année au The Play : retour dans les années 2000 avec les classiques et les hits qui ont marqué toute une génération\, mixés par Jok-R. Tenue correcte exigée.\nPrix : Entrée gratuite\nhttps://www.instagram.com/theplaymons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La dernière 2000’ de 2026 au The Play — mix by Jok-R
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

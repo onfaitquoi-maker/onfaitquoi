@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-le-2e-acte-la-retro-afterparty-du-nouvel@onfaitquoi.be
+DTSTAMP:20261227T004849Z
+DTSTART:20261231T000000Z
+DTEND:20261231T030000Z
+SUMMARY:Le 2e acte — La Retro\, afterparty du Nouvel An au Tivoli
+LOCATION:Salle Tivoli\, Place de Wasmuël 34\, 7390 Quaregnon
+DESCRIPTION:Après le réveillon Burlesk Capodanno\, le Tivoli ouvre au public dès 1h pour « Le 2e acte » (Mind of Italy Prod.) : DJs tous styles avec Mendi & Claudio Fernandez\, puis retro house afterparty dès 4h avec Giuliann Eivissa b2b Clafer et Igor Vicente b2b Sampay. Autre numéro : +33 7 66 27 03 51.\nPrix : 19 € en prévente · long drinks à 9 €\ntel:+32473322001\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le 2e acte — La Retro\, afterparty du Nouvel An au Tivoli demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le 2e acte — La Retro\, afterparty du Nouvel An au Tivoli dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
