@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-apero-des-fetes-au-martia@onfaitquoi.be
+DTSTAMP:20261227T224321Z
+DTSTART:20270107T160000Z
+DTEND:20270107T190000Z
+SUMMARY:Apéro des Fêtes au Martia
+LOCATION:Martia\, Place des Combattants 7\, 7330 Saint-Ghislain
+DESCRIPTION:Le Martia prolonge les fêtes avec un grand apéro : bar à bulles\, vins\, saumon\, foie gras\, bar à huîtres et ambiance musicale.\nPrix : Entrée libre\nhttps://www.instagram.com/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro des Fêtes au Martia demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro des Fêtes au Martia dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
