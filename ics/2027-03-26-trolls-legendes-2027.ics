@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-26-trolls-legendes-2027@onfaitquoi.be
+DTSTAMP:20261227T151705Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Trolls & Légendes 2027
+LOCATION:Lotto Mons Expo\, Avenue Thomas Edison 2\, 7000 Mons
+DESCRIPTION:Festival de fantasy pour connaisseurs comme pour les familles : nombreux concerts\, salon du livre et de la BD\, jeux et artisanat fantastique. Auteurs\, illustrateurs\, éditeurs\, acteurs et créateurs de jeux de rôle et de plateau\, dédicaces\, tournois de cartes\, expositions\, projections\, conférences\, magiciens et conteurs.\nPrix : Pass 1 jour\, 2 jours (sam+dim) ou 3 jours · gratuit pour les moins de 12 ans · prévente 1 du 12/12/2026 au 31/01/2027\, prévente 2 du 01/02 au 25/03\, plein tarif dès le 26/03 (montants sur la billetterie)\nhttps://trollsetlegendes.be/fr/billetterie/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trolls & Légendes 2027
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-fabien-olicard-albert-mentaliste@onfaitquoi.be
+DTSTAMP:20261227T151705Z
+DTSTART:20270321T170000Z
+DTEND:20270321T200000Z
+SUMMARY:Fabien Olicard — Albert (mentaliste)
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Dans Albert\, Fabien Olicard tire le fil de la vie d’Einstein : anecdotes\, démonstrations de mentalisme et prouesses de mémoire\, avec l’humour d’un stand-up rodé depuis 15 ans. Tout public.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/fabien-olicard-tickets/1261446227?language=fr-be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fabien Olicard — Albert (mentaliste) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fabien Olicard — Albert (mentaliste) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
