@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-before-new-year-black-gold-au-soho-avec-@onfaitquoi.be
+DTSTAMP:20261228T120809Z
+DTSTART:20261230T213000Z
+DTEND:20261231T003000Z
+SUMMARY:Before New Year — Black & Gold au Soho avec DJ Twelvy
+LOCATION:Soho\, Marché aux Herbes 20\, 7000 Mons
+DESCRIPTION:« La soirée pour ceux qui ne fêtent pas que le 31 » : Before New Year sur le thème Black & Gold au Soho\, avec DJ Twelvy aux platines. Entrée gratuite comme toujours.\nPrix : Entrée gratuite\nhttps://www.instagram.com/soho.mons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Before New Year — Black & Gold au Soho avec DJ Twelvy demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Before New Year — Black & Gold au Soho avec DJ Twelvy dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

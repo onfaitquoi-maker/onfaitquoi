@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-apero-de-la-saint-sylvestre-au-martia-mu@onfaitquoi.be
+DTSTAMP:20261228T120809Z
+DTSTART:20261231T110000Z
+DTEND:20261231T150000Z
+SUMMARY:Apéro de la Saint-Sylvestre au Martia — music by Enzo Postiga
+LOCATION:Martia\, Place des Combattants 7\, 7330 Saint-Ghislain
+DESCRIPTION:Le bar à dégustation Martia lance le réveillon dès midi avec un apéro de la Saint-Sylvestre\, en musique avec Enzo Postiga.\nPrix : Entrée libre\nhttps://www.instagram.com/martia_bar/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de la Saint-Sylvestre au Martia — music by Enzo Postiga demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apéro de la Saint-Sylvestre au Martia — music by Enzo Postiga dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
