@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-cyrano-de-bergerac-la-comedie-musicale@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270309T190000Z
+DTEND:20270309T220000Z
+SUMMARY:Cyrano de Bergerac — la comédie musicale
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:La pièce d’Edmond Rostand adaptée en comédie musicale\, chantée et dansée.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/cyrano-de-bergerac-la-comedie-musicale-tickets/959142879\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cyrano de Bergerac — la comédie musicale demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cyrano de Bergerac — la comédie musicale dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

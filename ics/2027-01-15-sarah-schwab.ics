@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15-sarah-schwab@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270115T190000Z
+DTEND:20270115T220000Z
+SUMMARY:Sarah Schwab
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Seule en scène de l’humoriste Sarah Schwab au Théâtre Royal de Mons.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/sarah-schwab-tickets/682675809\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sarah Schwab demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sarah Schwab dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

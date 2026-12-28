@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-25-tina-turner-by-mo-reen-this-is-tina@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270325T190000Z
+DTEND:20270325T220000Z
+SUMMARY:Tina Turner by Mo’Reen — « This is Tina »
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Spectacle hommage à Tina Turner porté par la chanteuse Mo’Reen et ses musiciens.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/tina-turner-by-moreen-this-is-tina-tickets/1621780941\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tina Turner by Mo’Reen — « This is Tina » demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tina Turner by Mo’Reen — « This is Tina » dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

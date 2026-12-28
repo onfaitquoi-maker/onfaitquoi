@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-jeff-panacloc@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270314T170000Z
+DTEND:20270314T200000Z
+SUMMARY:Jeff Panacloc
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Le ventriloque Jeff Panacloc et son singe Jean-Marc en spectacle au Théâtre Royal.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/jeff-panacloc-tickets/1445544081\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeff Panacloc demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jeff Panacloc dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-03-ultimissimo-la-framboise-frivole-le-best@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270203T190000Z
+DTEND:20270203T220000Z
+SUMMARY:Ultimissimo — La Framboise Frivole\, le best-of
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Le duo belge La Framboise Frivole revient avec un best-of de ses spectacles d’humour musical\, entre piano\, violoncelle et détournements de grands airs.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/ultimissimo-la-framboise-frivole-le-best-of--tickets/257775781\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimissimo — La Framboise Frivole\, le best-of demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimissimo — La Framboise Frivole\, le best-of dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

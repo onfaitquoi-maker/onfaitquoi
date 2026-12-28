@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-05-verino-rodeo@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270205T190000Z
+DTEND:20270205T220000Z
+SUMMARY:Verino — Rodéo
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Le stand-uppeur Verino présente « Rodéo »\, son nouveau spectacle.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/verino-rodeo-tickets/82756326\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Verino — Rodéo demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Verino — Rodéo dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-le-coup-de-pelle@onfaitquoi.be
+DTSTAMP:20261228T093102Z
+DTSTART:20270114T190000Z
+DTEND:20270114T220000Z
+SUMMARY:Le Coup de Pelle
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Comédie de boulevard de Michaël Dufour : dans un manoir de province\, une romancière d’horreur et un directeur d’hôtel en quête de publicité enchaînent quiproquos et situations absurdes.\nPrix : Tarif affiché sur la billetterie\nhttps://www.ticketmaster.be/event/le-coup-de-pelle-tickets/1308127894\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le Coup de Pelle demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le Coup de Pelle dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
