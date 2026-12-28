@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-25-orcw-hommage-aux-femmes-qui-font-notre-h@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270325T190000Z
+DTEND:20270325T220000Z
+SUMMARY:ORCW — Hommage aux femmes qui font notre histoire
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Sous la direction de Débora Waldman\, l’Orchestre Royal de Chambre de Wallonie joue Charlotte Sohy et Fanny Mendelssohn et rend hommage à sa fondatrice\, Lola Bobesco.\nPrix : 40 € · réduit et groupes (8+) 35 € · amis de l’ORCW 35 € · gratuit pour les -25 ans\nhttps://shop.infinitix.be/SURMARSBE_INF/S/21C83137-B591-73FD-CC71-FB23CBD66726/?d=4667CF25-1F2F-AE3B-33B6-AD2AFE4B4803\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Hommage aux femmes qui font notre histoire demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Hommage aux femmes qui font notre histoire dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

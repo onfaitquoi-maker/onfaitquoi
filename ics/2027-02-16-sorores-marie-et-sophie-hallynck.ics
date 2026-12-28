@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-sorores-marie-et-sophie-hallynck@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270216T190000Z
+DTEND:20270216T220000Z
+SUMMARY:Sorores — Marie et Sophie Hallynck
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Les sœurs Hallynck\, au violoncelle et à la harpe\, présentent leur album Sorores : prières et danses entre Orient et Occident\, avec deux créations.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/A016B229-12A8-5AF6-6FB8-C742A4D51D84/?d=0BD0EE18-8C87-F64E-9C17-4478EF6AAB5C\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sorores — Marie et Sophie Hallynck demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sorores — Marie et Sophie Hallynck dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

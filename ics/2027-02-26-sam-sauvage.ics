@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26-sam-sauvage@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270226T190000Z
+DTEND:20270226T220000Z
+SUMMARY:Sam Sauvage
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Révélation masculine des Victoires de la musique\, Sam Sauvage défend son premier album Mesdames\, Messieurs ! sur scène avec une énergie brute. Première partie : Antoine Hénaut.\nPrix : 30 € · réduit 25 € · abonnés et groupes 21 € · enfants -12 ans 10 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/7E2989F1-CF66-CF85-D520-523F5B8A4C7F/?d=64A0EAFE-0A31-C289-6ECB-16B0B1AA7956\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sam Sauvage demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sam Sauvage dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

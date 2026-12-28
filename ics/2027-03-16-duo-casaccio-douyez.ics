@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-16-duo-casaccio-douyez@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270316T190000Z
+DTEND:20270316T220000Z
+SUMMARY:Duo Casaccio Douyez
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Deux musiciens montois\, Flavien Casaccio (piano) et Loris Douyez (violon)\, font redécouvrir des œuvres rares du XXe siècle\, de Boris Tchaikovsky à Florent Schmitt.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/2F49307B-37BD-002A-07E7-7A3098AB703D/?d=87C346C0-9D87-8196-A5BC-D67E2F000383\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Duo Casaccio Douyez demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Duo Casaccio Douyez dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

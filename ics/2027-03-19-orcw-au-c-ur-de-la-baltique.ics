@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-19-orcw-au-c-ur-de-la-baltique@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270319T190000Z
+DTEND:20270319T220000Z
+SUMMARY:ORCW — Au cœur de la Baltique
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Pour la présidence lituanienne de l’Union européenne\, l’Orchestre Royal de Chambre de Wallonie joue Čiurlionis et des compositeurs lituaniens\, avec le pianiste Andrius Žlabys\, ainsi qu’un concerto de Bach.\nPrix : 40 € · réduit et groupes (8+) 35 € · amis de l’ORCW 35 € · gratuit pour les -25 ans\nhttps://shop.infinitix.be/SURMARSBE_INF/S/B82C6B7D-F628-63AB-E3B9-BC38F01E49BB/?d=6C500EF7-63E5-2CA5-6AF4-690D254F74EE\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Au cœur de la Baltique demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Au cœur de la Baltique dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

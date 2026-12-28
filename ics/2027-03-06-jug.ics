@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-jug@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270306T190000Z
+DTEND:20270306T220000Z
+SUMMARY:JUG
+LOCATION:La P’tite Maison Folie\, Rue de Nimy 46\, 7000 Mons
+DESCRIPTION:Julien Gugel\, guitariste passé par le blues et la pop (aux côtés de Cali ou Charlie Winston)\, chante ses propres chansons en français\, entre folk et blues. Tout public.\nPrix : Gratuit\, sur réservation (public@surmars.be)\nhttps://shop.infinitix.be/SURMARSBE_INF/S/52AD5DF7-324F-013E-DE1F-14B453DF476B/?d=1F9D18C5-54F5-470B-65B7-4F75AE4ED560\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JUG demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JUG dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

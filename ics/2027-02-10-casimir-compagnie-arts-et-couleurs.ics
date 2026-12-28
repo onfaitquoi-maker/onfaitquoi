@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-10-casimir-compagnie-arts-et-couleurs@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270210T130000Z
+DTEND:20270210T160000Z
+SUMMARY:Casimir — Compagnie Arts et couleurs
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Théâtre d’objets d’après les Contes d’hiver de Grégoire Solotareff : une famille bleue s’installe au village des Rouges\, puis disparaît. Un récit sur la différence\, l’exclusion et le racisme ordinaire. Dès 6 ans.\nPrix : Liste d’attente · 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 € · enfants -12 ans 3 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/D8C9CCA8-2124-9E27-97D0-C941D5F91456/?d=8577800F-5FBE-25A5-0ED5-7DD31675D0EA\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Casimir — Compagnie Arts et couleurs demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Casimir — Compagnie Arts et couleurs dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

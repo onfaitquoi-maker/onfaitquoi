@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-27-teddybear@onfaitquoi.be
-DTSTAMP:20261228T075533Z
+DTSTAMP:20261228T095419Z
 DTSTART:20270227T190000Z
 DTEND:20270227T220000Z
 SUMMARY:TeddyBear
 LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
-DESCRIPTION:Micro dans une main\, baguettes dans l’autre : le jeune Montois chante\, rappe et joue de la batterie\, entre chanson\, rap\, jazz et électro.\nPrix : Complet\nhttps://surmars.be/agenda/2027-02/musique/teddybear\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+DESCRIPTION:Micro dans une main\, baguettes dans l’autre : le jeune Montois chante\, rappe et joue de la batterie\, entre chanson\, rap\, jazz et électro.\nPrix : 25 € · complet (liste d’attente)\nhttps://surmars.be/agenda/2027-02/musique/teddybear\nAgenda : ON FAIT QUOI? @onfaitquoi.be
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:TeddyBear demain

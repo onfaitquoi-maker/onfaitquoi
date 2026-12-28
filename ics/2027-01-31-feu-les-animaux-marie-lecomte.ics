@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-feu-les-animaux-marie-lecomte@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270131T150000Z
+DTEND:20270131T180000Z
+SUMMARY:Feu les animaux — Marie Lecomte
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Concert-spectacle jeune public : Marie a trouvé un lapin mort et cherche avec ses amis musiciens comment lui dire au revoir. Une manière joyeuse et sensible de parler de la mort et du deuil aux enfants. Dès 6 ans.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 € · enfants -12 ans 3 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/65956B3D-7AA7-D2FD-6211-9C9EAD4EBE9F/?d=4BC96B86-0F63-AE67-55B7-2E569786E8E6\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Feu les animaux — Marie Lecomte demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Feu les animaux — Marie Lecomte dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

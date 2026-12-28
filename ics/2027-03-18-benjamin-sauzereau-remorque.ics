@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-18-benjamin-sauzereau-remorque@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270318T190000Z
+DTEND:20270318T220000Z
+SUMMARY:Benjamin Sauzereau — Remorque
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Le guitariste Benjamin Sauzereau présente en avant-première le troisième volet de Remorque\, un jazz de chambre avec violon\, violoncelle et clarinettes. Dans le cadre du Jazz Tour.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/D17CA4DF-92C3-D51C-8FE2-AF2434699FF4/?d=3078F98B-EBA7-A2A3-F1F0-E5F4C4C7713F\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Benjamin Sauzereau — Remorque demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Benjamin Sauzereau — Remorque dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

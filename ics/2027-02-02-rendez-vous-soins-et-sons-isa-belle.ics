@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-rendez-vous-soins-et-sons-isa-belle@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270202T170000Z
+DTEND:20270202T200000Z
+SUMMARY:Rendez-vous soins et sons — Isa*Belle
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Massage sonore avec bols tibétains et de cristal et gongs : Isa*Belle propose une expérience de relaxation par les vibrations. Pour adultes (dès 18 ans).\nPrix : Liste d’attente · 20 € · réduit 18 € · étudiants 15 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/AFE817FF-F73B-94FE-0CBF-2BAEF4463B29/?d=99E46B5D-6F5C-0724-D80B-FF69909FFADA\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rendez-vous soins et sons — Isa*Belle demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rendez-vous soins et sons — Isa*Belle dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

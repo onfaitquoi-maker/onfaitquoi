@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-28-orcw-trois-creations-belgo-wallonnes@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270128T190000Z
+DTEND:20270128T220000Z
+SUMMARY:ORCW — Trois créations belgo-wallonnes
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:L’Orchestre Royal de Chambre de Wallonie crée trois œuvres de compositeurs belges (Patrick Dheur\, David Achenberg\, Claude Ledoux)\, avec ses chefs de pupitre en solistes.\nPrix : 40 € · réduit et groupes (8+) 35 € · amis de l’ORCW 35 € · gratuit pour les -25 ans\nhttps://shop.infinitix.be/SURMARSBE_INF/S/E3BC52AF-1AE2-9DE0-3E3C-06F1F0A91613/?d=FBC21423-60BB-CE5A-1AE6-ADD3841437F0\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Trois créations belgo-wallonnes demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Trois créations belgo-wallonnes dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-11-beautiful-shadows-ahmed-ayed@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270311T190000Z
+DTEND:20270311T220000Z
+SUMMARY:Beautiful Shadows (ماحلى خيالك) — Ahmed Ayed
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Création de danse d’Ahmed Ayed : quatre interprètes et un musicien recomposent la mémoire des lieux de l’enfance après l’exil\, autour d’une terrasse de café imaginaire.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/F2052587-3800-AA62-B163-2668312AE01C/?d=2DE28171-A4E8-B7A3-A102-47A09485DF0C\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Beautiful Shadows (ماحلى خيالك) — Ahmed Ayed demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Beautiful Shadows (ماحلى خيالك) — Ahmed Ayed dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

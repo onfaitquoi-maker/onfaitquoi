@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-03-peixe-e-limao@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270203T190000Z
+DTEND:20270203T220000Z
+SUMMARY:Peixe e Limão
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Trio bruxellois (chant\, guitare\, violoncelle) qui mêle bossa nova\, flamenco et folk dans des chansons chaleureuses et mélancoliques\, autour de l’album SALTA!. En collaboration avec Muziekpublique.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/343BFD19-2A13-1071-ED20-18968F84E097/?d=704AD06D-D50E-4DE5-9DE3-969D6A98F436\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Peixe e Limão demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Peixe e Limão dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

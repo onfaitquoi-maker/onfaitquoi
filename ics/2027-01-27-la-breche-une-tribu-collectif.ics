@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-la-breche-une-tribu-collectif@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270127T170000Z
+DTEND:20270127T200000Z
+SUMMARY:La Brèche — Une tribu collectif
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Spectacle de marionnettes doux et brut : une petite fille marionnette refuse d’être rangée dans sa boîte et que l’histoire de sa grand-mère se termine. Une réflexion poétique sur la vie et la mort. Dès 12 ans. Apéro-table ronde gratuit à 19h30 sur le deuil.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 € · enfants -12 ans 3 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/9D7D5616-1200-FA72-21F5-8AC086E263B9/?d=FDAFC1DF-D60F-12DA-63AB-F2630A56BB66\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Brèche — Une tribu collectif demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Brèche — Une tribu collectif dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-larmes-compagnie-quelque-chose@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270314T150000Z
+DTEND:20270314T180000Z
+SUMMARY:Larmes — Compagnie Quelque chose
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Bob pleure pour un rien\, Odile n’y arrive plus : les deux amis partent dans la montagne à la recherche des larmes perdues\, dans un décor qui se déplie comme un livre pop-up. Dès 6 ans.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 € · enfants -12 ans 3 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/455134C0-98E3-A5AF-6577-DD7B1EE4679D/?d=BFD404D4-DC56-C7BB-8D50-65E259C1CB99\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Larmes — Compagnie Quelque chose demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Larmes — Compagnie Quelque chose dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

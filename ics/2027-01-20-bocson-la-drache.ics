@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-bocson-la-drache@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270120T190000Z
+DTEND:20270120T220000Z
+SUMMARY:Bocson — La Drache
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Création de danse contemporaine de la compagnie franco-belge La Drache : six danseuses relient le corps des femmes\, les territoires et les catastrophes climatiques\, en partant des inondations récentes dans le Nord. Dès 8 ans.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/2F239C30-5208-761F-5A1A-BBBECB748B36/?d=3BE855D0-2DCD-F5C7-3D64-4AACB5D24F51\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bocson — La Drache demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bocson — La Drache dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

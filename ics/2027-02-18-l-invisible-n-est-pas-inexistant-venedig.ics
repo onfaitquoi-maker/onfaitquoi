@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-l-invisible-n-est-pas-inexistant-venedig@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270218T190000Z
+DTEND:20270218T220000Z
+SUMMARY:L’Invisible n’est pas inexistant — Venedig Meer
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Fable pleine d’humour de Florence Minder : deux amis élèvent ensemble une fillette alors que l’un d’eux est gravement malade. Que transmettre face à la perte ? Dès 16 ans.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/5875DC05-3541-132C-B2DA-352246265FCD/?d=9D091C25-F69A-A8F9-A218-C6EDE9A8FAE0\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’Invisible n’est pas inexistant — Venedig Meer demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:L’Invisible n’est pas inexistant — Venedig Meer dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-greg-houben-trio-decroissant@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270119T190000Z
+DTEND:20270119T220000Z
+SUMMARY:Greg Houben Trio — Décroissant
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Trompette\, guitare et contrebasse : Greg Houben et son trio revisitent des chansons populaires (Dalida\, les Beatles\, Morricone) dans un jazz épuré. Dans le cadre du Jazz Tour des Lundis d’Hortense.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/D4E47EBF-C275-1BF8-6257-15F6BDD129E9/?d=E8056DA8-DA1F-0537-9380-2AC5355E0156\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Greg Houben Trio — Décroissant demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Greg Houben Trio — Décroissant dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

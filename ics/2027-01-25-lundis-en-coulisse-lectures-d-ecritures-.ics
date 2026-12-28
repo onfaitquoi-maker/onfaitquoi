@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-25-lundis-en-coulisse-lectures-d-ecritures-@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270125T183000Z
+DTEND:20270125T213000Z
+SUMMARY:Lundis en coulisse — lectures d’écritures contemporaines
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Soirée de lectures de textes écrits par les étudiants de Master et les jeunes diplômés du Domaine Théâtre d’ARTS²\, lus par des spectateurs volontaires et présentés par quatre « passeuses ».\nPrix : Gratuit\, sur réservation (leslundisencoulisse.be@gmail.com)\nmailto:leslundisencoulisse.be@gmail.com\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lundis en coulisse — lectures d’écritures contemporaines demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lundis en coulisse — lectures d’écritures contemporaines dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

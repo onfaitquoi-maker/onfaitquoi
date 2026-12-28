@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-26-musiques-nouvelles-schnittke-en-echos@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270126T190000Z
+DTEND:20270126T220000Z
+SUMMARY:Musiques Nouvelles — Schnittke en échos
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:L’orchestre à cordes de Musiques Nouvelles\, dirigé par Jean-Paul Dessy\, joue le Concerto pour piano et cordes de Schnittke avec Bernard Lemmens\, une œuvre de Yanov-Yanovski et deux créations mondiales.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/C76B4ED9-9E82-7423-25D6-7F426C2E6F78/?d=01B4211E-234F-53C9-3615-47EA963B7B49\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Musiques Nouvelles — Schnittke en échos demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Musiques Nouvelles — Schnittke en échos dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

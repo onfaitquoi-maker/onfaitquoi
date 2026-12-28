@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-orcw-le-cor-dans-toutes-ses-emotions@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270114T190000Z
+DTEND:20270114T220000Z
+SUMMARY:ORCW — Le cor dans toutes ses émotions
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Le corniste Felix Klieser rejoint l’Orchestre Royal de Chambre de Wallonie\, dirigé par Vahan Mardirossian\, pour des concertos de Haydn et de Mozart\, suivis de la symphonie « Trauer » de Haydn.\nPrix : 40 € · réduit et groupes (8+) 35 € · amis de l’ORCW 35 € · gratuit pour les -25 ans\nhttps://shop.infinitix.be/SURMARSBE_INF/S/8FD8FE6F-9DA2-9367-3A3C-75CDE6171D0A/?d=D62F5ADE-E248-C771-5551-7CEF9742DA81\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Le cor dans toutes ses émotions demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Le cor dans toutes ses émotions dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

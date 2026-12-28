@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-toutes-les-choses-geniales@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270113T170000Z
+DTEND:20270113T200000Z
+SUMMARY:Toutes les choses géniales
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Seule en scène\, Juliette Ban dresse avec le public la liste de tout ce qui rend la vie belle\, pour redonner le sourire à ceux qu’on aime. Adaptation du texte de Duncan Macmillan mise en scène par Selma Alaoui\, tendre et lumineuse. Dès 12 ans.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 € · enfants -12 ans 3 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/8FE16045-8A96-F1C1-A87D-96F3AAB6F4B3/?d=3B03385F-5982-976F-E425-EF1A32DF3CCF\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Toutes les choses géniales demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Toutes les choses géniales dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

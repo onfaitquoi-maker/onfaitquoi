@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-26-hamlet-christophe-sermet@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270326T180000Z
+DTEND:20270326T210000Z
+SUMMARY:Hamlet — Christophe Sermet
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:La tragédie de Shakespeare dans l’adaptation de Christophe Sermet\, Prix Maeterlinck de la Critique 2025 du meilleur spectacle\, avec une distribution de dix comédiens.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/B58B7F0C-F48E-498F-B204-4424469A99FB/?d=E030BA55-2216-6C47-2F5D-462EAD707D39\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hamlet — Christophe Sermet demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hamlet — Christophe Sermet dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

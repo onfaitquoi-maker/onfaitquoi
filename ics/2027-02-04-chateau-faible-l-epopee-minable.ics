@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-chateau-faible-l-epopee-minable@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270204T190000Z
+DTEND:20270204T220000Z
+SUMMARY:Château Faible (L’épopée minable)
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:Création burlesque et presque muette d’Amber Kemp et Antoine Minne : en 1234\, deux gardiens de château se distinguent par leur lâcheté quand la guerre éclate. Dès 14 ans.\nPrix : Liste d’attente\nhttps://shop.infinitix.be/SURMARSBE_INF/S/05E23F36-D69E-C307-BB03-0FAFC6D92415/?d=1AF0B883-7975-6135-841B-21722699D0FE\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Château Faible (L’épopée minable) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Château Faible (L’épopée minable) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

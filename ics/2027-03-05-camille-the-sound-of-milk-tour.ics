@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-05-camille-the-sound-of-milk-tour@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270305T190000Z
+DTEND:20270305T220000Z
+SUMMARY:Camille — The Sound of Milk Tour
+LOCATION:Théâtre le Manège\, Rue des Passages 1\, 7000 Mons
+DESCRIPTION:La chanteuse Camille (Le Fil\, Le Sac des filles)\, coautrice de la musique d’Emilia Pérez\, présente son nouveau spectacle entre folk\, pop et expérimentations vocales\, avec ses moments de chant collectif.\nPrix : 35 € (tarif unique)\nhttps://shop.infinitix.be/SURMARSBE_INF/S/8CEC1EC0-58D9-1896-B4B6-AFEC7D40FBB0/?d=0C11910B-C78C-7F11-AF56-DA21FE52F840\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camille — The Sound of Milk Tour demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camille — The Sound of Milk Tour dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-quentin-dujardin-saison-orange@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270218T190000Z
+DTEND:20270218T220000Z
+SUMMARY:Quentin Dujardin — Saison Orange
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Le guitariste Quentin Dujardin présente son album Saison Orange avec Didier Laloy (accordéon diatonique) et Boris Schmidt (contrebasse) : un jazz acoustique chaleureux.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/52E1C0C8-A9B3-DFE0-8B93-F082DE9A5FE7/?d=5F876559-2A5C-0B02-90D3-5C5695CB6CA3\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quentin Dujardin — Saison Orange demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quentin Dujardin — Saison Orange dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-555-verlaine-en-prison@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270309T190000Z
+DTEND:20270309T220000Z
+SUMMARY:555 : Verlaine en prison
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Spectacle musical sur les 555 jours que Verlaine a passés à la prison de Mons : ses poèmes mis en musique par Fauré\, Hahn\, Debussy ou Léo Ferré\, mêlés à des lettres de Mathilde et de Rimbaud. Dès 14 ans.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/C261A9B8-D094-EC95-7ED3-36B128CB501A/?d=138697E6-6D0D-6738-7B07-126453565362\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:555 : Verlaine en prison demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:555 : Verlaine en prison dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-16-rendez-vous-soins-et-sons-fabien-dujeux@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270316T170000Z
+DTEND:20270316T200000Z
+SUMMARY:Rendez-vous soins et sons — Fabien Dujeux
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Le sonothérapeute Fabien Dujeux propose un voyage sonore avec piano\, bols de cristal et tibétains\, carillons et gong\, pour se relâcher. Pour adultes (dès 18 ans).\nPrix : Liste d’attente · 20 € · réduit 18 € · étudiants 15 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/9D6F7404-4D28-00A7-68FB-2A6D1B048B77/?d=010B3543-E55E-F57B-563D-87684DEBD11F\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rendez-vous soins et sons — Fabien Dujeux demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rendez-vous soins et sons — Fabien Dujeux dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

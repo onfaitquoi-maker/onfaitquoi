@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-24-2-2-pianos-et-percussions@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270324T190000Z
+DTEND:20270324T220000Z
+SUMMARY:2 + 2 — pianos et percussions
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Deux pianistes et deux percussionnistes jouent Brahms\, Chaminade\, Jodlowski\, une création de Clément Darlu et la Sonate pour deux pianos et percussions de Bartók.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/67E5AD45-4B7D-972E-1B6C-04411BAC7EA6/?d=59CDE328-AB84-FA58-7928-9273948D34C2\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2 + 2 — pianos et percussions demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2 + 2 — pianos et percussions dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

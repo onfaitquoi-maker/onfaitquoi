@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-clap-duo@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270204T190000Z
+DTEND:20270204T220000Z
+SUMMARY:ClaP Duo
+LOCATION:Arsonic\, Rue de Nimy 138\, 7000 Mons
+DESCRIPTION:Charles Michiels (clarinettes) et Pierre Quiriny (percussions à clavier) jouent des œuvres de compositeurs belges d’aujourd’hui et leurs propres compositions.\nPrix : 18 € · réduit 15 € · abonnés et groupes (8 pers.) 10 € · étudiants 5 €\nhttps://shop.infinitix.be/SURMARSBE_INF/S/64798ABE-2634-DBAB-8782-D61ABA7A365E/?d=2BF4C36B-9B91-523B-C4D4-FD017E3AED07\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ClaP Duo demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ClaP Duo dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

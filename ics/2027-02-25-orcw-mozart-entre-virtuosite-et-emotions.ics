@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-orcw-mozart-entre-virtuosite-et-emotions@onfaitquoi.be
+DTSTAMP:20261228T095419Z
+DTSTART:20270225T190000Z
+DTEND:20270225T220000Z
+SUMMARY:ORCW — Mozart entre virtuosité et émotions (2/3)
+LOCATION:Théâtre Royal de Mons\, Grand-Place 22\, 7000 Mons
+DESCRIPTION:Deuxième volet de l’intégrale des concertos pour violon de Mozart avec Lorenzo Gatto et l’Orchestre Royal de Chambre de Wallonie : concertos n°2 et n°4\, et la symphonie « La Passione » de Haydn.\nPrix : 40 € · réduit et groupes (8+) 35 € · amis de l’ORCW 35 € · gratuit pour les -25 ans\nhttps://shop.infinitix.be/SURMARSBE_INF/S/39D05AC6-F990-7ECE-95D3-022FA49E3AE4/?d=331E018F-8E97-D2C0-EFC3-B63A789CC67F\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Mozart entre virtuosité et émotions (2/3) demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ORCW — Mozart entre virtuosité et émotions (2/3) dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
