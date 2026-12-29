@@ -530,6 +530,7 @@ function fixed(str, o){ const d=parse(str); if(d>=today && d<endRange) ev(Object
 const V = o => ev(Object.assign({verified:true}, o));
 /* Top 5 éditorial : mêmes choix que le carrousel Instagram de la semaine (clé = lundi) */
 const BONUS_WEEKS={
+  '2026-12-28':[['2027-01-02',/^Parade du Carnaval de Venise/],['2027-01-02',/^Adrien Birthday Party/]],
   '2026-12-21':[['2026-12-21',/Grand nettoyage d’hiver/],['2026-12-23',/Père et Mère Noël au Kiosque Magique/],['2026-12-26',/mascottes de Casse-Noisette/]],
   '2026-12-14':[['2026-12-16',/Blind test français au Monkey/],['2026-12-20',/Pilates & Brunch/]],
   '2026-12-07':[['2026-12-11',/Silent Disco Night/],['2026-12-12',/^Noël au Beffroi$/]],
@@ -538,6 +539,7 @@ const BONUS_WEEKS={
   '2026-11-16':[['2026-11-21',/Maman va danser/],['2026-11-21',/What The Fun/]]
 };
 const TOP5_WEEKS={
+  '2026-12-28':[['2026-12-28',/^Le Noël d’Ernest et Célestine$/],['2026-12-29',/^La Villa — soirée célibataires à The Play/],['2026-12-31',/^Nouvel An — soirée dansante et feu d’artifice/],['2027-01-02',/^Nouvel An décalé 2027 avec DJ Lilo/],['2027-01-03',/^Mons Cœur en Neige — Marché de Noël/]],
   '2026-12-21':[['2026-12-21',/Le Noël de Pinocchio/],['2026-12-22',/Viva for Life Tour/],['2026-12-23',/La Diva Live — Christmas Edition/],['2026-12-24',/Apéro de Noël au chalet du Chinchin/],['2026-12-26',/Happy Jogg’ Run/],['2026-12-26',/47e Marche nocturne/]],
   '2026-12-14':[['2026-12-16',/P’tit marché de Noël des créateur/],['2026-12-17',/DJ Looky à L’Atelier/],['2026-12-18',/Soirée « À l’ancienne » de Tipik/],['2026-12-19',/Spectacle Pyronix/],['2026-12-20',/Cinéma en famille : Hook/]],
   '2026-12-07':[['2026-12-09',/Village de Noël de Boussu/],['2026-12-10',/Marché de Noël de Saint-Ghislain/],['2026-12-11',/Marché de Noël de Colfontaine/],['2026-12-12',/Santa Claus Party/],['2026-12-13',/Jingle Run/]],
@@ -1743,7 +1745,7 @@ function renderHome(){
   const hidden = S.when==='next' && new Date()<reveal;
   const wk = hidden ? null : TOP5_WEEKS[wkKey];
   const bonus=[];
-  if(wk && S.when!=='today'){ wk.forEach(([d,re])=>{ const o=occ.find(o=>key(o.d)===d && re.test(o.e.title)); if(o) picked.push(o); });
+  if(wk && S.when!=='today'){ wk.forEach(([d,re])=>{ let o=occ.find(o=>key(o.d)===d && re.test(o.e.title)); if(!o) o=eventsBetween(parse(d),parse(d)).find(o=>key(o.d)===d && re.test(o.e.title)); if(o) picked.push(o); });
     (BONUS_WEEKS[key(weekStart(a))]||[]).forEach(([d,re])=>{ const pool=occ.some(o=>key(o.d)===d)?occ:eventsBetween(parse(d),parse(d)); const o=pool.find(o=>key(o.d)===d && re.test(o.e.title)); if(o) bonus.push(o); }); }
   // « À faire aujourd'hui » : les sorties du top 5 (et coups de ♥) de la semaine qui ont lieu aujourd'hui passent toujours en premier
   const must=[];
