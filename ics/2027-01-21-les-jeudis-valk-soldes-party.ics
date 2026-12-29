@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-les-jeudis-valk-soldes-party@onfaitquoi.be
+DTSTAMP:20261229T211717Z
+DTSTART:20270121T190000Z
+DTEND:20270122T010000Z
+SUMMARY:Les Jeudis Valk — Soldes Party
+LOCATION:Palais des Congrès de Mons\, Avenue Melina Mercouri 9\, 7000 Mons
+DESCRIPTION:Premier Jeudis Valk de 2027 (soirée génération +30) : DJ Vince aux platines\, des tubes d’hier à aujourd’hui jusqu’à 2h\, et prix cassés sur les bouteilles toute la soirée. Chaque bouteille achetée donne une chance de gagner une place VIP pour Legends of Retro. Un groupe de 5 filles arrivé entre 20h et 22h = 1 bouteille de bulles offerte\, idem pour un anniversaire en janvier. Tables : 0476 51 26 43.\nPrix : Entrée gratuite\, sans réservation\nmailto:vincent.delatour@hotelmons.eu\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Jeudis Valk — Soldes Party demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Les Jeudis Valk — Soldes Party dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

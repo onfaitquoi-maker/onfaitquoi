@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-jogging-grand-prix-de-dour-2027@onfaitquoi.be
+DTSTAMP:20261229T211717Z
+DTSTART:20270207T071500Z
+DTEND:20270207T101500Z
+SUMMARY:Jogging Grand Prix de Dour 2027
+LOCATION:DourSports — Chemin des Fours\, Dour\, Chemin des Fours 11\, 7370 Dour
+DESCRIPTION:Course et marche de 5 et 10 km\, 2e manche du Challenge des Belles des Hauts Pays. Remise des prix aux trois premiers de chaque catégorie\, bar\, petite restauration et tombola des dossards.\nPrix : Prévente 5 € (joggeurs) · 4 € (marcheurs) · sur place 7 € joggeurs\, 6 € challengers\, 5 € marcheurs\nhttps://www.chronolap.net\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jogging Grand Prix de Dour 2027 demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jogging Grand Prix de Dour 2027 dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

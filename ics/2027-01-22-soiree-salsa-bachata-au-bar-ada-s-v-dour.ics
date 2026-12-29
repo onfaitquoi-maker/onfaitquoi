@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-soiree-salsa-bachata-au-bar-ada-s-v-dour@onfaitquoi.be
+DTSTAMP:20261229T211717Z
+DTSTART:20270122T190000Z
+DTEND:20270122T210000Z
+SUMMARY:Soirée salsa & bachata au Bar’ada — S&V Dour Bachata
+LOCATION:Le Bar’ada — Padel Dour\, Chemin des Fours 11\, 7370 Dour
+DESCRIPTION:Soirée danse : cours de salsa avec l’invité Roberttino\, cours de bachata avec S&V Dour Bachata\, puis danse libre. Débutants et confirmés bienvenus.\nPrix : Prix non communiqué\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée salsa & bachata au Bar’ada — S&V Dour Bachata demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée salsa & bachata au Bar’ada — S&V Dour Bachata dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
