@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-21-grand-nettoyage-d-hiver-destockage-des-j@onfaitquoi.be
-DTSTAMP:20261228T075533Z
-DTSTART;VALUE=DATE:20261228
+DTSTAMP:20261230T095454Z
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270101
 SUMMARY:Grand nettoyage d’hiver : déstockage des jeux de la Taverne chez Njoy Games
 LOCATION:Njoy Games\, Rue d’Havré 72\, 7000 Mons

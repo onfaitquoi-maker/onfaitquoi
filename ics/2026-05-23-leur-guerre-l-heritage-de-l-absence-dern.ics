@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-05-23-leur-guerre-l-heritage-de-l-absence-dern@onfaitquoi.be
-DTSTAMP:20261228T075533Z
-DTSTART;VALUE=DATE:20261228
+DTSTAMP:20261230T095454Z
+DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270104
 SUMMARY:« Leur guerre. L’héritage de l’absence » — derniers jours au Mons Memorial Museum
 LOCATION:Mons Memorial Museum\, Boulevard Dolez 51\, 7000 Mons

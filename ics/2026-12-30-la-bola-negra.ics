@@ -4,10 +4,10 @@ PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:2026-12-23-la-bola-negra@onfaitquoi.be
-DTSTAMP:20261228T075533Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261230
+UID:2026-12-30-la-bola-negra@onfaitquoi.be
+DTSTAMP:20261230T095454Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
 SUMMARY:La bola negra
 LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
 DESCRIPTION:Les destins de trois hommes à trois époques de l’histoire espagnole (1932\, 1937\, 2017)\, liés par le désir\, la souffrance et l’héritage. 2h35.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 € · mercredi dès 19h\, étudiants : 1 place achetée = 1 offerte\nhttps://plaza-mons.be/film/la-bola-negra/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be

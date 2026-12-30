@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-you-can-see-everything-nathan-fielder-la@onfaitquoi.be
+DTSTAMP:20261230T095454Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
+SUMMARY:You Can See Everything — Nathan Fielder & Lance Oppenheim
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Elizabeth Holmes\, fondatrice de Theranos\, invite une équipe de tournage sceptique à filmer son quotidien 34 jours avant son incarcération : un portrait intime qui devient un voyage de trois ans. 2h54.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/you-can-see-everything/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:You Can See Everything — Nathan Fielder & Lance Oppenheim
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

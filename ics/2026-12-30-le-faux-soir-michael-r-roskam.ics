@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-le-faux-soir-michael-r-roskam@onfaitquoi.be
+DTSTAMP:20261230T095454Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
+SUMMARY:Le Faux Soir — Michaël R. Roskam
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:1943\, la Belgique est occupée : des résistants publient une fausse édition du journal Le Soir\, en pleine propagande nazie\, pour remonter le moral de la population. Drame belge\, 2h14.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 €\nhttps://plaza-mons.be/film/le-faux-soir-2/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Le Faux Soir — Michaël R. Roskam
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

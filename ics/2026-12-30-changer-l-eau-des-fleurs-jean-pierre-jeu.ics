@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-30-changer-l-eau-des-fleurs-jean-pierre-jeu@onfaitquoi.be
+DTSTAMP:20261230T095454Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
+SUMMARY:Changer l’eau des fleurs — Jean-Pierre Jeunet
+LOCATION:Plaza Arthouse Cinema\, Rue de Nimy 12\, 7000 Mons
+DESCRIPTION:Violette\, gardienne de cimetière en Bourgogne\, écoute les confidences des visiteurs. L’arrivée d’un policier venu disperser les cendres de sa mère fait resurgir de vieux souvenirs. 2h18.\nPrix : Plein 9\,50 € · réduit 8 € (étudiants\, -18 ans\, 60 ans et +) · Article 27 : 1\,25 € · mercredi dès 19h\, étudiants : 1 place achetée = 1 offerte\nhttps://plaza-mons.be/film/changer-leau-des-fleurs-2/all/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Changer l’eau des fleurs — Jean-Pierre Jeunet
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
