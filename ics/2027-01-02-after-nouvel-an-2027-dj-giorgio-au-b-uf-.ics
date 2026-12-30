@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-after-nouvel-an-2027-dj-giorgio-au-b-uf-@onfaitquoi.be
+DTSTAMP:20261230T222744Z
+DTSTART:20270102T200000Z
+DTEND:20270102T230000Z
+SUMMARY:After Nouvel An 2027 — DJ Giorgio au Bœuf qui Rit
+LOCATION:Au Bœuf qui Rit\, Route de Mons 2\, 7322 Bernissart
+DESCRIPTION:Le Nouvel An est fini ? Pas au Bœuf qui Rit : after festif avec DJ Giorgio aux platines (électro\, house)\, cocktails par Shake Box by Logan et ambiance dansante.\nPrix : Entrée libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Nouvel An 2027 — DJ Giorgio au Bœuf qui Rit demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Nouvel An 2027 — DJ Giorgio au Bœuf qui Rit dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
