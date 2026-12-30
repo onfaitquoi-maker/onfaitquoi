@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01-soiree-v-ux-2027-au-central-la-fete-cont@onfaitquoi.be
+DTSTAMP:20261230T223332Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:Soirée Vœux 2027 au Central — la fête continue
+LOCATION:Le Central\, Grand-Place 18\, 7000 Mons
+DESCRIPTION:Séance de rattrapage du réveillon pour ceux qui avaient les enfants ou qui étaient Bob le 31\, et pour ceux qui ne savent pas s’arrêter : bulles et musique au Central pour trinquer à la nouvelle année. Têtes de lendemain de veille acceptées.\nPrix : Entrée libre\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Vœux 2027 au Central — la fête continue demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Soirée Vœux 2027 au Central — la fête continue dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
