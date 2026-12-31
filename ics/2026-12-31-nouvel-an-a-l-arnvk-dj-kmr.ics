@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-nouvel-an-a-l-arnvk-dj-kmr@onfaitquoi.be
+DTSTAMP:20261231T004945Z
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+SUMMARY:Nouvel An à l’ARNVK — DJ KMR
+LOCATION:ARNVK\, Marché aux Herbes 25\, 7000 Mons
+DESCRIPTION:Jeudi 31 décembre\, réveillon à l’ARNVK (Marché aux Herbes 25) avec DJ KMR. Ouverture dès 18h \; de 20h à 23h\, bouteille de cava premium à 25 € et bouteille de vodka à 50 €.\nPrix : Entrée gratuite · cava premium 25 € et vodka 50 € la bouteille de 20h à 23h\nhttps://www.instagram.com/arnvkmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An à l’ARNVK — DJ KMR demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nouvel An à l’ARNVK — DJ KMR dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

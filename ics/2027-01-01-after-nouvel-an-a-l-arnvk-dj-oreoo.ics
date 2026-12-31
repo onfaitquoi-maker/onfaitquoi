@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01-after-nouvel-an-a-l-arnvk-dj-oreoo@onfaitquoi.be
+DTSTAMP:20261231T004945Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:After Nouvel An à l’ARNVK — DJ Oreoo
+LOCATION:ARNVK\, Marché aux Herbes 25\, 7000 Mons
+DESCRIPTION:Vendredi 1er janvier\, after Nouvel An à l’ARNVK avec DJ Oreoo. Ouverture dès 18h\, cocktail à 8 € de 20h à 21h.\nPrix : Entrée gratuite · cocktail à 8 € de 20h à 21h\nhttps://www.instagram.com/arnvkmons/\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Nouvel An à l’ARNVK — DJ Oreoo demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:After Nouvel An à l’ARNVK — DJ Oreoo dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
