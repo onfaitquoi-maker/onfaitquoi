@@ -532,6 +532,7 @@ function fixed(str, o){ const d=parse(str); if(d>=today && d<endRange) ev(Object
 const V = o => ev(Object.assign({verified:true}, o));
 /* Top 5 éditorial : mêmes choix que le carrousel Instagram de la semaine (clé = lundi) */
 const BONUS_WEEKS={
+  '2027-01-04':[['2027-01-07',/^Apéro Oracles/]],
   '2026-12-28':[['2027-01-02',/^Parade du Carnaval de Venise/],['2027-01-02',/^Adrien Birthday Party/]],
   '2026-12-21':[['2026-12-21',/Grand nettoyage d’hiver/],['2026-12-23',/Père et Mère Noël au Kiosque Magique/],['2026-12-26',/mascottes de Casse-Noisette/]],
   '2026-12-14':[['2026-12-16',/Blind test français au Monkey/],['2026-12-20',/Pilates & Brunch/]],
@@ -541,6 +542,7 @@ const BONUS_WEEKS={
   '2026-11-16':[['2026-11-21',/Maman va danser/],['2026-11-21',/What The Fun/]]
 };
 const TOP5_WEEKS={
+  '2027-01-04':[['2027-01-06',/^The Play Campus/],['2027-01-07',/^Jeudi Rockamadour/],['2027-01-08',/^Martia’s Party/],['2027-01-09',/^The Underground Society au Chinchin/],['2027-01-10',/^Jurassic Park \+ Le Monde perdu/]],
   '2026-12-28':[['2026-12-28',/^Le Noël d’Ernest et Célestine$/],['2026-12-29',/^La Villa — soirée célibataires à The Play/],['2026-12-31',/^Nouvel An — soirée dansante et feu d’artifice/],['2027-01-02',/^Nouvel An décalé 2027 avec DJ Lilo/],['2027-01-03',/^Mons Cœur en Neige — Marché de Noël/]],
   '2026-12-21':[['2026-12-21',/Le Noël de Pinocchio/],['2026-12-22',/Viva for Life Tour/],['2026-12-23',/La Diva Live — Christmas Edition/],['2026-12-24',/Apéro de Noël au chalet du Chinchin/],['2026-12-26',/Happy Jogg’ Run/],['2026-12-26',/47e Marche nocturne/]],
   '2026-12-14':[['2026-12-16',/P’tit marché de Noël des créateur/],['2026-12-17',/DJ Looky à L’Atelier/],['2026-12-18',/Soirée « À l’ancienne » de Tipik/],['2026-12-19',/Spectacle Pyronix/],['2026-12-20',/Cinéma en famille : Hook/]],
