@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-mama-said-tribute-lenny-kravitz-au-centr@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270116T190000Z
+DTEND:20270116T220000Z
+SUMMARY:Mama Said — tribute Lenny Kravitz au Centre culturel de Boussu
+LOCATION:Salle culturelle — Rue François Dorzée 3\, Boussu\, Rue F. Dorzée 3\, 7300 Boussu
+DESCRIPTION:Soirée rock avec Mama Said\, tribute band de Lenny Kravitz : les grands tubes comme Are You Gonna Go My Way ou Fly Away\, riffs de guitare et groove.\nPrix : 15 €\nmailto:secretariat@ccboussu.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mama Said — tribute Lenny Kravitz au Centre culturel de Boussu demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mama Said — tribute Lenny Kravitz au Centre culturel de Boussu dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

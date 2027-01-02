@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-mega-vide-dressing-a-l-espace-magnum@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270207T090000Z
+DTEND:20270207T160000Z
+SUMMARY:Mega Vide Dressing à l’Espace Magnum
+LOCATION:Espace Magnum\, Avenue Docteur Schweitzer 100\, 7340 Colfontaine
+DESCRIPTION:Grand vide dressing couvert : vêtements et chaussures hommes\, femmes et enfants\, puériculture\, maroquinerie\, montres et bijoux de seconde main. Emplacements exposants à réserver en ligne.\nPrix : Entrée 3 € (2\,50 € avec le visuel téléchargé)\nhttps://www.megavidedressingwalter.com/fr/event/43/megavidedressingwalter-espace-magnum-colfontaine\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mega Vide Dressing à l’Espace Magnum demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mega Vide Dressing à l’Espace Magnum dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

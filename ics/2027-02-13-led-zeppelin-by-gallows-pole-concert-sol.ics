@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-led-zeppelin-by-gallows-pole-concert-sol@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270213T190000Z
+DTEND:20270213T220000Z
+SUMMARY:Led Zeppelin by Gallows Pole — concert solidaire
+LOCATION:Centre culturel de Dour\, Rue du Marché 1\, 7370 Dour
+DESCRIPTION:Concert hommage à Led Zeppelin par Gallows Pole\, organisé par la Fondation TicTac au profit des enfants des rues de Ouagadougou\, en mémoire d’Ange Sabine Bambara.\nPrix : Prix non communiqué\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Led Zeppelin by Gallows Pole — concert solidaire demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Led Zeppelin by Gallows Pole — concert solidaire dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

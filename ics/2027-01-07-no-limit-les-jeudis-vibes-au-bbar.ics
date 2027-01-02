@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-no-limit-les-jeudis-vibes-au-bbar@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270107T200000Z
+DTEND:20270108T000000Z
+SUMMARY:No Limit — Les Jeudis Vibes au BBAR
+LOCATION:BBAR Club\, Rue de Valenciennes 487\, 7300 Boussu
+DESCRIPTION:Retour des Jeudis Vibes au BBAR de Boussu pour une soirée afterwork sans règles : DJ\, ambiance club et shots offerts toute la nuit.\nPrix : Entrée gratuite\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:No Limit — Les Jeudis Vibes au BBAR demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:No Limit — Les Jeudis Vibes au BBAR dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

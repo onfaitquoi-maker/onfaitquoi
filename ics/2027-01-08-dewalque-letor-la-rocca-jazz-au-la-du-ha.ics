@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-dewalque-letor-la-rocca-jazz-au-la-du-ha@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270108T190000Z
+DTEND:20270108T220000Z
+SUMMARY:Dewalque\, Letor & La Rocca — jazz au LA du Hautbois
+LOCATION:Le LA du Hautbois (Chez les Filles)\, Rue du Hautbois 13\, 7000 Mons
+DESCRIPTION:Trois musiciens montois revisitent les standards du jazz dans l’esprit intimiste de Chet Baker : Nicolas Dewalque (guitare)\, Hervé Letor (saxophones) et Sal La Rocca (contrebasse). Repas à la carte sur réservation chez les Filles.\nPrix : 18 € · réservation par mail\nmailto:info@leladuhautbois.be\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dewalque\, Letor & La Rocca — jazz au LA du Hautbois demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dewalque\, Letor & La Rocca — jazz au LA du Hautbois dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-tu-comprendras-quand-tu-seras-grand-e-da@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270124T150000Z
+DTEND:20270124T180000Z
+SUMMARY:Tu comprendras quand tu seras grand·e — Dan Gagnon
+LOCATION:Maison Culturelle de Quaregnon\, Grand-Place 1\, 7390 Quaregnon
+DESCRIPTION:One-man-show pour enfants de l’humoriste Dan Gagnon (Cie Mes Idées Fixes) : comme un magicien qui dévoile les trucs de ses confrères\, il explique aux enfants ce qui se cache derrière les phrases des adultes.\nPrix : Prévente : 8 € (+18 ans) · 6 € (-18 ans\, étudiants\, demandeurs d’emploi) · sur place : 10 € / 8 € · Article 27\nhttps://shop.utick.net/?pos=MAISONCULTURELLEQUAREGNON&module=ACTIVITYSERIEDETAILS&s=8D9399C8-B529-F6C4-560C-C92E8DE91EB3\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tu comprendras quand tu seras grand·e — Dan Gagnon demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tu comprendras quand tu seras grand·e — Dan Gagnon dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

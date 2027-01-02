@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-becool-fest-3-festival-de-tribute-bands@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:BeCool Fest 3 — festival de tribute bands
+LOCATION:Maison villageoise d’Hautrage\, Place d’Hautrage 32\, 7334 Hautrage (Saint-Ghislain)
+DESCRIPTION:Troisième édition du BeCool Fest à Hautrage : deux soirées de reprises rock avec les tributes de Lenny Kravitz\, AC/DC\, Blondie\, Red Hot Chili Peppers\, The Cranberries et Bruce Springsteen\, plus le rock de Sasha and the Lunatics.\nPrix : Vendredi : prévente 18 € · sur place 20 € · samedi : prévente 25 € · sur place 30 €\nhttps://my.weezevent.com/becool-fest-3\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BeCool Fest 3 — festival de tribute bands
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

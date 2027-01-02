@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-front-row-joue-les-beatles-au-canal-10@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270313T193000Z
+DTEND:20270313T223000Z
+SUMMARY:Front Row joue les Beatles au Canal 10
+LOCATION:Studio Canal 10\, Quai Beuten 10\, 7334 Hautrage (Saint-Ghislain)
+DESCRIPTION:Retour de Front Row au Studio Canal 10 avec sa formule Beatles en formation étendue (avec Laurent Debeuf et deux choristes) : de Back in the U.S.S.R. à Come Together\, des reprises plus rock que les originaux\, et de nouveaux titres.\nPrix : Prix non communiqué\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Front Row joue les Beatles au Canal 10 demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Front Row joue les Beatles au Canal 10 dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

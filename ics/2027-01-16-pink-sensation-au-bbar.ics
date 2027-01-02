@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-pink-sensation-au-bbar@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:Pink Sensation au BBAR
+LOCATION:BBAR Club\, Rue de Valenciennes 487\, 7300 Boussu
+DESCRIPTION:Nuit 100 % rose au BBAR Club de Boussu avec Deejay S-One : dress code rose\, bonbons\, happy hour et shots offerts jusqu’à 1h pour ceux qui portent une touche de rose.\nPrix : Prix non communiqué\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pink Sensation au BBAR demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pink Sensation au BBAR dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

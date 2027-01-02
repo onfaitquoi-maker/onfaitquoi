@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ON FAIT QUOI//Agenda des sorties//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-k-baret-latino-bachata-meets-salsa@onfaitquoi.be
+DTSTAMP:20270102T013200Z
+DTSTART:20270130T190000Z
+DTEND:20270130T220000Z
+SUMMARY:K.Baret Latino — bachata meets salsa
+LOCATION:Universe Dinner Show\, Rue Grande 225\, 7020 Maisières (Mons) — face au SHAPE
+DESCRIPTION:Première édition d’une soirée latino façon cabaret au Universe Dinner Show : buffet et shows\, puis grande soirée bachata et salsa avec les DJ Kamilo\, El Cantante et AsiS. Parking privé gratuit.\nPrix : Dîner + shows + soirée : 40 € · soirée seule : 12 € (réduit 10 €)\nAgenda : ON FAIT QUOI? @onfaitquoi.be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:K.Baret Latino — bachata meets salsa demain
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:K.Baret Latino — bachata meets salsa dans 2 heures
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
